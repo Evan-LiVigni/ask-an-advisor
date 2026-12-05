@@ -1,15 +1,15 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { SAMPLE_AUDIT_TEXT, SAMPLE_STUDENT_CONTEXT } from '@/data/sample-audit';
-import { friendlyError } from '@/lib/advisor/engine';
-import { suggestPrompts } from '@/lib/advisor/suggestions';
-import { buildAuditFromLines, confidenceRank, parseDegreeAudit } from '@/lib/audit-parser';
-import { restructureWithClaude } from '@/lib/audit-parser/assist';
-import { getCatalog } from '@/lib/catalog/catalog-loader';
-import { getLlmClient } from '@/lib/server/llm-client';
-import { getServerConfig } from '@/lib/server/config';
-import { jsonError, withSessionCookie } from '@/lib/server/http';
-import { allowRequest, attachAudit, expiresAt, getOrCreateSession, SESSION_COOKIE } from '@/lib/server/session-store';
-import { sanitizeStudentContext } from '@/lib/student-context';
+import { SAMPLE_AUDIT_TEXT, SAMPLE_STUDENT_CONTEXT } from '@/features/degree-audit/sample-audit';
+import { friendlyError } from '@/features/chat/engine';
+import { suggestPrompts } from '@/features/chat/suggestions';
+import { buildAuditFromLines, confidenceRank, parseDegreeAudit } from '@/features/degree-audit/parser';
+import { restructureWithClaude } from '@/features/degree-audit/parser/assist';
+import { getCatalog } from '@/shared/catalog/catalog-loader';
+import { getLlmClient } from '@/shared/llm/llm-client';
+import { getServerConfig } from '@/shared/server/config';
+import { jsonError, withSessionCookie } from '@/shared/server/http';
+import { allowRequest, attachAudit, expiresAt, getOrCreateSession, SESSION_COOKIE } from '@/features/auth/session-store';
+import { sanitizeStudentContext } from '@/shared/student-context';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';

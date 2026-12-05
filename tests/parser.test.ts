@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import { readFileSync, existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
-import { SAMPLE_AUDIT_TEXT } from '../src/data/sample-audit';
-import { buildAuditFromLines, parseAuditText, parseDegreeAudit } from '../src/lib/audit-parser';
-import { htmlToText, normalizeLines, pdfItemsToLines } from '../src/lib/audit-parser/extract';
-import { parseCourseLine } from '../src/lib/audit-parser/courses';
-import { parseCoursePatterns, patternMatches } from '../src/lib/audit-parser/patterns';
-import { parseTerm } from '../src/lib/audit-parser/terms';
+import { SAMPLE_AUDIT_TEXT } from '../src/features/degree-audit/sample-audit';
+import { buildAuditFromLines, parseAuditText, parseDegreeAudit } from '../src/features/degree-audit/parser';
+import { htmlToText, normalizeLines, pdfItemsToLines } from '../src/features/degree-audit/parser/extract';
+import { parseCourseLine } from '../src/shared/academic/courses';
+import { parseCoursePatterns, patternMatches } from '../src/shared/academic/patterns';
+import { parseTerm } from '../src/shared/academic/terms';
 import { sampleAudit } from './helpers';
 
 test('sample audit: credit totals reconcile and confidence is HIGH', () => {

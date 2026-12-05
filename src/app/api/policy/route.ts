@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { lookupNuPolicy, POLICY_ENTRIES } from '@/lib/nu-curriculum';
+import { lookupNuPolicy, POLICY_ENTRIES } from '@/shared/policy/nu-curriculum';
 
 export const runtime = 'nodejs';
 

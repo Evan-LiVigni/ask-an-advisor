@@ -1,11 +1,11 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { friendlyError, runAdvisorTurn } from '@/lib/advisor/engine';
-import { getCatalog } from '@/lib/catalog/catalog-loader';
-import { getLlmClient } from '@/lib/server/llm-client';
-import { getServerConfig } from '@/lib/server/config';
-import { jsonError, withSessionCookie } from '@/lib/server/http';
-import { allowRequest, getOrCreateSession, SESSION_COOKIE } from '@/lib/server/session-store';
-import type { ChatRequestBody, ChatTurn } from '@/types/chat';
+import { friendlyError, runAdvisorTurn } from '@/features/chat/engine';
+import { getCatalog } from '@/shared/catalog/catalog-loader';
+import { getLlmClient } from '@/shared/llm/llm-client';
+import { getServerConfig } from '@/shared/server/config';
+import { jsonError, withSessionCookie } from '@/shared/server/http';
+import { allowRequest, getOrCreateSession, SESSION_COOKIE } from '@/features/auth/session-store';
+import type { ChatRequestBody, ChatTurn } from '@/shared/types/chat';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';

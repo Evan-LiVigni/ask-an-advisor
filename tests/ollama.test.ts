@@ -1,9 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { createOllamaClient, toOllamaRequest } from '../src/lib/server/ollama';
-import { friendlyError, runAdvisorTurn } from '../src/lib/advisor/engine';
-import { SAMPLE_STUDENT_CONTEXT } from '../src/data/sample-audit';
-import type { StreamEvent } from '../src/types/chat';
+import { createOllamaClient, toOllamaRequest } from '../src/shared/llm/ollama';
+import { friendlyError, runAdvisorTurn } from '../src/features/chat/engine';
+import { SAMPLE_STUDENT_CONTEXT } from '../src/features/degree-audit/sample-audit';
+import type { StreamEvent } from '../src/shared/types/chat';
 import { catalog, NOW, sampleAudit } from './helpers';
 
 function ndjson(chunks: unknown[]): Response {

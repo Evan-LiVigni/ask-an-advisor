@@ -8,9 +8,9 @@
  */
 import { mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { htmlToText } from '../src/lib/audit-parser/extract';
-import { IMPORTED_CATALOG_DIR } from '../src/lib/catalog/catalog-loader';
-import { parseCatalogText } from '../src/lib/catalog/catalog-text';
+import { htmlToText } from '../src/features/degree-audit/parser/extract';
+import { IMPORTED_CATALOG_DIR } from '../src/shared/catalog/catalog-loader';
+import { parseCatalogText } from '../src/shared/catalog/catalog-text';
 
 async function main(): Promise<void> {
   const subjects = process.argv.slice(2).map((s) => s.trim().toLowerCase()).filter((s) => /^[a-z]{2,4}$/.test(s));

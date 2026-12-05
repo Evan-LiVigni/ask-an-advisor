@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { evaluatePrereqs, parsePrereqExpression, statusFromScore, unmetRequirements, type PrereqNode, type PrereqRecord } from '../src/lib/catalog/prereq-expr';
+import { evaluatePrereqs, parsePrereqExpression, statusFromScore, unmetRequirements, type PrereqNode, type PrereqRecord } from '../src/shared/catalog/prereq-expr';
 import { catalog } from './helpers';
 
 const D = 'with a minimum grade of D-';
@@ -38,8 +38,8 @@ test('non-course clauses become manual checks', () => {
   assert.equal(statusFromScore(evaluatePrereqs(tree, [], null).score), 'NEEDS_MANUAL_CHECK');
 });
 
-import { htmlToText } from '../src/lib/audit-parser/extract';
-import { parseCatalogText } from '../src/lib/catalog/catalog-text';
+import { htmlToText } from '../src/features/degree-audit/parser/extract';
+import { parseCatalogText } from '../src/shared/catalog/catalog-text';
 
 test('catalog importer reads CourseLeaf course blocks', () => {
   const html = `<div class="courseblock"><p class="courseblocktitle"><strong>MKTG&#160;2301.  Marketing and Society.  (4 Hours)</strong></p>

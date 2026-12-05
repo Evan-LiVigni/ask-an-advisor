@@ -23,6 +23,24 @@ To use Claude instead, set `LLM_PROVIDER=anthropic` and `ANTHROPIC_API_KEY` in `
 
 In the browser, choose **Try the sample audit**, then ask one of the [test questions](#test-questions) below.
 
+## Team and folders
+
+Each piece of the app lives in its own folder under `src/features/`, so teammates can build in parallel without editing each other's files. Read [CONTRIBUTING.md](CONTRIBUTING.md) before your first change.
+
+| Folder | What it is | Owner | Status |
+|---|---|---|---|
+| `src/shared/` | Code every feature uses: types, catalog, policy rules, AI model connection | Whole team (changes need a review) | Built |
+| `src/shell/` | The page layout: tabs on the left, chat in the middle, past chats on the right | Evan | Built (layout change planned) |
+| `src/features/degree-audit/` | Reads the audit; progress view; planning tools | Unassigned | Built |
+| `src/features/chat/` | The advisor chat, answer checking, advisor hand-off email (item 5) | Evan | Chat built; hand-off planned |
+| `src/features/website-search/` | Scraped Northeastern pages searched with RAG (item 7) | Evan | Planned |
+| `src/features/auth/` | Sign-in and saved chats and audits (item 1) | Evan | Planned |
+| `src/features/transfer-credit/` | Transfer credit checker (item 2) | Unassigned | Planned |
+| `src/features/change-major/` | Change-of-major scenarios (item 4) | Unassigned | Planned |
+| `pipeline/website-search/` | Notebook that scrapes the website pages for item 7 | Evan | Built |
+
+Each folder has its own README with the plan for that piece. [docs/architecture.md](docs/architecture.md) shows how they fit together.
+
 ## Verify it with your own audit
 
 1. In Student Hub, open **My Degree Audit**, choose **Run Declared Program**, open the new audit, and save it as a PDF (or save the page as HTML).
@@ -61,19 +79,20 @@ The single Next.js app holds both halves, so one `npm run dev` runs everything. 
 
 | Layer | Files |
 |---|---|
-| Types (the schema) | `src/types/audit.ts`, `src/types/chat.ts` |
-| Ingestion and parsing | `src/lib/audit-parser/` (`extract`, `dars`, `courses`, `terms`, `patterns`, `reconcile`, `assist`, `index`) |
-| Catalog and prerequisites | `src/data/catalog/base-2026-27.ts`, `src/lib/catalog/` |
-| Policy knowledge base | `src/lib/nu-curriculum.ts` (each rule checked against the Undergraduate Catalog and the myPAWS legend) |
-| Advisor | `src/lib/advisor/` (`tools`, `projection`, `requirements`, `prerequisites`, `escalations`, `prompt`, `context`, `grounding`, `engine`) |
-| Server | `src/lib/server/` (config, provider selection, Ollama adapter, Anthropic client, session store), `src/app/api/*/route.ts` |
-| Interface | `src/app/`, `src/components/` |
+| Types (the schema) | `src/shared/types/audit.ts`, `src/shared/types/chat.ts` |
+| Ingestion and parsing | `src/features/degree-audit/parser/` (`extract`, `dars`, `reconcile`, `assist`, `index`), with course, term and pattern helpers in `src/shared/academic/` |
+| Catalog and prerequisites | `src/shared/catalog/` (catalog data in `src/shared/catalog/data/base-2026-27.ts`) |
+| Policy knowledge base | `src/shared/policy/nu-curriculum.ts` (each rule checked against the Undergraduate Catalog and the myPAWS legend) |
+| Advisor tools | `src/features/degree-audit/tools/` (`projection`, `requirements`, `prerequisites`, and the tool list in `index.ts`), gathered by `src/features/chat/tool-registry.ts` |
+| Advisor chat | `src/features/chat/` (`engine`, `prompt`, `context`, `grounding`, `suggestions`), with advisor flags in `src/shared/escalations.ts` |
+| Server | `src/shared/server/` (config, HTTP helpers), `src/shared/llm/` (provider selection, Ollama adapter, Anthropic client), `src/features/auth/session-store.ts`, `src/app/api/*/route.ts` |
+| Interface | `src/app/`, `src/shell/AdvisorApp.tsx`, each feature's `components/` |
 
 ## The parsed audit
 
 There are two layers.
 
-**`ParsedDegreeAudit`** (`src/types/audit.ts`) is the complete record the dashboard and tools use: `header`, `credits`, `gpa`, `classStanding`, `nupath` (all 13 codes), `requirements` (blocks and their parts, with SELECT FROM and NOT FROM patterns), `courses` (deduplicated attempts with term, hours, grade, status, and where the audit applied them), and `parseReport`.
+**`ParsedDegreeAudit`** (`src/shared/types/audit.ts`) is the complete record the dashboard and tools use: `header`, `credits`, `gpa`, `classStanding`, `nupath` (all 13 codes), `requirements` (blocks and their parts, with SELECT FROM and NOT FROM patterns), `courses` (deduplicated attempts with term, hours, grade, status, and where the audit applied them), and `parseReport`.
 
 **`AdvisorAuditContext`** is the de-identified view injected into the model's system prompt, using the field names from the project brief: `student_info`, `gpa_summary`, `credit_totals` (required, earned, in_progress, remaining), `nupath_status` (satisfied, in progress, remaining), `major_requirements` (fulfilled, in-progress, and unfulfilled blocks), `general_electives`, `completed_courses`, `in_progress_courses`, and `citation_ids`. It contains no name or NUID.
 
@@ -254,7 +273,7 @@ Excerpt for the sample audit:
 
 **Extraction.** PDFs are read with pdf-parse; text items are regrouped into lines with column spacing and indentation rebuilt from their coordinates, so the DARS layout survives. HTML is converted without dependencies: `<pre>` blocks are kept verbatim, and status icons (`<img alt="OK">`) or status CSS classes become OK / NO / IP tokens. Plain text is used as is.
 
-**Parsing** (`src/lib/audit-parser/dars.ts`) is deterministic and line-based. It recognizes:
+**Parsing** (`src/features/degree-audit/parser/dars.ts`) is deterministic and line-based. It recognizes:
 
 - header fields: program, program code, catalog year, graduation date, concentrations, minors (repeated page headers are ignored)
 - requirement status codes `OK`, `NO`, `IP`, `NA`, `OPT`, or trailing words such as "Not Complete"
@@ -294,11 +313,11 @@ The model calls these through tool use. They are pure functions over the parsed 
 | `get_credit_summary` | none | Required, earned, in-progress, and remaining SH, transfer hours, standing, GPA, and the reconciliation results. |
 | `lookup_nu_policy` | `query` | Catalog-checked policy entries with citations: loads, overloads, co-op limits, NUpath counting, transfer credit, standing, BSBA concentrations, audit codes. |
 
-Prerequisite text is parsed into a logic tree (`src/lib/catalog/prereq-expr.ts`). In Northeastern's format `;` joins required groups and binds loosest, so `A or B ; (C or D)` means (A or B) and (C or D). Minimum grades and "may be taken concurrently" clauses are kept, and anything that isn't a course (class standing, instructor permission) becomes a manual check instead of a guess.
+Prerequisite text is parsed into a logic tree (`src/shared/catalog/prereq-expr.ts`). In Northeastern's format `;` joins required groups and binds loosest, so `A or B ; (C or D)` means (A or B) and (C or D). Minimum grades and "may be taken concurrently" clauses are kept, and anything that isn't a course (class standing, instructor permission) becomes a manual check instead of a guess.
 
 ## Choosing a model
 
-The engine talks to models through one small interface (`src/lib/llm.ts`). `src/lib/server/ollama.ts` translates the advisor's requests into Ollama's `/api/chat` format (system text, tools as JSON Schema functions, tool calls and tool results) and translates Ollama's streamed reply back. The tools, prompt, escalations, and answer verification are identical for both providers.
+The engine talks to models through one small interface (`src/shared/llm/llm.ts`). `src/shared/llm/ollama.ts` translates the advisor's requests into Ollama's `/api/chat` format (system text, tools as JSON Schema functions, tool calls and tool results) and translates Ollama's streamed reply back. The tools, prompt, escalations, and answer verification are identical for both providers.
 
 What to expect from a local model:
 
@@ -311,7 +330,7 @@ If answers are too weak on your hardware, try a larger tool-capable model (`OLLA
 
 ## Runtime system prompt
 
-The prompt is built in `src/lib/advisor/prompt.ts` in two parts so prompt caching works. The **stable** part (persona, rules, core policy reference, catalog note, the student's planning context, and the audit JSON) carries `cache_control` for Claude's prompt caching (Ollama ignores it) and only changes when the audit or planning details change. The **turn** part carries today's date, the current term, and the escalations detected for this question. When no audit is attached, a general-mode note replaces the personal sections and the personal tools are withheld.
+The prompt is built in `src/features/chat/prompt.ts` in two parts so prompt caching works. The **stable** part (persona, rules, core policy reference, catalog note, the student's planning context, and the audit JSON) carries `cache_control` for Claude's prompt caching (Ollama ignores it) and only changes when the audit or planning details change. The **turn** part carries today's date, the current term, and the escalations detected for this question. When no audit is attached, a general-mode note replaces the personal sections and the personal tools are withheld.
 
 <details>
 <summary>Full persona and rules text</summary>
@@ -401,7 +420,7 @@ Bonus: **"What are the prerequisites for STRT 4501?"** returns NO_DATA, because 
 
 ## Catalog data
 
-`src/data/catalog/base-2026-27.ts` contains titles, hours, and verbatim prerequisite text for undergraduate FINA and MKTG courses from the 2026–2027 catalog, plus a handful of courses whose NUpath attributes appear in published plans of study. To add subjects:
+`src/shared/catalog/data/base-2026-27.ts` contains titles, hours, and verbatim prerequisite text for undergraduate FINA and MKTG courses from the 2026–2027 catalog, plus a handful of courses whose NUpath attributes appear in published plans of study. To add subjects:
 
 ```bash
 npm run import:catalog -- ACCT MGSC MISM ORGB SCHM STRT INTB

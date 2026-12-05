@@ -1,10 +1,10 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { suggestPrompts } from '@/lib/advisor/suggestions';
-import { getCatalog } from '@/lib/catalog/catalog-loader';
-import { getServerConfig } from '@/lib/server/config';
-import { clearSessionCookie, jsonError, withSessionCookie } from '@/lib/server/http';
-import { destroySession, expiresAt, getSession, SESSION_COOKIE, updateContext } from '@/lib/server/session-store';
-import { sanitizeStudentContext } from '@/lib/student-context';
+import { suggestPrompts } from '@/features/chat/suggestions';
+import { getCatalog } from '@/shared/catalog/catalog-loader';
+import { getServerConfig } from '@/shared/server/config';
+import { clearSessionCookie, jsonError, withSessionCookie } from '@/shared/server/http';
+import { destroySession, expiresAt, getSession, SESSION_COOKIE, updateContext } from '@/features/auth/session-store';
+import { sanitizeStudentContext } from '@/shared/student-context';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';

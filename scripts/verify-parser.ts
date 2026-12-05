@@ -10,12 +10,12 @@
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
-import { SAMPLE_AUDIT_TEXT } from '../src/data/sample-audit';
-import { buildAdvisorContext } from '../src/lib/advisor/context';
-import { parseAuditText, parseDegreeAudit } from '../src/lib/audit-parser';
-import { describePattern } from '../src/lib/audit-parser/patterns';
-import { formatSh, prettyTitle } from '../src/lib/format';
-import type { ParsedDegreeAudit } from '../src/types/audit';
+import { SAMPLE_AUDIT_TEXT } from '../src/features/degree-audit/sample-audit';
+import { buildAdvisorContext } from '../src/features/chat/context';
+import { parseAuditText, parseDegreeAudit } from '../src/features/degree-audit/parser';
+import { describePattern } from '../src/shared/academic/patterns';
+import { formatSh, prettyTitle } from '../src/shared/format';
+import type { ParsedDegreeAudit } from '../src/shared/types/audit';
 
 async function main(): Promise<void> {
   const args = process.argv.slice(2);

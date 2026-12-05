@@ -1,12 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { auditEscalations, scanMessageForEscalations } from '../src/lib/advisor/escalations';
-import { runAdvisorTurn } from '../src/lib/advisor/engine';
-import { verifyAnswer } from '../src/lib/advisor/grounding';
-import { buildAdvisorContext } from '../src/lib/advisor/context';
-import type { AnthropicLike, LlmMessage, LlmStream } from '../src/lib/llm';
-import type { StreamEvent } from '../src/types/chat';
-import { SAMPLE_STUDENT_CONTEXT } from '../src/data/sample-audit';
+import { auditEscalations, scanMessageForEscalations } from '../src/shared/escalations';
+import { runAdvisorTurn } from '../src/features/chat/engine';
+import { verifyAnswer } from '../src/features/chat/grounding';
+import { buildAdvisorContext } from '../src/features/chat/context';
+import type { AnthropicLike, LlmMessage, LlmStream } from '../src/shared/llm/llm';
+import type { StreamEvent } from '../src/shared/types/chat';
+import { SAMPLE_STUDENT_CONTEXT } from '../src/features/degree-audit/sample-audit';
 import { catalog, NOW, sampleAudit } from './helpers';
 
 test('escalation scanner', () => {
