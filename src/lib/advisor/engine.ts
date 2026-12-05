@@ -1,0 +1,166 @@
+/**
+ * Advisor turn engine: streams Claude's answer, runs deterministic tools when asked, and yields
+ * StreamEvents (NDJSON on the wire). Tool traffic is re-derived on every request; only plain-text
+ * turns travel from the browser. The client is injected so tests can run without the network.
+ */
+import type { ParsedDegreeAudit, StudentContext } from '../../types/audit';
+import type { ChatTurn, StreamEvent } from '../../types/chat';
+import type { CourseCatalog } from '../catalog/catalog';
+import { prettyTitle } from '../format';
+import type { AnthropicLike, LlmContentBlock } from '../llm';
+import { buildAdvisorContext } from './context';
+import { auditEscalations, mergeFlags, scanMessageForEscalations } from './escalations';
+import { verifyAnswer } from './grounding';
+import { buildSystemPrompt } from './prompt';
+import { runTool, TOOL_LABELS, toolsForMode } from './tools';
+
+export const MAX_TOOL_ROUNDS = 8;
+const MAX_TURNS = 24;
+
+export interface AdvisorTurnInput {
+  turns: ChatTurn[];
+  audit: ParsedDegreeAudit | null;
+  context: StudentContext;
+  catalog: CourseCatalog;
+  client: AnthropicLike;
+  model: string;
+  maxTokens: number;
+  effort: string | null;
+  signal?: AbortSignal;
+  now?: Date;
+  notice?: 'AUDIT_EXPIRED';
+}
+
+export function friendlyError(error: unknown): string {
+  if (error && typeof error === 'object' && typeof (error as { userMessage?: unknown }).userMessage === 'string') {
+    return (error as { userMessage: string }).userMessage;
+  }
+  const status = typeof error === 'object' && error !== null && 'status' in error ? Number((error as { status?: unknown }).status) : Number.NaN;
+  const message = error instanceof Error ? error.message : '';
+  if ((error instanceof Error && error.name === 'AbortError') || /aborted/i.test(message)) return 'Stopped.';
+  if (status === 401) return 'The Anthropic API key was rejected. Check ANTHROPIC_API_KEY in .env.local.';
+  if (status === 403) return 'This API key does not have access to the configured model. Check ANTHROPIC_MODEL.';
+  if (status === 404) return 'The configured model was not found. Check ANTHROPIC_MODEL in .env.local.';
+  if (status === 429) return 'The Anthropic API rate limit was reached. Wait a minute and ask again.';
+  if (status === 529 || status === 503) return 'The model is temporarily overloaded. Try again in a moment.';
+  if (status >= 500) return 'The model service had an error. Try again in a moment.';
+  return 'Something went wrong while answering. Try again.';
+}
+
+export function auditLabel(audit: ParsedDegreeAudit | null): string | null {
+  if (!audit) return null;
+  const program = audit.header.degree ?? audit.header.majors[0] ?? 'Degree audit';
+  return `${prettyTitle(program)}${audit.header.isSample ? ' (sample)' : ''}`;
+}
+
+function textDelta(event: unknown): string | null {
+  if (!event || typeof event !== 'object') return null;
+  const e = event as { type?: unknown; delta?: { type?: unknown; text?: unknown } };
+  return e.type === 'content_block_delta' && e.delta?.type === 'text_delta' && typeof e.delta.text === 'string' ? e.delta.text : null;
+}
+
+type ApiMessage = { role: 'user' | 'assistant'; content: string | LlmContentBlock[] | Array<Record<string, unknown>> };
+
+export async function* runAdvisorTurn(input: AdvisorTurnInput): AsyncGenerator<StreamEvent> {
+  const now = input.now ?? new Date();
+  const mode = input.audit ? 'PERSONALIZED' : 'GENERAL';
+  yield { type: 'meta', mode, auditLabel: auditLabel(input.audit), ...(input.notice ? { notice: input.notice } : {}) };
+
+  const turns = input.turns.slice(-MAX_TURNS);
+  while (turns.length && turns[0].role !== 'user') turns.shift();
+  const question = turns[turns.length - 1]?.content ?? '';
+  const userTurns = turns.filter((t) => t.role === 'user');
+  const flags = mergeFlags(
+    scanMessageForEscalations(question, input.context),
+    auditEscalations(input.audit, input.context, { firstTurn: userTurns.length === 1, message: question }),
+  );
+  const emitted = new Set(flags.map((f) => f.id));
+  if (flags.length) yield { type: 'escalation', flags };
+
+  const system = buildSystemPrompt({
+    mode,
+    auditContext: input.audit ? buildAdvisorContext(input.audit) : null,
+    studentContext: input.context,
+    catalogEdition: input.catalog.edition,
+    today: now,
+    flags,
+  });
+  const tools = toolsForMode(mode);
+  const messages: ApiMessage[] = turns.map((t) => ({ role: t.role, content: t.content }));
+  const toolCtx = { audit: input.audit, context: input.context, catalog: input.catalog, now };
+  const toolResults: unknown[] = [];
+  let answer = '';
+  let stopReason: string | null = null;
+
+  for (let round = 0; round < MAX_TOOL_ROUNDS; round += 1) {
+    const body: Record<string, unknown> = {
+      model: input.model,
+      max_tokens: input.maxTokens,
+      system: [
+        { type: 'text', text: system.stable, cache_control: { type: 'ephemeral' } },
+        { type: 'text', text: system.turn },
+      ],
+      messages,
+      tools,
+    };
+    if (input.effort) body.output_config = { effort: input.effort };
+
+    const stream = input.client.messages.stream(body, { signal: input.signal });
+    let separatorPending = answer.length > 0;
+    for await (const event of stream) {
+      const delta = textDelta(event);
+      if (!delta) continue;
+      let text = delta;
+      if (separatorPending) {
+        text = (answer.endsWith('\n\n') ? '' : answer.endsWith('\n') ? '\n' : '\n\n') + text;
+        separatorPending = false;
+      }
+      answer += text;
+      yield { type: 'text', delta: text };
+    }
+    const message = await stream.finalMessage();
+    stopReason = message.stop_reason;
+    // The assistant content goes back verbatim (thinking blocks included) so the tool loop stays valid.
+    messages.push({ role: 'assistant', content: message.content });
+    if (message.stop_reason !== 'tool_use') break;
+
+    const results: Array<Record<string, unknown>> = [];
+    for (const block of message.content) {
+      if (block.type !== 'tool_use') continue;
+      const id = String(block.id ?? '');
+      const name = String(block.name ?? '');
+      yield { type: 'tool_start', id, name, label: TOOL_LABELS[name as keyof typeof TOOL_LABELS] ?? name };
+      const outcome = runTool(name, block.input, toolCtx);
+      toolResults.push(outcome.result);
+      yield { type: 'tool_end', id, name, ok: outcome.ok, summary: outcome.summary };
+      const fresh = outcome.escalations.filter((f) => !emitted.has(f.id));
+      if (fresh.length) {
+        for (const f of fresh) emitted.add(f.id);
+        yield { type: 'escalation', flags: fresh };
+      }
+      results.push({ type: 'tool_result', tool_use_id: id, content: JSON.stringify(outcome.result), ...(outcome.ok ? {} : { is_error: true }) });
+    }
+    messages.push({ role: 'user', content: results });
+    if (round === MAX_TOOL_ROUNDS - 1) {
+      const note = '\n\n_I reached the limit on calculations for one answer. Ask a narrower question and I’ll pick up from there._';
+      answer += note;
+      yield { type: 'text', delta: note };
+    }
+  }
+
+  if (stopReason === 'max_tokens') {
+    const note = '\n\n_I ran out of room for this answer. Ask me to continue._';
+    answer += note;
+    yield { type: 'text', delta: note };
+  } else if (stopReason === 'refusal') {
+    const note = '\n\n_I can’t help with that request._';
+    answer += note;
+    yield { type: 'text', delta: note };
+  }
+
+  yield {
+    type: 'verification',
+    result: verifyAnswer(answer, { audit: input.audit, catalog: input.catalog, toolResults, userText: userTurns.map((t) => t.content).join('\n') }),
+  };
+  yield { type: 'done', stopReason };
+}

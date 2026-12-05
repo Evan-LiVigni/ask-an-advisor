@@ -1,0 +1,194 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-fira), "Fira Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-bitter), "Bitter", Georgia, serif;
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-chip: var(--chip);
+  --color-red: var(--red);
+  --color-red-ink: var(--red-ink);
+  --color-red-wash: var(--red-wash);
+}
+
+:root {
+  --page: #eef0f3;
+  --panel: #ffffff;
+  --ink: #000000;
+  --text: #24272e;
+  --muted: #5b616d;
+  --line: #d6dae1;
+  --chip: #f3f4f6;
+  --red: #c8102e;
+  --red-ink: #9e0b22;
+  --red-wash: #fbedef;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --page: #111214;
+    --panel: #1a1c20;
+    --ink: #ffffff;
+    --text: #e3e5e9;
+    --muted: #a0a6b1;
+    --line: #33363d;
+    --chip: #24272c;
+    --red: #ef4b63;
+    --red-ink: #ff8a9b;
+    --red-wash: #35181e;
+    color-scheme: dark;
+  }
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--page);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* "In progress" everywhere: diagonal ink hatching. */
+.hatch {
+  background-image: repeating-linear-gradient(135deg, var(--ink) 0 1.5px, transparent 1.5px 4.5px);
+}
+
+:focus-visible {
+  outline: 2px solid var(--red);
+  outline-offset: 2px;
+}
+
+/* A cited audit section briefly lights up after the student clicks its citation. */
+.flash {
+  animation: flash 2.4s ease-out;
+}
+
+@keyframes flash {
+  0%,
+  35% {
+    background-color: var(--red-wash);
+    box-shadow: inset 3px 0 0 var(--red);
+  }
+  100% {
+    background-color: transparent;
+    box-shadow: inset 3px 0 0 transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flash {
+    animation: none;
+    background-color: var(--red-wash);
+    box-shadow: inset 3px 0 0 var(--red);
+  }
+}
+
+/* Advisor answers. */
+.advisor-md {
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--text);
+}
+.advisor-md > * + * {
+  margin-top: 0.75em;
+}
+.advisor-md h1,
+.advisor-md h2,
+.advisor-md h3,
+.advisor-md h4 {
+  font-family: var(--font-display);
+  color: var(--ink);
+  font-weight: 600;
+  line-height: 1.3;
+  margin-top: 1.3em;
+}
+.advisor-md h2 {
+  font-size: 1.15rem;
+}
+.advisor-md h3,
+.advisor-md h4 {
+  font-size: 1.02rem;
+}
+.advisor-md ul {
+  list-style: disc;
+  padding-left: 1.2rem;
+}
+.advisor-md ol {
+  list-style: decimal;
+  padding-left: 1.4rem;
+}
+.advisor-md li + li {
+  margin-top: 0.3em;
+}
+.advisor-md li::marker {
+  color: var(--muted);
+}
+.advisor-md strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.advisor-md code {
+  font-size: 0.9em;
+  background: var(--chip);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+.advisor-md .md-table {
+  overflow-x: auto;
+}
+.advisor-md table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.advisor-md th {
+  text-align: left;
+  font-weight: 600;
+  color: var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  padding: 6px 12px 6px 0;
+}
+.advisor-md td {
+  border-bottom: 1px solid var(--line);
+  padding: 7px 12px 7px 0;
+  vertical-align: top;
+}
+.advisor-md a {
+  color: var(--red-ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.cite-chip {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0.1em;
+  padding: 0 0.5em;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  font-size: 0.76em;
+  line-height: 1.7;
+  color: var(--muted);
+  white-space: nowrap;
+  vertical-align: 0.12em;
+  cursor: pointer;
+}
+.cite-chip:hover {
+  border-color: var(--red);
+  color: var(--red-ink);
+}

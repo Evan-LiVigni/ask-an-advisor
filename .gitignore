@@ -1,0 +1,17 @@
+# Packages (each teammate runs npm install to get these)
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local settings and secrets. API keys go in .env.local, which is never committed.
+.env
+.env*.local
+
+# Logs and system files
+npm-debug.log*
+.DS_Store
+Thumbs.db
