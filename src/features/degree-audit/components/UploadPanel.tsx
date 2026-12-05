@@ -1,6 +1,6 @@
 'use client';
 
-import { useRef, useState, type DragEvent, type FormEvent } from 'react';
+import { useRef, useState, type DragEvent, type FormEvent, type ReactNode } from 'react';
 import { uploadAudit, type AuditPayload } from '@/shared/client/api';
 
 interface Props {
@@ -8,11 +8,15 @@ interface Props {
   localModel: boolean;
   onLoaded: (payload: AuditPayload, file: File | null) => void;
   onCancel?: () => void;
+  /** Text for the onCancel link (default "Back to my current audit"). */
+  cancelLabel?: string;
+  /** Shown under the intro, e.g. the signed-in person's saved audits. */
+  children?: ReactNode;
 }
 
 const field = 'mt-1 w-full rounded-md border border-line bg-panel px-3 py-2 text-sm text-ink placeholder:text-muted/70';
 
-export function UploadPanel({ notice, localModel, onLoaded, onCancel }: Props) {
+export function UploadPanel({ notice, localModel, onLoaded, onCancel, cancelLabel = 'Back to my current audit', children }: Props) {
   const [file, setFile] = useState<File | null>(null);
   const [pasted, setPasted] = useState('');
   const [planningTerm, setPlanningTerm] = useState('');
@@ -78,6 +82,7 @@ export function UploadPanel({ notice, localModel, onLoaded, onCancel }: Props) {
             In Student Hub, open <span className="font-medium text-ink">My Degree Audit</span>, run your declared program, and save the audit as a PDF or HTML page. Every answer here is read from that file.
           </p>
           {notice && <p className="mt-4 rounded-md border border-line bg-chip px-3 py-2 text-sm text-ink">{notice}</p>}
+          {children}
 
           <label
             onDragOver={(e) => {
@@ -113,7 +118,7 @@ export function UploadPanel({ notice, localModel, onLoaded, onCancel }: Props) {
             </button>
             {onCancel && (
               <button type="button" onClick={onCancel} className="text-sm text-muted underline underline-offset-2">
-                Back to my current audit
+                {cancelLabel}
               </button>
             )}
           </div>

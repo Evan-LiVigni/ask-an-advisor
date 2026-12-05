@@ -4,7 +4,10 @@ import { getCatalog } from '@/shared/catalog/catalog-loader';
 import { getLlmClient } from '@/shared/llm/llm-client';
 import { getServerConfig } from '@/shared/server/config';
 import { jsonError, withSessionCookie } from '@/shared/server/http';
-import { allowRequest, getOrCreateSession, SESSION_COOKIE } from '@/features/auth/session-store';
+import { allowRequest } from '@/features/auth/session-store';
+import { accountSession } from '@/features/auth/account-session';
+import { addMessage, createChat, ownsChat } from '@/features/auth/saved-data';
+import { AnswerRecorder } from '@/features/chat/transcript';
 import type { ChatRequestBody, ChatTurn } from '@/shared/types/chat';
 
 export const runtime = 'nodejs';
@@ -45,8 +48,23 @@ export async function POST(request: NextRequest) {
   const turns = validateTurns(body?.messages);
   if (!turns) return jsonError(`Send 1–${MAX_TURNS} messages ending with your question, each under ${MAX_CHARS.toLocaleString()} characters.`, 400);
 
-  const { session } = getOrCreateSession(request.cookies.get(SESSION_COOKIE)?.value);
+  const { session: maybeSession, user } = await accountSession(request, { create: true });
+  const session = maybeSession!;
   if (!allowRequest(session)) return jsonError('Too many questions in a short time. Wait a few minutes and try again.', 429);
+
+  // Signed in: add this question to their saved chat (or start one) before answering.
+  const question = turns[turns.length - 1].content;
+  let saved: { id: string; title: string } | null = null;
+  if (user) {
+    const requested = typeof body.chatId === 'string' && body.chatId ? body.chatId : null;
+    try {
+      if (requested && !ownsChat(user.email, requested)) return jsonError("That chat isn't available. Start a new chat.", 404);
+      saved = requested ? { id: requested, title: '' } : createChat(user.email, question, session.savedAuditId ?? null, user.name);
+      addMessage(user.email, saved.id, { role: 'user', content: question });
+    } catch {
+      saved = null; // saving is unavailable (e.g. Node too old); answer anyway
+    }
+  }
 
   const abort = new AbortController();
   request.signal.addEventListener('abort', () => abort.abort());
@@ -56,6 +74,8 @@ export async function POST(request: NextRequest) {
   const stream = new ReadableStream<Uint8Array>({
     async start(controller) {
       const send = (event: unknown) => controller.enqueue(encoder.encode(`${JSON.stringify(event)}\n`));
+      const recorder = new AnswerRecorder();
+      if (saved) send({ type: 'chat', chatId: saved.id, title: saved.title });
       try {
         for await (const event of runAdvisorTurn({
           turns,
@@ -69,11 +89,25 @@ export async function POST(request: NextRequest) {
           signal: abort.signal,
           notice: body.expectsAudit && !session.audit ? 'AUDIT_EXPIRED' : undefined,
         })) {
+          recorder.add(event);
           send(event);
         }
       } catch (error) {
-        if (!abort.signal.aborted) send({ type: 'error', message: friendlyError(error) });
+        if (!abort.signal.aborted) {
+          const event = { type: 'error' as const, message: friendlyError(error) };
+          recorder.add(event);
+          send(event);
+        }
       } finally {
+        if (abort.signal.aborted) recorder.stopped();
+        const answer = recorder.result();
+        if (saved && user && answer) {
+          try {
+            addMessage(user.email, saved.id, answer);
+          } catch {
+            // The answer was shown; only saving it failed.
+          }
+        }
         try {
           controller.close();
         } catch {

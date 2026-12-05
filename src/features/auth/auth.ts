@@ -2,8 +2,8 @@
  * Google sign-in through Auth.js (next-auth v5).
  *
  * Reads AUTH_SECRET, AUTH_GOOGLE_ID and AUTH_GOOGLE_SECRET from .env.local. The signed-in user is
- * kept in an encrypted, httpOnly cookie (a "JWT session"), so sign-in needs no database. Saved
- * chats will add one and store them under session.user.id.
+ * kept in an encrypted, httpOnly cookie (a "JWT session"). Their saved audits and chats live in the
+ * database under their email (see saved-data.ts).
  *
  * The student's name and email stay in that cookie and on the page. They are never sent to the AI.
  */

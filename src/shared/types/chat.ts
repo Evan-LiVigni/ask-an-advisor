@@ -12,6 +12,49 @@ export interface ChatRequestBody {
   messages: ChatTurn[];
   /** The browser believes an audit is attached; lets the server report an expired session. */
   expectsAudit?: boolean;
+  /** Saved chat to add this question to (signed-in users). Omit to start a new one. */
+  chatId?: string | null;
+}
+
+/** A tool the advisor ran for an answer, as the chat shows it. */
+export interface ToolRun {
+  label: string;
+  summary?: string;
+  ok?: boolean;
+}
+
+/** One saved question or answer. Answers keep what the chat showed beside them. */
+export interface SavedChatMessage {
+  role: 'user' | 'assistant';
+  content: string;
+  createdAt: string;
+  tools?: ToolRun[];
+  flags?: EscalationFlag[];
+  sources?: WebSource[];
+  verification?: AnswerVerification;
+  error?: string;
+}
+
+export interface SavedChatSummary {
+  id: string;
+  title: string;
+  updatedAt: string;
+  messageCount: number;
+}
+
+export interface SavedChat {
+  id: string;
+  title: string;
+  messages: SavedChatMessage[];
+}
+
+export interface SavedAuditSummary {
+  id: string;
+  /** Program name from the audit, e.g. "Business Administration, BSBA (Boston)". */
+  label: string;
+  fileName: string | null;
+  uploadedAt: string;
+  active: boolean;
 }
 
 /** Name of any tool a feature registers (see src/shared/tools/types.ts). */
@@ -62,6 +105,7 @@ export interface AnswerVerification {
 /** Newline-delimited JSON events streamed from POST /api/chat. */
 export type StreamEvent =
   | { type: 'meta'; mode: AdvisorMode; auditLabel: string | null; notice?: 'AUDIT_EXPIRED' }
+  | { type: 'chat'; chatId: string; title: string }
   | { type: 'escalation'; flags: EscalationFlag[] }
   | { type: 'text'; delta: string }
   | { type: 'tool_start'; id: string; name: string; label: string }

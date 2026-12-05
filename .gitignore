@@ -24,4 +24,8 @@ pipeline/website-search/outputs/*
 
 # Local databases (sign-in and saved chats, item 1)
 *.db
+*.db-wal
+*.db-shm
 *.sqlite
+# Saved chats and audits (src/features/auth/db.ts)
+.data/

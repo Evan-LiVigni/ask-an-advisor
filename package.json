@@ -4,7 +4,7 @@
   "private": true,
   "description": "Ask an Advisor: a degree-audit-aware advising assistant for Northeastern University undergraduates (unofficial student prototype).",
   "engines": {
-    "node": ">=20.9.0"
+    "node": ">=22.13.0"
   },
   "scripts": {
     "dev": "next dev",

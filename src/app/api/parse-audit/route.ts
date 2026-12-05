@@ -1,14 +1,14 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { SAMPLE_AUDIT_TEXT, SAMPLE_STUDENT_CONTEXT } from '@/features/degree-audit/sample-audit';
 import { friendlyError } from '@/features/chat/engine';
-import { suggestPrompts } from '@/features/chat/suggestions';
 import { buildAuditFromLines, confidenceRank, parseDegreeAudit } from '@/features/degree-audit/parser';
 import { restructureWithClaude } from '@/features/degree-audit/parser/assist';
-import { getCatalog } from '@/shared/catalog/catalog-loader';
 import { getLlmClient } from '@/shared/llm/llm-client';
 import { getServerConfig } from '@/shared/server/config';
 import { jsonError, withSessionCookie } from '@/shared/server/http';
-import { allowRequest, attachAudit, expiresAt, getOrCreateSession, SESSION_COOKIE } from '@/features/auth/session-store';
+import { allowRequest, attachAudit } from '@/features/auth/session-store';
+import { accountSession, sessionPayload } from '@/features/auth/account-session';
+import { saveAudit } from '@/features/auth/saved-data';
 import { sanitizeStudentContext } from '@/shared/student-context';
 
 export const runtime = 'nodejs';
@@ -19,7 +19,8 @@ const ACCEPTED_NAME = /\.(pdf|html?|txt)$/i;
 /** POST multipart (file | text, context, assist) or JSON ({ text | sample, context }). */
 export async function POST(request: NextRequest) {
   const config = getServerConfig();
-  const { session } = getOrCreateSession(request.cookies.get(SESSION_COOKIE)?.value);
+  const state = await accountSession(request, { create: true });
+  const session = state.session!;
   if (!allowRequest(session)) return jsonError('Too many requests. Wait a few minutes and try again.', 429);
 
   let bytes: Uint8Array | null = null;
@@ -90,14 +91,17 @@ export async function POST(request: NextRequest) {
   }
 
   const context = sanitizeStudentContext(contextInput, audit);
+  const reReading = assist ? session.savedAuditId : null;
   attachAudit(session, audit, context);
-  const res = NextResponse.json({
-    audit,
-    context,
-    expiresAt: expiresAt(session),
-    suggestions: suggestPrompts(audit, context, getCatalog()),
-    assistAvailable: config.provider === 'ollama' || Boolean(config.apiKey),
-    provider: config.provider,
-  });
+  session.savedAuditId = null;
+  if (state.user) {
+    // Save it to the person's account so they don't have to upload it again.
+    try {
+      session.savedAuditId = saveAudit(state.user.email, { audit, context, fileName, replaceId: reReading }, state.user.name);
+    } catch (error) {
+      state.saveProblem = error instanceof Error ? error.message : String(error);
+    }
+  }
+  const res = NextResponse.json(sessionPayload(state));
   return withSessionCookie(res, session.sessionId, config.sessionTtlMinutes * 60);
 }

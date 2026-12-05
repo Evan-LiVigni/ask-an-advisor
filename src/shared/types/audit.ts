@@ -303,6 +303,12 @@ export interface ChatSessionState {
   lastSeenAt: number;
   /** Timestamps of recent requests, for per-session rate limiting. */
   requestLog: number[];
+  /** Signed-in owner of this browser session (their email), if any. */
+  ownerEmail?: string | null;
+  /** The saved copy of the attached audit, for signed-in users. */
+  savedAuditId?: string | null;
+  /** Set once the signed-in user's saved audit has been looked up, so it isn't restored twice. */
+  restoreChecked?: boolean;
 }
 
 /* ------------------------------------------------------------------------------------------------

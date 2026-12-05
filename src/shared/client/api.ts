@@ -1,6 +1,6 @@
 /** Browser-side API client. Same-origin requests; the session lives in an httpOnly cookie. */
 import type { ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
-import type { ChatRequestBody, StreamEvent } from '@/shared/types/chat';
+import type { ChatRequestBody, SavedAuditSummary, SavedChat, SavedChatSummary, StreamEvent } from '@/shared/types/chat';
 
 export interface SessionPayload {
   hasAudit: boolean;
@@ -10,6 +10,11 @@ export interface SessionPayload {
   suggestions: string[];
   assistAvailable: boolean;
   provider: 'ollama' | 'anthropic';
+  /** Signed in with Google: audits and chats are saved to the account. */
+  signedIn: boolean;
+  savedAudits: SavedAuditSummary[];
+  /** Why saving isn't working, if it isn't. */
+  saveProblem: string | null;
 }
 
 export interface AuditPayload {
@@ -19,6 +24,9 @@ export interface AuditPayload {
   suggestions: string[];
   assistAvailable: boolean;
   provider: 'ollama' | 'anthropic';
+  signedIn: boolean;
+  savedAudits: SavedAuditSummary[];
+  saveProblem: string | null;
 }
 
 async function readError(res: Response): Promise<string> {
@@ -96,4 +104,31 @@ export async function streamChat(body: ChatRequestBody, onEvent: (event: StreamE
     }
   }
   emit(buffer);
+}
+
+// ---------- saved audits and chats (signed-in users) ----------
+
+async function json<T>(res: Response): Promise<T> {
+  if (!res.ok) throw new Error(await readError(res));
+  return (await res.json()) as T;
+}
+
+export const openSavedAudit = async (id: string): Promise<SessionPayload> =>
+  json(await fetch('/api/audits', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id }), credentials: 'same-origin' }));
+
+export const deleteSavedAudit = async (id: string): Promise<SessionPayload> =>
+  json(await fetch(`/api/audits?id=${encodeURIComponent(id)}`, { method: 'DELETE', credentials: 'same-origin' }));
+
+export const fetchChats = async (): Promise<SavedChatSummary[]> =>
+  (await json<{ chats: SavedChatSummary[] }>(await fetch('/api/chats', { credentials: 'same-origin', cache: 'no-store' }))).chats;
+
+export const fetchChat = async (id: string): Promise<SavedChat> =>
+  json(await fetch(`/api/chats/${encodeURIComponent(id)}`, { credentials: 'same-origin', cache: 'no-store' }));
+
+export async function deleteChat(id: string): Promise<void> {
+  await json(await fetch(`/api/chats/${encodeURIComponent(id)}`, { method: 'DELETE', credentials: 'same-origin' }));
+}
+
+export async function deleteAllSavedData(): Promise<void> {
+  await json(await fetch('/api/account', { method: 'DELETE', credentials: 'same-origin' }));
 }

@@ -1,19 +1,43 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
-import { clearAuditData, fetchSession, saveStudentContext, uploadAudit, type AuditPayload } from '@/shared/client/api';
+import {
+  clearAuditData,
+  deleteAllSavedData,
+  deleteChat,
+  deleteSavedAudit,
+  fetchChat,
+  fetchChats,
+  fetchSession,
+  openSavedAudit,
+  saveStudentContext,
+  uploadAudit,
+  type AuditPayload,
+  type SessionPayload,
+} from '@/shared/client/api';
 import { prettyTitle } from '@/shared/format';
 import type { ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
+import type { SavedAuditSummary, SavedChatSummary } from '@/shared/types/chat';
 import { AuditPanel } from '@/features/degree-audit/components/AuditPanel';
 import { ChatPanel, type ChatUiMessage } from '@/features/chat/components/ChatPanel';
+import { toUiMessages } from '@/features/chat/transcript';
 import { UploadPanel } from '@/features/degree-audit/components/UploadPanel';
 import type { AccountView } from '@/features/auth/access';
 import { AccountMenu } from '@/features/auth/components/AccountMenu';
+import { PastChats } from '@/features/auth/components/PastChats';
+import { SavedAudits } from '@/features/auth/components/SavedAudits';
 
 type Phase = 'loading' | 'upload' | 'dashboard';
+type View = 'progress' | 'ask' | 'history';
 
-/** account: who's signed in (from src/app/page.tsx), or null when sign-in is turned off. */
+const errorText = (error: unknown, fallback: string) => (error instanceof Error ? error.message : fallback);
+
+/**
+ * The whole page after sign-in. Left: the degree audit. Middle: the chat. Right (signed-in users):
+ * past chats. account comes from src/app/page.tsx; it's null when sign-in is turned off.
+ */
 export function AdvisorApp({ account = null }: { account?: AccountView }) {
+  const signedIn = account?.kind === 'user';
   const [phase, setPhase] = useState<Phase>('loading');
   const [audit, setAudit] = useState<ParsedDegreeAudit | null>(null);
   const [context, setContext] = useState<StudentContext | null>(null);
@@ -22,45 +46,69 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
   const [provider, setProvider] = useState<'ollama' | 'anthropic'>('ollama');
   const [messages, setMessages] = useState<ChatUiMessage[]>([]);
   const [highlightId, setHighlightId] = useState<string | null>(null);
-  const [tab, setTab] = useState<'progress' | 'ask'>('progress');
+  const [tab, setTab] = useState<View>('progress');
   const [lastFile, setLastFile] = useState<File | null>(null);
   const [assistBusy, setAssistBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
+  // Saved data (signed-in users)
+  const [savedAudits, setSavedAudits] = useState<SavedAuditSummary[]>([]);
+  const [chats, setChats] = useState<SavedChatSummary[]>([]);
+  const [chatId, setChatId] = useState<string | null>(null);
+  const [saveProblem, setSaveProblem] = useState<string | null>(null);
+  const [streaming, setStreaming] = useState(false);
+  const [busy, setBusy] = useState(false);
+
+  const applySession = useCallback((s: SessionPayload | AuditPayload) => {
+    setAudit(s.audit);
+    setContext(s.audit ? s.context : null);
+    setSuggestions(s.suggestions);
+    setAssistAvailable(s.assistAvailable);
+    setProvider(s.provider);
+    setSavedAudits(s.savedAudits ?? []);
+    setSaveProblem(s.saveProblem ?? null);
+  }, []);
+
+  const refreshChats = useCallback(async () => {
+    if (!signedIn) return;
+    try {
+      setChats(await fetchChats());
+    } catch (error) {
+      setSaveProblem(errorText(error, "Past chats couldn't be loaded."));
+    }
+  }, [signedIn]);
 
   useEffect(() => {
     let cancelled = false;
     fetchSession()
       .then((s) => {
         if (cancelled) return;
-        setAssistAvailable(s.assistAvailable);
-        setProvider(s.provider);
-        setSuggestions(s.suggestions);
-        if (s.audit && s.context) {
-          setAudit(s.audit);
-          setContext(s.context);
-          setPhase('dashboard');
-        } else {
-          setPhase('upload');
-        }
+        applySession(s);
+        // Signed-in people land on the chat with their past chats beside it, audit or not.
+        setPhase(s.audit || signedIn ? 'dashboard' : 'upload');
       })
       .catch(() => !cancelled && setPhase('upload'));
+    void refreshChats();
     return () => {
       cancelled = true;
     };
+  }, [applySession, refreshChats, signedIn]);
+
+  const startNewChat = useCallback(() => {
+    setMessages([]);
+    setChatId(null);
   }, []);
 
-  const applyPayload = useCallback((p: AuditPayload, file: File | null) => {
-    setAudit(p.audit);
-    setContext(p.context);
-    setSuggestions(p.suggestions);
-    setAssistAvailable(p.assistAvailable);
-    setProvider(p.provider);
-    setMessages([]);
-    setLastFile(file);
-    setNotice(null);
-    setTab('progress');
-    setPhase('dashboard');
-  }, []);
+  const applyPayload = useCallback(
+    (p: AuditPayload, file: File | null) => {
+      applySession(p);
+      startNewChat();
+      setLastFile(file);
+      setNotice(null);
+      setTab('progress');
+      setPhase('dashboard');
+    },
+    [applySession, startNewChat],
+  );
 
   const handleCite = useCallback((id: string) => {
     setTab('progress');
@@ -74,11 +122,12 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
     await clearAuditData().catch(() => undefined);
     setAudit(null);
     setContext(null);
-    setMessages([]);
+    startNewChat();
     setLastFile(null);
-    setNotice('Your audit and planning details were cleared from the server.');
+    setNotice(signedIn ? 'Your audit was cleared and removed from your saved audits.' : 'Your audit and planning details were cleared from the server.');
+    if (signedIn) await fetchSession().then(applySession).catch(() => undefined);
     setPhase('upload');
-  }, []);
+  }, [applySession, signedIn, startNewChat]);
 
   const handleExpired = useCallback(() => {
     setAudit(null);
@@ -93,7 +142,7 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
     try {
       applyPayload(await uploadAudit({ file: lastFile, assist: true, context }), lastFile);
     } catch (error) {
-      setNotice(error instanceof Error ? error.message : 'AI-assisted reading failed.');
+      setNotice(errorText(error, 'AI-assisted reading failed.'));
     } finally {
       setAssistBusy(false);
     }
@@ -105,7 +154,105 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
     setSuggestions(s.suggestions);
   }, []);
 
+  // ---------- saved audits and chats ----------
+
+  const handleOpenAudit = useCallback(
+    async (id: string) => {
+      setBusy(true);
+      try {
+        const s = await openSavedAudit(id);
+        applySession(s);
+        startNewChat();
+        setLastFile(null);
+        setNotice(null);
+        setTab('progress');
+        setPhase('dashboard');
+      } catch (error) {
+        setNotice(errorText(error, "That saved audit couldn't be opened."));
+      } finally {
+        setBusy(false);
+      }
+    },
+    [applySession, startNewChat],
+  );
+
+  const handleDeleteAudit = useCallback(
+    async (id: string) => {
+      setBusy(true);
+      try {
+        applySession(await deleteSavedAudit(id));
+      } catch (error) {
+        setNotice(errorText(error, "That saved audit couldn't be deleted."));
+      } finally {
+        setBusy(false);
+      }
+    },
+    [applySession],
+  );
+
+  const handleSaved = useCallback(
+    (id: string) => {
+      setChatId(id);
+      void refreshChats();
+    },
+    [refreshChats],
+  );
+
+  const handleOpenChat = useCallback(
+    async (id: string) => {
+      if (streaming) return;
+      try {
+        const chat = await fetchChat(id);
+        setMessages(toUiMessages(chat.messages, chat.id) as ChatUiMessage[]);
+        setChatId(chat.id);
+        setTab('ask');
+        if (phase !== 'dashboard') setPhase('dashboard');
+      } catch (error) {
+        setSaveProblem(errorText(error, "That chat couldn't be opened."));
+        void refreshChats();
+      }
+    },
+    [phase, refreshChats, streaming],
+  );
+
+  const handleDeleteChat = useCallback(
+    async (id: string) => {
+      try {
+        await deleteChat(id);
+        if (id === chatId) startNewChat();
+      } catch (error) {
+        setSaveProblem(errorText(error, "That chat couldn't be deleted."));
+      }
+      void refreshChats();
+    },
+    [chatId, refreshChats, startNewChat],
+  );
+
+  const handleDeleteAll = useCallback(async () => {
+    try {
+      await deleteAllSavedData();
+      setChats([]);
+      setSavedAudits([]);
+      setAudit(null);
+      setContext(null);
+      startNewChat();
+      setLastFile(null);
+      setNotice('All your saved chats and audits were deleted.');
+      setPhase('upload');
+    } catch (error) {
+      setSaveProblem(errorText(error, "Your saved data couldn't be deleted."));
+    }
+  }, [startNewChat]);
+
+  const handleNewChat = useCallback(() => {
+    startNewChat();
+    setTab('ask');
+    if (phase !== 'dashboard') setPhase('dashboard');
+  }, [phase, startNewChat]);
+
   const program = audit ? prettyTitle(audit.header.degree ?? audit.header.majors[0] ?? 'Degree audit') : null;
+  const views: View[] = signedIn ? ['progress', 'ask', 'history'] : ['progress', 'ask'];
+  const viewName: Record<View, string> = { progress: audit ? 'Your progress' : 'Your audit', ask: 'Ask an advisor', history: 'Past chats' };
 
   return (
     <div className="flex h-dvh flex-col bg-page text-text">
@@ -115,7 +262,7 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
           <span className="hidden truncate text-sm text-muted md:inline">{program ?? 'Degree audit assistant for Northeastern undergraduates'}</span>
         </div>
         <div className="flex shrink-0 items-center gap-2">
-          {phase === 'dashboard' && (
+          {phase === 'dashboard' && audit && (
             <>
               <button type="button" onClick={() => setPhase('upload')} className="rounded-md px-2.5 py-1.5 text-sm text-ink hover:bg-chip">
                 Replace<span className="hidden sm:inline"> audit</span>
@@ -125,7 +272,7 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
               </button>
             </>
           )}
-          {account && phase === 'dashboard' && <span aria-hidden="true" className="mx-1 h-5 w-px bg-line" />}
+          {account && phase === 'dashboard' && audit && <span aria-hidden="true" className="mx-1 h-5 w-px bg-line" />}
           <AccountMenu account={account} />
         </div>
       </header>
@@ -137,14 +284,17 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
           notice={notice}
           localModel={provider === 'ollama'}
           onLoaded={applyPayload}
-          onCancel={audit ? () => setPhase('dashboard') : undefined}
-        />
+          onCancel={() => setPhase('dashboard')}
+          cancelLabel={audit ? 'Back to my current audit' : 'Skip for now and ask a general question'}
+        >
+          {signedIn && <SavedAudits audits={savedAudits} busy={busy} onOpen={handleOpenAudit} onDelete={handleDeleteAudit} />}
+        </UploadPanel>
       )}
 
-      {phase === 'dashboard' && audit && context && (
+      {phase === 'dashboard' && (
         <>
           <nav className="flex shrink-0 border-b border-line bg-panel lg:hidden" aria-label="Views">
-            {(['progress', 'ask'] as const).map((t) => (
+            {views.map((t) => (
               <button
                 key={t}
                 type="button"
@@ -152,26 +302,63 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
                 aria-current={tab === t ? 'page' : undefined}
                 className={`flex-1 py-2.5 text-sm font-medium ${tab === t ? 'border-b-2 border-red text-ink' : 'text-muted'}`}
               >
-                {t === 'progress' ? 'Your progress' : 'Ask an advisor'}
+                {viewName[t]}
               </button>
             ))}
           </nav>
-          <main className="grid min-h-0 flex-1 lg:grid-cols-[minmax(440px,46%)_1fr]">
+          <main className={`grid min-h-0 flex-1 ${signedIn ? 'lg:grid-cols-[minmax(380px,40%)_1fr_minmax(220px,17rem)]' : 'lg:grid-cols-[minmax(440px,46%)_1fr]'}`}>
             <section aria-label="Degree audit summary" className={`min-h-0 overflow-y-auto bg-panel lg:block lg:border-r lg:border-line ${tab === 'progress' ? 'block' : 'hidden'}`}>
-              <AuditPanel
-                audit={audit}
-                context={context}
-                highlightId={highlightId}
-                onCite={handleCite}
-                onSaveContext={handleSaveContext}
-                canAssist={assistAvailable && Boolean(lastFile)}
-                assistBusy={assistBusy}
-                onAssist={handleAssist}
-              />
+              {audit && context ? (
+                <AuditPanel
+                  audit={audit}
+                  context={context}
+                  highlightId={highlightId}
+                  onCite={handleCite}
+                  onSaveContext={handleSaveContext}
+                  canAssist={assistAvailable && Boolean(lastFile)}
+                  assistBusy={assistBusy}
+                  onAssist={handleAssist}
+                />
+              ) : (
+                <div className="p-8">
+                  <h2 className="font-display text-xl font-semibold text-ink">No degree audit yet</h2>
+                  <p className="mt-2 max-w-prose text-sm leading-relaxed text-muted">
+                    You can ask general questions about Northeastern policy now. Add your audit for answers about your own credits, requirements and plans.
+                  </p>
+                  <button type="button" onClick={() => setPhase('upload')} className="mt-5 rounded-md bg-red px-4 py-2.5 text-sm font-semibold text-white hover:bg-red-ink">
+                    Add your degree audit
+                  </button>
+                  {signedIn && <SavedAudits audits={savedAudits} busy={busy} onOpen={handleOpenAudit} onDelete={handleDeleteAudit} />}
+                </div>
+              )}
             </section>
             <section aria-label="Ask an advisor" className={`min-h-0 flex-col bg-panel lg:flex ${tab === 'ask' ? 'flex' : 'hidden'}`}>
-              <ChatPanel audit={audit} messages={messages} setMessages={setMessages} suggestions={suggestions} onCite={handleCite} onAuditExpired={handleExpired} />
+              <ChatPanel
+                audit={audit}
+                messages={messages}
+                setMessages={setMessages}
+                suggestions={suggestions}
+                onCite={handleCite}
+                onAuditExpired={handleExpired}
+                chatId={chatId}
+                onSaved={handleSaved}
+                onStreamingChange={setStreaming}
+              />
             </section>
+            {signedIn && (
+              <section aria-label="Past chats" className={`min-h-0 bg-panel lg:block lg:border-l lg:border-line ${tab === 'history' ? 'block' : 'hidden'}`}>
+                <PastChats
+                  chats={chats}
+                  activeId={chatId}
+                  disabled={streaming}
+                  problem={saveProblem}
+                  onNew={handleNewChat}
+                  onOpen={handleOpenChat}
+                  onDelete={handleDeleteChat}
+                  onDeleteAll={handleDeleteAll}
+                />
+              </section>
+            )}
           </main>
         </>
       )}

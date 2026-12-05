@@ -28,12 +28,17 @@ interface Props {
   suggestions: string[];
   onCite: (id: string) => void;
   onAuditExpired: () => void;
+  /** Saved chat these messages belong to (signed-in users), or null for a new one. */
+  chatId?: string | null;
+  /** The server saved this question to a chat (new or existing), and again once the answer is saved. */
+  onSaved?: (chatId: string) => void;
+  onStreamingChange?: (streaming: boolean) => void;
 }
 
 let counter = 0;
 const uid = () => `m${Date.now().toString(36)}${(counter += 1)}`;
 
-export function ChatPanel({ audit, messages, setMessages, suggestions, onCite, onAuditExpired }: Props) {
+export function ChatPanel({ audit, messages, setMessages, suggestions, onCite, onAuditExpired, chatId = null, onSaved, onStreamingChange }: Props) {
   const [draft, setDraft] = useState('');
   const [streaming, setStreaming] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
@@ -56,13 +61,19 @@ export function ChatPanel({ audit, messages, setMessages, suggestions, onCite, o
     setMessages((prev) => [...prev, user, { id: assistantId, role: 'assistant', content: '', tools: [], flags: [], pending: true }]);
     setDraft('');
     setStreaming(true);
+    onStreamingChange?.(true);
+    let savedTo: string | null = null;
     const controller = new AbortController();
     abortRef.current = controller;
     try {
       await streamChat(
-        { messages: history, expectsAudit: Boolean(audit) },
+        { messages: history, expectsAudit: Boolean(audit), chatId },
         (event) => {
           switch (event.type) {
+            case 'chat':
+              savedTo = event.chatId;
+              onSaved?.(event.chatId);
+              break;
             case 'meta':
               if (event.notice === 'AUDIT_EXPIRED') onAuditExpired();
               break;
@@ -99,7 +110,9 @@ export function ChatPanel({ audit, messages, setMessages, suggestions, onCite, o
     } finally {
       update(assistantId, (m) => ({ ...m, pending: false }));
       setStreaming(false);
+      onStreamingChange?.(false);
       abortRef.current = null;
+      if (savedTo) onSaved?.(savedTo);
     }
   }
 

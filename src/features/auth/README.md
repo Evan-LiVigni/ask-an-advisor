@@ -1,13 +1,31 @@
 # Sign-in and saved chats (item 1)
 
-**Owner:** Evan · **Status:** Google sign-in built; saved chats next
+**Owner:** Evan · **Status:** built
 
 ## What works now
 
 - With Google keys in `.env.local`, the app opens on a **Sign in** screen: **Continue with Google**, or **Continue without an account**.
-- Once in, the top right shows the person's initials and name and a **Sign out** button. Signing out also wipes their uploaded audit from memory.
-- Without the keys, the app runs exactly as before with no sign-in, so teammates can work without setting this up.
-- Nothing is saved yet. The signed-in person is kept in an encrypted cookie (Auth.js "JWT session"), so there's no database yet.
+- **Everything a signed-in person does is saved under their email.** Every question and answer goes into a chat they can reopen from **Past chats** on the right and keep going. Every audit they upload is saved, so the next visit opens straight to it with no re-upload (up to 5 saved audits; switch between them from the upload screen).
+- Signed-in people land on the chat with past chats beside it, even before adding an audit. The chat answers general questions without an audit.
+- **Clear audit data** deletes the saved copy of that audit. **Delete all my saved data** (bottom of Past chats) deletes everything for that email. Signing out wipes the audit from memory.
+- Guests (and everyone, when the keys aren't set) work exactly as before: nothing is saved.
+
+## How saving works
+
+```
+Google sign-in → email (lowercased) is the key for everything below
+  .data/ask-an-advisor.db   one SQLite file on this computer; git ignores it
+    users      email, name, first and last visit
+    audits     each uploaded audit and its planning details      (encrypted)
+    chats      one row per conversation, titled by its first question (encrypted)
+    messages   every question and answer, with the tools, sources and checks shown beside it (encrypted)
+```
+
+- **SQLite comes with Node.js 22.13 and later**, so there's nothing to install. Node prints one "SQLite is an experimental feature" warning when the server starts; that's expected.
+- **Encryption:** contents are sealed with AES-256-GCM using a key made from `AUTH_SECRET`. The file alone shows only emails, ids and dates. Changing `AUTH_SECRET` makes old saved data unreadable (it shows as "Unreadable"), so keep it the same.
+- **Only the owner sees their data.** Every database query includes the signed-in email, and the API answers 404 for anyone else's chat or audit.
+- **Restoring:** the audit still lives in memory while someone is using the app (`session-store.ts`). When that copy is missing (after the 60-minute timeout, a restart, or a new visit), `account-session.ts` reopens their most recently used saved audit.
+- The original PDF isn't stored, only what was read from it. That's all the app needs, and it keeps the student's name and NUID out of the file. (**Try AI-assisted reading** needs the file, so it appears only right after an upload.)
 
 ## Turn it on (about 10 minutes, once)
 
@@ -35,29 +53,27 @@ Teammates either get the same three values from you privately (never in Git or a
 
 | File | Purpose |
 |---|---|
-| `auth.ts` | Auth.js setup: the Google provider and the user id (`google:<account id>`) |
+| `auth.ts` | Auth.js setup with the Google provider |
 | `access.ts` | Rules: is sign-in on, who may sign in, error messages |
-| `user.ts` | `currentUser()` for pages and API routes; saved chats will use its `id` |
+| `user.ts` | `currentUser()`: the signed-in email and name, for pages and API routes |
 | `actions.ts` | The sign-in, guest and sign-out buttons' server actions |
-| `components/SignInScreen.tsx` | The sign-in screen |
-| `components/AccountMenu.tsx` | Name and Sign out (or Guest and Sign in) in the page header |
-| `session-store.ts` | The uploaded audit, kept in memory for 60 minutes |
-| `../../app/api/auth/[...nextauth]/route.ts` | Auth.js's own endpoints, including the one Google sends people back to |
+| `db.ts` | Opens the SQLite file and creates the tables |
+| `vault.ts` | Encrypts and decrypts saved content |
+| `saved-data.ts` | Save, list, open and delete audits and chats, always for one email |
+| `account-session.ts` | Joins the signed-in person to the in-memory session and restores their saved audit |
+| `session-store.ts` | The audit in memory while the app is in use |
+| `components/SignInScreen.tsx`, `AccountMenu.tsx` | Sign-in screen; name and Sign out in the header |
+| `components/PastChats.tsx`, `SavedAudits.tsx` | Past chats panel; saved audits list |
 
-## Next: saved chats
-
-1. **Database.** SQLite (one file on the laptop) is enough for localhost. Three tables: users, audits (the parsed, de-identified audit) and chats (each question and answer), all keyed by `currentUser().id`.
-2. **Save as you go.** In `src/app/api/chat/route.ts`, after each answer, save the question and answer for a signed-in user. Guests stay unsaved.
-3. **Past chats panel.** `src/app/api/chats/route.ts` (list, open, delete) and `components/PastChats.tsx` on the right of the page (see `src/shell/README.md`).
-4. **Saved audits.** Keep the functions `session-store.ts` exports today so the API routes don't change, and back them with the database for signed-in users.
-5. **Delete my data.** A button that removes the user's audits and chats.
+API routes: `src/app/api/chats` (list), `src/app/api/chats/[id]` (open, delete), `src/app/api/audits` (open, delete a saved audit), `src/app/api/account` (delete everything). `src/app/api/chat` saves each question and answer for signed-in users, and `src/app/api/parse-audit` saves each upload.
 
 ## Watch out
 
-- The README promises audits are never written to disk. Saving them breaks that promise: encrypt saved audits, keep the database file out of Git (`*.db` and `*.sqlite` are already ignored), and update the README's privacy section.
-- The person's name and email must never go into the AI prompt. Only `user.id` should reach the database.
-- Sign-in secrets go in `.env.local` only.
+- The person's name and email never go into the AI prompt. Only the email reaches the database, as the key.
+- Sign-in secrets go in `.env.local` only. Back up `.data/` if you want to keep saved chats when you move computers.
+- To start fresh, stop the app and delete the `.data` folder.
 
 ## Tests
 
-`tests/auth.test.ts` covers when sign-in turns on, the allowed-domain rule and the error messages. For saved chats, add tests with a throwaway database: save, list and delete a chat; one user can't open another's chat.
+- `tests/auth.test.ts`: when sign-in turns on, the allowed-domain rule and the error messages.
+- `tests/saved-data.test.ts` (throwaway database): saving and restoring audits, the 5-audit limit, chat history in order, one person can't open, add to or delete another's chat or audit, the database file holds no readable questions or audits, and Delete all my saved data.
