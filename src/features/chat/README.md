@@ -29,9 +29,11 @@ Advisor flags live in `src/shared/escalations.ts`, because tools in other featur
 
 The email holds the question, why it was flagged, the AI's answer and the program name. Never the student's name, NUID or full audit.
 
-## Planned: when website search lands
+## Web page citations
 
-`search_university_pages` will need to fetch an embedding, which is asynchronous. When it arrives, make `runTool` in `tool-registry.ts` async, `await` it in `engine.ts`, and update `tests/tools.test.ts`.
+`search_university_pages` (from `src/features/website-search/`) numbers each passage it returns for the turn. The answer cites them as `[src:3]`; the engine sends the list to the browser as a `sources` event, `ChatPanel` turns each `[src:N]` into a numbered link and lists the cited pages under the answer, and `grounding.ts` flags any number the search never returned.
+
+`runTool` is async because a tool may wait on a service (the search asks Ollama to embed the question). Tests for tools that answer right away can use `runToolSync`.
 
 ## Tests
 

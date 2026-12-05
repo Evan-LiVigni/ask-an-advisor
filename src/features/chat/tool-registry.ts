@@ -29,13 +29,29 @@ export function toolsForMode(mode: AdvisorMode): ToolDefinition[] {
 
 export const TOOL_LABELS: Record<string, string> = Object.fromEntries(ALL_TOOLS.map((t) => [t.definition.name, t.label]));
 
-export function runTool(name: string, rawInput: unknown, ctx: ToolContext): ToolOutcome {
+const failed = (error: unknown) => toolFailure(`Tool failed: ${error instanceof Error ? error.message : String(error)}`);
+const inputOf = (raw: unknown) => (raw && typeof raw === 'object' ? (raw as Record<string, unknown>) : {});
+
+/** Runs any tool. The chat engine uses this. */
+export async function runTool(name: string, rawInput: unknown, ctx: ToolContext): Promise<ToolOutcome> {
   const tool = BY_NAME.get(name);
   if (!tool) return toolFailure(`Unknown tool: ${name}`);
-  const input = rawInput && typeof rawInput === 'object' ? (rawInput as Record<string, unknown>) : {};
   try {
-    return tool.run(input, ctx);
+    return await tool.run(inputOf(rawInput), ctx);
   } catch (error) {
-    return toolFailure(`Tool failed: ${error instanceof Error ? error.message : String(error)}`);
+    return failed(error);
+  }
+}
+
+/** Runs a tool that answers right away (every tool except ones that wait on a service). Handy in tests. */
+export function runToolSync(name: string, rawInput: unknown, ctx: ToolContext): ToolOutcome {
+  const tool = BY_NAME.get(name);
+  if (!tool) return toolFailure(`Unknown tool: ${name}`);
+  try {
+    const outcome = tool.run(inputOf(rawInput), ctx);
+    if (outcome instanceof Promise) throw new Error(`${name} waits on a service; call runTool instead.`);
+    return outcome;
+  } catch (error) {
+    return failed(error);
   }
 }

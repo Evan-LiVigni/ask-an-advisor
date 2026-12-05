@@ -28,8 +28,11 @@ export interface AdvisorTool {
   label: string;
   /** true when the tool needs the student's audit. Personal tools are hidden when no audit is attached. */
   personal: boolean;
-  /** Deterministic: reads ctx and never calls the model. */
-  run(input: Record<string, unknown>, ctx: ToolContext): ToolOutcome;
+  /**
+   * Never calls the chat model. Most tools are plain calculations and return right away; a tool
+   * that needs a service (the website search asks Ollama to embed the question) returns a Promise.
+   */
+  run(input: Record<string, unknown>, ctx: ToolContext): ToolOutcome | Promise<ToolOutcome>;
 }
 
 export const toolFailure = (message: string): ToolOutcome => ({ ok: false, result: { error: message }, summary: message, escalations: [] });

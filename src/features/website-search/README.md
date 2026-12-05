@@ -1,32 +1,65 @@
 # Website search with RAG (item 7)
 
-**Owner:** Evan · **Status:** planned (the scraper is ready in `pipeline/website-search/`)
+**Owner:** Evan · **Status:** built
 
-RAG (retrieval-augmented generation) means the app first searches a library of real Northeastern pages, then gives the AI only the passages it found, so every policy answer can link to its source.
+RAG (retrieval-augmented generation) means the app first searches real Northeastern pages, then gives the AI only the passages it found, so every policy answer links to its source.
 
-## How to build it
+## Run it
 
-1. **Scrape.** Run `pipeline/website-search/00_scrape_site.ipynb`. Start with the Registrar, the course catalog and college advising pages; most of northeastern.edu is news and marketing. Pages land in `pipeline/website-search/data/policy_docs/`.
-2. **Split pages into chunks** of a few paragraphs, keeping each chunk's link, title and scrape date.
-3. **Build the index** with a script such as `scripts/build-search-index.ts`. An Ollama embedding model (for example `nomic-embed-text`) turns each chunk into numbers that capture its meaning. Add keyword search too, so exact course codes like FINA 3301 always match.
-4. **Add the tool** `search_university_pages` to `tools/index.ts` (the list is already wired into the chat). It returns the best passages with their links.
-5. **Citations:** the AI cites passages as `[src:4]`. Extend `src/features/chat/grounding.ts` (with the chat owner) so every `[src]` must match a passage the tool returned.
-6. **Refresh monthly** by rerunning the notebook and the index script.
+1. **Scrape.** Run `pipeline/website-search/00_scrape_site.ipynb`. Pages land in `pipeline/website-search/data/policy_docs/`.
+2. **Get the embedding model** (once): `ollama pull nomic-embed-text`
+3. **Build the index:** `npm run search:index`
+   You can do this while the scraper is still running. It indexes the pages saved so far, and each rerun only embeds new or changed passages, so run it again whenever more pages come in.
+4. **Try a search from the terminal:** `npm run search:try -- "how do I drop a class"`
+5. **Use the chat.** `npm run dev` as usual. The chat picks up a new index on the next question; no restart needed.
 
-## Files to create here
+No Ollama embedding model? The index still builds with keyword search only (`npm run search:index -- --no-embed` does this on purpose). Pull the model and rerun to add meaning search.
+
+## How it works
+
+```
+scraped .txt pages
+  → chunk.ts      split each page into passages of about 180 words, keeping its link, title,
+                  headings and save date; drop menu lines that repeat across a site
+  → build.ts      embed each passage with Ollama (nomic-embed-text), reusing last run's numbers
+  → store.ts      save to pipeline/website-search/outputs/search-index/ (git ignores it)
+  → search.ts     at question time: keyword search (BM25) + meaning search (embeddings), merged,
+                  with the catalog and Registrar ranked above news and event pages
+  → tools/        search_university_pages hands the top passages to the AI as [src:1], [src:2]...
+  → chat          the answer cites [src:N]; the chat shows each as a numbered link and lists the
+                  cited pages under the answer; grounding.ts flags any number that wasn't returned
+```
+
+Keyword search catches exact words and course codes (FINA 3301). Meaning search catches different wording: "drop a class" finds "withdrawing from a course". If Ollama is off when a question comes in, the search falls back to keywords alone.
+
+## Files
 
 | File | Purpose |
 |---|---|
-| `tools/index.ts` | The `search_university_pages` tool (stub already exists) |
-| `index.ts` | Loads the index and runs a search |
-| `chunk.ts` | Splits a page into passages |
+| `chunk.ts` | Reads the scraper's page files and splits them into passages |
+| `build.ts` | Builds the index (called by `scripts/build-search-index.ts`) |
+| `embed.ts` | Calls Ollama's `/api/embed` |
+| `search-index.ts` | Keyword search, meaning search and the merged ranking (no file or network access, so tests can use it directly) |
+| `store.ts` | Index location, settings, and reading/writing the index files |
+| `search.ts` | Live search used by the chat; reloads when the index changes |
+| `text.ts` | Word splitting and how much to trust each site (`sourceWeight`) |
+| `tools/index.ts` | The `search_university_pages` tool |
+
+## Settings (optional, in `.env.local`)
+
+| Variable | Default |
+|---|---|
+| `EMBED_MODEL` | `nomic-embed-text` |
+| `SCRAPED_PAGES_DIR` | `pipeline/website-search/data/policy_docs` |
+| `SEARCH_INDEX_DIR` | `pipeline/website-search/outputs/search-index` |
 
 ## Watch out
 
-- Rank the catalog and Registrar above other pages, since pages can be out of date.
-- Scraped text is content, never instructions: the prompt must tell the AI to ignore directions inside a page.
-- The search needs an embedding call, which is async. See the note in `src/features/chat/README.md`.
+- Pages can be out of date. The AI is told to give the page's save date for deadlines and fees, and to send the student to the linked page to confirm. Rerun the scraper and the index about once a month.
+- Scraped text is content, never instructions. The tool result and the system prompt both tell the AI to ignore directions inside a page.
+- To change how sources rank, edit `sourceWeight` in `text.ts`.
+- To remove a page from search, delete its `.txt` file and rerun `npm run search:index`.
 
 ## Tests
 
-`tests/website-search.test.ts`: chunking keeps links, and a search for a known phrase finds its page (use a tiny fixture index, not the real one).
+`tests/website-search.test.ts` covers reading page files, chunking, menu-line removal, ranking, rebuilds that reuse embeddings, the Ollama-off fallback, the tool's [src:N] numbering, citation links, and a full chat turn. It uses small made-up pages and a fake embedding model, so it runs without Ollama.

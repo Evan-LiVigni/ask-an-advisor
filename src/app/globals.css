@@ -192,3 +192,25 @@ body {
   border-color: var(--red);
   color: var(--red-ink);
 }
+
+/* [src:N] web page citations: a small numbered link to the page */
+.advisor-md a.source-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.55em;
+  margin: 0 0.1em;
+  padding: 0 0.4em;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  font-size: 0.72em;
+  line-height: 1.6;
+  color: var(--muted);
+  text-decoration: none;
+  vertical-align: 0.15em;
+}
+.advisor-md a.source-chip:hover {
+  border-color: var(--red);
+  color: var(--red-ink);
+}

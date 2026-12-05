@@ -36,11 +36,26 @@ export interface EscalationFlag {
   source: 'MESSAGE' | 'AUDIT' | 'TOOL';
 }
 
+/** A web page passage the website search returned this turn. The answer cites it as [src:n]. */
+export interface WebSource {
+  n: number;
+  /** The passage's fingerprint, so the same passage found twice keeps one number. */
+  id: string;
+  title: string;
+  url: string;
+  section: string;
+  site: string;
+  /** Date the scraper saved the page (YYYY-MM-DD). */
+  scraped: string;
+}
+
 /** Post-answer check of every course code, credit figure, and citation in the advisor's reply. */
 export interface AnswerVerification {
   courseCodes: { checked: number; unverified: string[] };
   creditFigures: { checked: number; unverified: string[] };
   citations: { count: number; invalid: string[] };
+  /** [src:N] web page citations; invalid ones name a number the search never returned. */
+  sources: { count: number; invalid: string[] };
   hasNextSteps: boolean;
 }
 
@@ -51,6 +66,7 @@ export type StreamEvent =
   | { type: 'text'; delta: string }
   | { type: 'tool_start'; id: string; name: string; label: string }
   | { type: 'tool_end'; id: string; name: string; ok: boolean; summary: string }
+  | { type: 'sources'; sources: WebSource[] }
   | { type: 'verification'; result: AnswerVerification }
   | { type: 'done'; stopReason: string | null }
   | { type: 'error'; message: string };

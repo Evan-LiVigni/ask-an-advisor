@@ -4,9 +4,9 @@ import { useEffect, useMemo, useRef, useState, type Dispatch, type FormEvent, ty
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
 import { streamChat } from '@/shared/client/api';
-import { CITE_PREFIX, citationLabels, linkCitations } from '@/features/chat/citations';
+import { CITE_PREFIX, citationLabels, citedSourceNumbers, linkCitations, linkSources, SOURCE_TITLE_PREFIX } from '@/features/chat/citations';
 import type { ParsedDegreeAudit } from '@/shared/types/audit';
-import type { AnswerVerification, EscalationFlag } from '@/shared/types/chat';
+import type { AnswerVerification, EscalationFlag, WebSource } from '@/shared/types/chat';
 
 export interface ChatUiMessage {
   id: string;
@@ -15,6 +15,8 @@ export interface ChatUiMessage {
   tools: Array<{ id: string; label: string; summary?: string; ok?: boolean; done: boolean }>;
   flags: EscalationFlag[];
   verification?: AnswerVerification;
+  /** Web pages the search returned for this answer, numbered as the answer cites them. */
+  sources?: WebSource[];
   error?: string;
   pending?: boolean;
 }
@@ -72,6 +74,9 @@ export function ChatPanel({ audit, messages, setMessages, suggestions, onCite, o
               break;
             case 'tool_end':
               update(assistantId, (m) => ({ ...m, tools: m.tools.map((t) => (t.id === event.id ? { ...t, done: true, ok: event.ok, summary: event.summary } : t)) }));
+              break;
+            case 'sources':
+              update(assistantId, (m) => ({ ...m, sources: [...(m.sources ?? []), ...event.sources] }));
               break;
             case 'escalation':
               update(assistantId, (m) => ({ ...m, flags: [...m.flags, ...event.flags.filter((f) => !m.flags.some((x) => x.id === f.id))] }));
@@ -188,7 +193,11 @@ export function ChatPanel({ audit, messages, setMessages, suggestions, onCite, o
 }
 
 function AssistantMessage({ m, labels, onCite }: { m: ChatUiMessage; labels: Map<string, string>; onCite: (id: string) => void }) {
-  const markdown = useMemo(() => linkCitations(m.content, labels), [m.content, labels]);
+  const markdown = useMemo(() => linkSources(linkCitations(m.content, labels), m.sources ?? []), [m.content, labels, m.sources]);
+  const cited = useMemo(() => {
+    const numbers = citedSourceNumbers(m.content);
+    return (m.sources ?? []).filter((s) => numbers.includes(s.n)).sort((a, b) => a.n - b.n);
+  }, [m.content, m.sources]);
   return (
     <article className="mb-9" aria-busy={m.pending || undefined}>
       {m.tools.length > 0 && (
@@ -208,11 +217,15 @@ function AssistantMessage({ m, labels, onCite }: { m: ChatUiMessage; labels: Map
           <ReactMarkdown
             remarkPlugins={[remarkGfm]}
             components={{
-              a: ({ href, children }: { href?: string; children?: ReactNode }) =>
+              a: ({ href, title, children }: { href?: string; title?: string; children?: ReactNode }) =>
                 href?.startsWith(CITE_PREFIX) ? (
                   <button type="button" className="cite-chip" onClick={() => onCite(href.slice(CITE_PREFIX.length))}>
                     {children}
                   </button>
+                ) : title?.startsWith(SOURCE_TITLE_PREFIX) ? (
+                  <a className="source-chip" href={href} target="_blank" rel="noreferrer noopener" title={title.slice(SOURCE_TITLE_PREFIX.length)}>
+                    {children}
+                  </a>
                 ) : (
                   <a href={href} target="_blank" rel="noreferrer noopener">
                     {children}
@@ -229,9 +242,40 @@ function AssistantMessage({ m, labels, onCite }: { m: ChatUiMessage; labels: Map
           </ReactMarkdown>
         </div>
       )}
+      {cited.length > 0 && <SourceList sources={cited} />}
       {m.error && <p className="mt-2 text-sm text-red-ink">{m.error}</p>}
       {m.verification && !m.pending && <VerificationNote v={m.verification} />}
     </article>
+  );
+}
+
+function savedOn(date: string): string {
+  const d = new Date(`${date}T12:00:00`);
+  return Number.isNaN(d.getTime()) ? '' : ` · saved ${d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}`;
+}
+
+function SourceList({ sources }: { sources: WebSource[] }) {
+  return (
+    <section className="mt-4 border-t border-line pt-3" aria-label="Pages this answer cites">
+      <p className="text-xs font-semibold uppercase tracking-wide text-muted">Sources</p>
+      <ol className="mt-1.5 space-y-1 text-sm">
+        {sources.map((s) => (
+          <li key={s.n} className="flex gap-2">
+            <span className="w-5 shrink-0 text-right text-muted">{s.n}.</span>
+            <span>
+              <a href={s.url} target="_blank" rel="noreferrer noopener" className="text-red-ink underline underline-offset-2">
+                {s.title}
+              </a>
+              <span className="text-xs text-muted">
+                {' '}
+                {s.site}
+                {savedOn(s.scraped)}
+              </span>
+            </span>
+          </li>
+        ))}
+      </ol>
+    </section>
   );
 }
 
@@ -255,15 +299,18 @@ function VerificationNote({ v }: { v: AnswerVerification }) {
     ...v.courseCodes.unverified.map((c) => `${c} isn't on your audit or in the loaded catalog`),
     ...v.creditFigures.unverified.map((f) => `${f} didn't come from your audit or a calculation`),
     ...v.citations.invalid.map((c) => `§${c} isn't a section of your audit`),
+    ...(v.sources?.invalid ?? []).map((n) => `source ${n} isn't a page the search returned`),
   ];
   if (issues.length) {
     return <p className="mt-3 rounded-md border border-red/35 px-3 py-2 text-xs text-red-ink">Couldn’t verify: {issues.join('; ')}. Double-check before relying on it.</p>;
   }
-  const checked = v.courseCodes.checked + v.creditFigures.checked + v.citations.count;
+  const pages = v.sources?.count ?? 0;
+  const checked = v.courseCodes.checked + v.creditFigures.checked + v.citations.count + pages;
   if (!checked) return null;
   return (
     <p className="mt-3 text-xs text-muted">
-      ✓ Checked against your audit: {v.courseCodes.checked} course {v.courseCodes.checked === 1 ? 'code' : 'codes'}, {v.creditFigures.checked} credit {v.creditFigures.checked === 1 ? 'figure' : 'figures'}, {v.citations.count} {v.citations.count === 1 ? 'citation' : 'citations'}.
+      ✓ Checked against your audit: {v.courseCodes.checked} course {v.courseCodes.checked === 1 ? 'code' : 'codes'}, {v.creditFigures.checked} credit {v.creditFigures.checked === 1 ? 'figure' : 'figures'}, {v.citations.count} {v.citations.count === 1 ? 'citation' : 'citations'}
+      {pages > 0 && `, ${pages} web ${pages === 1 ? 'page' : 'pages'} cited`}.
     </p>
   );
 }

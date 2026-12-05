@@ -1,10 +1,10 @@
 /**
- * Advisor turn engine: streams Claude's answer, runs deterministic tools when asked, and yields
+ * Advisor turn engine: streams the model's answer, runs tools when asked, and yields
  * StreamEvents (NDJSON on the wire). Tool traffic is re-derived on every request; only plain-text
  * turns travel from the browser. The client is injected so tests can run without the network.
  */
 import type { ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
-import type { ChatTurn, StreamEvent } from '@/shared/types/chat';
+import type { ChatTurn, StreamEvent, WebSource } from '@/shared/types/chat';
 import type { CourseCatalog } from '@/shared/catalog/catalog';
 import { prettyTitle } from '@/shared/format';
 import type { AnthropicLike, LlmContentBlock } from '@/shared/llm/llm';
@@ -87,7 +87,8 @@ export async function* runAdvisorTurn(input: AdvisorTurnInput): AsyncGenerator<S
   });
   const tools = toolsForMode(mode);
   const messages: ApiMessage[] = turns.map((t) => ({ role: t.role, content: t.content }));
-  const toolCtx = { audit: input.audit, context: input.context, catalog: input.catalog, now };
+  const webSources: WebSource[] = [];
+  const toolCtx = { audit: input.audit, context: input.context, catalog: input.catalog, now, webSources, signal: input.signal };
   const toolResults: unknown[] = [];
   let answer = '';
   let stopReason: string | null = null;
@@ -130,9 +131,11 @@ export async function* runAdvisorTurn(input: AdvisorTurnInput): AsyncGenerator<S
       const id = String(block.id ?? '');
       const name = String(block.name ?? '');
       yield { type: 'tool_start', id, name, label: TOOL_LABELS[name as keyof typeof TOOL_LABELS] ?? name };
-      const outcome = runTool(name, block.input, toolCtx);
+      const known = webSources.length;
+      const outcome = await runTool(name, block.input, toolCtx);
       toolResults.push(outcome.result);
       yield { type: 'tool_end', id, name, ok: outcome.ok, summary: outcome.summary };
+      if (webSources.length > known) yield { type: 'sources', sources: webSources.slice(known) };
       const fresh = outcome.escalations.filter((f) => !emitted.has(f.id));
       if (fresh.length) {
         for (const f of fresh) emitted.add(f.id);
@@ -160,7 +163,7 @@ export async function* runAdvisorTurn(input: AdvisorTurnInput): AsyncGenerator<S
 
   yield {
     type: 'verification',
-    result: verifyAnswer(answer, { audit: input.audit, catalog: input.catalog, toolResults, userText: userTurns.map((t) => t.content).join('\n') }),
+    result: verifyAnswer(answer, { audit: input.audit, catalog: input.catalog, toolResults, webSources, userText: userTurns.map((t) => t.content).join('\n') }),
   };
   yield { type: 'done', stopReason };
 }

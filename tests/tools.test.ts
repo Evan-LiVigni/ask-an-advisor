@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { runTool } from '../src/features/chat/tool-registry';
+import { runToolSync as runTool } from '../src/features/chat/tool-registry';
 import { sampleCtx } from './helpers';
 
 type R = Record<string, any>;

@@ -1,10 +1,12 @@
 /**
- * Post-answer verification. Every course code, credit figure, and [§ID] citation in the advisor's
- * reply is checked against the audit, the loaded catalog, this turn's tool results, and the
- * student's own words. Anything that can't be traced is shown to the student as unverified.
+ * Post-answer verification. Every course code, credit figure, [§ID] audit citation and [src:N] web
+ * page citation in the advisor's reply is checked against the audit, the loaded catalog, this turn's
+ * tool results (web page passages included), and the student's own words. Anything that can't be
+ * traced is shown to the student as unverified.
  */
 import type { ParsedDegreeAudit } from '@/shared/types/audit';
-import type { AnswerVerification } from '@/shared/types/chat';
+import type { AnswerVerification, WebSource } from '@/shared/types/chat';
+import { citedSourceNumbers } from '@/features/chat/citations';
 import { findCourseCodes } from '@/shared/academic/courses';
 import { exactCodes } from '@/shared/academic/patterns';
 import type { CourseCatalog } from '@/shared/catalog/catalog';
@@ -27,6 +29,8 @@ export interface VerificationSources {
   catalog: CourseCatalog;
   toolResults: readonly unknown[];
   userText: string;
+  /** Web pages the website search returned this turn. */
+  webSources?: readonly WebSource[];
 }
 
 export function verifyAnswer(answer: string, sources: VerificationSources): AnswerVerification {
@@ -59,11 +63,14 @@ export function verifyAnswer(answer: string, sources: VerificationSources): Answ
 
   const validIds = new Set<string>(audit ? audit.requirements.flatMap((b) => [b.id, ...b.subRequirements.map((s) => s.id)]) : []);
   const cites = [...answer.matchAll(CITE_RE)].map((m) => m[1]);
+  const pageCites = citedSourceNumbers(answer);
+  const returned = new Set((sources.webSources ?? []).map((s) => s.n));
 
   return {
     courseCodes: { checked: mentioned.length, unverified: mentioned.filter((c) => !knownCodes.has(c)) },
     creditFigures: { checked: figures.length, unverified: [...new Set(figures.filter((f) => !knownNumbers.has(normalizeNumber(f))))].map((f) => `${f} SH`) },
     citations: { count: cites.length, invalid: [...new Set(cites.filter((c) => !validIds.has(c)))] },
+    sources: { count: pageCites.length, invalid: pageCites.filter((n) => !returned.has(n)).map(String) },
     hasNextSteps: /#{2,4}\s*next steps|\*\*next steps\*\*/i.test(answer),
   };
 }
