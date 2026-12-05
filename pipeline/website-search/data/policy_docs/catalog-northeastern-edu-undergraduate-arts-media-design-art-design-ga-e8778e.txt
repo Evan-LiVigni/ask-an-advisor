@@ -1,0 +1,18 @@
+URL: https://catalog.northeastern.edu/undergraduate/arts-media-design/art-design/game-design-minor/
+Title: Game Design, Minor < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+The game design minor allows students in other areas of study to become familiarized with the basics of game design. Game design minor students can collaborate with students in the game design major, as well as the combined majors in game art and animation and computer science and game development. Students make games and create portfolio pieces. Students will also be encouraged to apply principles from their own discipline to the game designs they create.
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where specified. Students who wish to register for 2000-level courses and above need to plan ahead in order to complete prerequisite course(s) ahead of time.
+A student pursuing this minor must complete a minimum of four courses exclusive to this minor beyond the courses required for the student’s declared major(s), minor(s), or PlusOne.
+## Requirements
+Course List
+Code | Title | Hours
+Required Courses |
+GAME 1110 | Games and Society | 4
+GAME 2500 | Foundations of Game Design | 4
+Elective Courses |
+Complete 8 SH of GAME course not already required and as long as prerequisites have been met. At least one must be at the 3000 level. ARTG 2262 and 2263 may count toward this requirement. | 8
+## GPA Requirement
+2.000 GPA required in the minor

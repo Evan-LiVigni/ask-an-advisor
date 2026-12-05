@@ -1,0 +1,16 @@
+URL: https://sites.northeastern.edu/launching-your-site/
+Title: Launching Your Site – Sites at Northeastern
+Type: page
+Scraped: 2026-12-05
+---
+# Ready to Launch?
+## Your go-live checklist
+Creating a new website can be rewarding and these links will help you accomplish the most important tasks needed for go-live.
+#### Get indexed on search engines
+By default, your site is not indexed by search engines while under construction. Once you’re ready to go live, follow these instructions to get indexed by Google and other search engines.
+#### Request Google Analytics access
+Submit a request to access Google Analytics for your site.
+#### Request access to Level Access
+The Level Access platform is a digital accessibility testing and monitoring tool used at Northeastern University to ensure websites and applications meet accessibility standards. To request access, please submit a Digital Accessibility Consultation form. Please consult the Level Access KBA for login instructions.
+#### Request a custom domain
+Don’t want the word ‘sites’ in your URL? Submit a custom domain request to the marketing team to review. Domains must meet Northeastern’s domain guidelines. Once approved, the implementation of a custom domain can take up to a week.

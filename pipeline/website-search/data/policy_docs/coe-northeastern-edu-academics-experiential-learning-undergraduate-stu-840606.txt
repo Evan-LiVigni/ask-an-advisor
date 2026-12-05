@@ -1,0 +1,102 @@
+URL: https://coe.northeastern.edu/academics-experiential-learning/undergraduate-studies/first-year-engineering/first-year-faculty/
+Title: First-Year Faculty - Northeastern University College of Engineering
+Type: page
+Scraped: 2026-12-05
+---
+# First-Year Faculty
+Our professors specialize in teaching first-year engineering courses to help new students meet the challenges of the first year.
+## Boston
+Richard Whalen
+Director & Teaching Professor, First Year Engineering Program
+617.373.4706
+r.whalen@northeastern.edu
+Engineering Education, Evidence-Based Teaching, Pedagogy, Assessment, Thermo-fluids Engineering, Microscale Heat Transfer, Numerical Modeling of Laser Welding of Plastics, Thermal Effects in Nonlinear Optical Material
+Kathryn Schulte Grahame
+Teaching Professor and Associate Director, First Year Engineering Program
+Affiliated Faculty, Civil and Environmental Engineering
+617.373.2854
+k.schulte@northeastern.edu
+Service-learning in engineering, first year engineering success, sustainable urban design; alternative energy sources; green roof technology; soil-liquid infiltration physics
+Nicole Batrouny
+Assistant Teaching Professor, First Year Engineering Program
+n.batrouny@northeastern.edu
+Engineering education; decision making; engineering design process, especially novice engineers; social implications of and within engineering
+Kaylla Cantilina
+Assistant Teaching Professor, First Year Engineering Program
+k.cantilina@northeastern.edu
+Duncan Davis
+Teaching Professor, First Year Engineering Program
+d.davis@northeastern.edu
+Susan Freeman
+Teaching Professor, First Year Engineering Program
+617.373.4954
+s.freeman@northeastern.edu
+Andrew Gillen
+Associate Teaching Professor, First Year Engineering Program
+Affiliated Faculty, Civil and Environmental Engineering
+Affiliated Faculty, John Martinson Honors Program
+a.gillen@northeastern.edu
+Joshua Hertz
+Teaching Professor, First Year Engineering Program
+617.373.7417
+j.hertz@northeastern.edu
+Angelina Jay
+Associate Teaching Professor, First Year Engineering Program
+Affiliated Faculty, Civil and Environmental Engineering
+a.jay@northeastern.edu
+Bala Maheswaran
+COE Distinguished Teaching Professor, Electrical and Computer Engineering and First Year Engineering Program
+617.373.5905
+b.maheswaran@northeastern.edu
+Current Research: Experiential Engineering Education via Innovation and Invention. Focus on the Technical Design, Energy System, and Medical Engineering (MedEng) Design Innovations via Prototyping and Proof of Concept. Past Research: High-Temperature Superconductors, Two-Dimensional Electron Gas, and Engineering Physics Education.
+Constantine Mukasa
+Associate Teaching Professor, First Year Engineering Program
+c.mukasa@northeastern.edu
+Brian O'Connell
+Teaching Professor, First Year Engineering Program
+b.oconnell@northeastern.edu
+Arcadia Ohnemus
+Makerspace Specialist, First Year Engineering Program
+a.ohnemus@northeastern.edu
+Joseph Tibbs
+Assistant Teaching Professor, First Year Engineering Program
+j.tibbs@northeastern.edu
+Yafeng Wang
+Assistant Teaching Professor, Philosophy and Religion
+Assistant Teaching Professor, First Year Engineering Program
+ya.wang@northeastern.edu
+Matthew Burns
+Academic Operations Manager, First Year Engineering Program
+617-373-2088
+m.burns@northeastern.edu
+## London
+Razieh Jalal Abadi
+Assistant Professor, Physics and Engineering
+razieh.jalalabadi@nulondon.ac.uk
+turbulent fluid flows, numerical simulation of turbulent flows, machine learning in fluid dynamics, computational fluid dynamics, river flows
+Sophia Economides
+Associate Professor in Engineering & Head, Physics and Engineering
+s.economides@nulondon.ac.uk
+engineering education, women in engineering, education policy and curriculum design
+## New York City
+Paul Smith
+Affiliated Faculty, First Year Engineering Program
+Assistant Teaching Professor, Chemistry & Chemical Biology
+paul.smith@northeastern.edu
+## Oakland
+Karthikeyan Baskaran
+Assistant Teaching Professor, Mechanical and Industrial Engineering
+Affiliated Faculty, First Year Engineering Program
+k.baskaran@northeastern.edu
+development and characterization of high-surface-area materials for gas capture and waste management
+Miguel Fuentes Cabrera
+Affiliated Faculty, First Year Engineering Program
+Associate Teaching Professor, Khoury College of Computer Sciences
+m.fuentes-cabrera@northeastern.edu
+Multidisciplinary research experience in condensed matter physics, biology, and microbiology. Expert on nanomaterials simulations and proficient in machine learning and deep learning techniques.
+Leila Keyvani Someh
+Associate Teaching Professor, Oakland, First Year Engineering Program
+Affiliated Faculty, Civil & Environmental Engineering
+617.373.2890
+l.keyvani@northeastern.edu
+Resilience Engineering, Engineering Education, Evidence-Based Teaching, Pedagogy, Progressive Collapse

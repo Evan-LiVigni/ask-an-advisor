@@ -1,0 +1,63 @@
+URL: https://catalog.northeastern.edu/undergraduate/science/marine-environmental/marine-sciences-minor/
+Title: Marine Sciences, Minor < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+The marine sciences minor is designed to provide Northeastern undergraduates with a strong foundation in the marine sciences, while offering the opportunity to obtain concrete skills that will enhance employability. Our minor curriculum also offers the flexibility to take classes in the area of greatest interest to the student and provides hands-on training in foundation marine science courses.
+## Restrictions
+Students are permitted to double count a maximum of 50% of the credits required for a minor from their major, transfer credit, or advanced standing credit. Accordingly, this minor is not available for students who major in Biology, Cell and Molecular Biology, Ecology and Evolutionary Biology, Environmental and Sustainability Sciences, Marine Biology, and all combined majors with these programs.
+## Required Courses
+Course List
+Code | Title | Hours
+EEMB 1101
+and EEMB 1102 | Foundations in Ecology and Evolutionary Biology
+and Lab for EEMB 1101 | 5
+ENVR 3600 | Oceanography | 4
+or ENVR 3125 | Global Oceanic Change
+## Skills Course
+Course List
+Code | Title | Hours
+Complete one of the following: | 4-5
+ENVR 1500
+and ENVR 1501
+| Introduction to Environmental, Social, and Biological Data
+and Lab for ENVR 1500 |
+ENVR 2500
+and ENVR 2501
+| Biostatistics
+and Lab for ENVR 2500 |
+ENVR 3300
+and ENVR 3301
+| Geographic Information Systems
+and Lab for ENVR 3300 |
+## Elective Courses
+Course List
+Code | Title | Hours
+Complete three of the following: | 11-15
+EEMB 2700
+and EEMB 2701
+| Marine Biology
+and Lab for EEMB 2700 |
+EEMB 5542
+| Marine Spatial Planning |
+ENVR 2118
+| Ocean Literacies |
+ENVR 2500
+| Biostatistics |
+ENVR 3300
+| Geographic Information Systems |
+ENVR 4505
+| Wetlands |
+ENVR 5600
+| Coastal Processes, Adaptation, and Resilience |
+ENVR 5610
+| Technology and the Blue Economy |
+Courses offered in Nahant, MA: |
+EEMB 5510
+| New England Marine Biomes |
+EEMB 5522
+| Experimental Design Marine Ecology |
+EEMB 5546
+| Sustainability of the Land-Sea Interface |
+## GPA Requirement
+2.000 GPA required in the minor

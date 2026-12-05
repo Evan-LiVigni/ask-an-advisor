@@ -1,0 +1,195 @@
+URL: https://catalog.northeastern.edu/undergraduate/science/marine-environmental/environmental-sustainability-sciences-landscape-architecture-bs/index.html
+Title: Environmental and Sustainability Sciences and Landscape Architecture, BS (Boston) < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+The Department of Marine and Environmental Sciences and the program in landscape architecture provide an education in basic environmental and sustainability sciences and landscape-architecture-related disciplines. This combined major provides students the opportunity to obtain the fundamental scientific background and practical training to tackle environmental and landscape-related issues. The program seeks to prepare students for advanced studies or careers in fields of urban planning, urban design, sustainable development, environmental consulting, and/or other fields focusing on the interactions among landscapes, the built environment, human societies, and overall climate impacts.
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where specified and complete any additional courses needed beyond specific college and major requirements to satisfy graduation credit requirements.
+## Universitywide Requirements
+All undergraduate students are required to complete the Universitywide Requirements.
+## NUpath Requirements
+All undergraduate students are required to complete the NUpath Requirements.
+## Environmental and Sustainability Sciences Requirements
+Course List
+Code | Title | Hours
+Introduction to College |
+INSC 1000 | Science at Northeastern | 1
+or ARCH 1000 | Architecture at Northeastern
+Core Courses |
+EEMB 2302
+and EEMB 2303 | Ecology
+and Lab for EEMB 2302 | 5
+ENVR 1200
+and ENVR 1201 | Dynamic Earth
+and Lab for ENVR 1200 | 4
+or ENVR 2200 | Earth's Changing Cycles
+ENVR 1400
+and ENVR 1401 | Foundations in Environmental and Sustainability Sciences
+and Lab for ENVR 1400 | 5
+ENVR 2515 | Sustainable Development | 4
+Skills |
+Complete one of the following: | 4-5
+ENVR 1500
+and ENVR 1501
+| Introduction to Environmental, Social, and Biological Data
+and Lab for ENVR 1500 |
+ENVR 3300
+and ENVR 3301
+| Geographic Information Systems
+and Lab for ENVR 3300 |
+Environmental and Sustainability Sciences Electives |
+Select any four of the following courses: | 16-18
+ENVR 4970
+| Junior/Senior Honors Project 1 |
+Earth, Oceans, and Environmental Change |
+ENVR 2310
+and ENVR 2311
+| Earth Materials
+and Lab for ENVR 2310 |
+ENVR 2340
+and ENVR 2341
+| Earth Landforms and Processes
+and Lab for ENVR 2340 |
+ENVR 3125
+| Global Oceanic Change |
+or ENVR 3600
+| Oceanography
+ENVR 4500
+and ENVR 4501
+| Applied Hydrogeology
+and Lab for ENVR 4500 |
+ENVR 5150
+| Climate and Atmospheric Change |
+ENVR 5190
+| Soil Science |
+ENVR 5600
+| Coastal Processes, Adaptation, and Resilience |
+ENVR 5670
+| Global Biogeochemistry |
+Conservation, Restoration, and Management |
+EEMB 2400
+| Introduction to Evolution |
+EEMB 3460
+| Conservation Biology |
+EEMB 3465
+| Ecological and Conservation Genomics |
+EEMB 4001
+| Landscape and Restoration Ecology |
+ENVR 4505
+| Wetlands |
+ENVR 5700
+| Streams and Watershed Ecology |
+ENVR 5750
+| Urban Ecology |
+Sustainable Planning and Development |
+ENVR 3150
+| Food Security and Sustainability |
+ENVR 3200
+| Water Resources |
+ENVR 5000
+| Community Stakeholder Engagement in Environmental Management and Research |
+ENVR 5210
+| Environmental Planning |
+ENVR 5350
+| Sustainable Energy and Climate Solutions |
+ENVR 5563
+| Advanced Spatial Analysis |
+ENVR 5800
+| Climate Adaptation and Nature-Based Solutions |
+Environment and Society |
+ENVR 5220
+| Ecosystem-Based Management |
+ENVR 5450
+| Applied Social-Ecological Systems Modeling |
+POLS 2395
+| Environmental Politics and Policy |
+PPUA 5260
+| Ecological Economics |
+PPUA 5268
+| International Environmental Policy |
+SOCL 2485
+| Environment, Technology, and Society |
+## Landscape Architecture Requirements
+Course List
+Code | Title | Hours
+ARCH 1110 | Fundamental Architectural Representation | 4
+ARCH 1120 | Fundamental Architectural Design | 6
+LARC 2130 | Sustainable Urban Site Design | 6
+LARC 2230 | Introduction to Sustainable Site Planning and Design | 4
+LARC 2330 | Cities, Landscape, and Modern Culture | 4
+LARC 2340 | Cities, Landscape, and Contemporary Culture | 4
+LARC 2430 | Plants, People, and Landscape Change | 4
+## Landscape Architecture Electives
+Course List
+Code | Title | Hours
+Complete three of the following: | 12-14
+ARCH 3351
+| Architecture Topics Abroad: Theory |
+ARCH 3352
+| Architecture Topics Abroad: Drawing |
+ARCH 3370
+| Advanced Topics in Architectural History |
+ARCH 3450
+| Advanced Architectural Communication |
+ARCH 4850
+| Urban and Architectural History Abroad |
+LARC 2240
+| Sustainable Site Construction and Detailing |
+LARC 2440
+| Planting Design |
+LARC 3170
+| Landscape Planning and Urbanism Studio |
+LARC 5210
+| Landscape Ecology |
+LARC 5220
+| Sustainable Landscape Practices |
+LARC 5310
+| Urban Landscape Seminar |
+SUEN 6210
+| Implementation and Visualization for Urban Environments 1 |
+SUEN 6220
+| Implementation and Visualization for Urban Environments 2 |
+## Capstone/Integrative Course
+Course List
+Code | Title | Hours
+Complete one of the following: | 4
+ENVR 4997
+| Senior Thesis |
+LARC 5120
+| Comprehensive Design Studio |
+ENVR 4050
+| Solving Emerging Environmental Challenges through Capstone |
+ENVR 4971
+| Junior/Senior Honors Project 2 |
+## NUPath Requirements
+The following NUPath requirements are fulfilled by required courses in this major:
+- Analyzing and Using Data (AD)
+- Conducting Formal and Quantitative Reasoning (FQ)
+- Demonstrating Thought and Action in a Capstone (CE)
+- Employing Ethical Reasoning (ER)
+- Engaging with the Natural and Designed World (ND)
+- Exploring Creative Expression and Innovation (EI)
+- Two Writing-Intensive Courses in the Disciplines (WI)
+- Understanding Societies and Institutions (SI)
+Other NUPath requirements may be fulfilled by electives in the major.
+## Writing Requirements
+Course List
+Code | Title | Hours
+ENGW 1111 | First-Year Writing | 4
+or ENGW 1102 | First-Year Writing for Multilingual Writers
+ENGW 3315 | Interdisciplinary Advanced Writing in the Disciplines | 4
+or ENGW 3303 | Advanced Writing in the Environmental Professions
+or ENGW 3307 | Advanced Writing in the Sciences
+or ENGW 3314 | Advanced Writing in the Arts, Media, and Design
+## Co-op Requirements
+Students who want to participate in co-op will need to complete Professional Development for Co-op.
+Course List
+Code | Title | Hours
+EESC 2000 | Professional Development for Co-op | 1
+or EEAM 2000 | Professional Development for Co-op
+## Science GPA Requirement (Environmental and Sustainability Sciences)
+A minimum 2.000 GPA in the following course codes is required: ENVR, EEMB.
+## Environmental and Sustainability Sciences and Landscape Architecture Major Credit Requirement
+Complete a minimum of 86 semester hours in the major.
+## Program Requirements
+128 total semester hours required

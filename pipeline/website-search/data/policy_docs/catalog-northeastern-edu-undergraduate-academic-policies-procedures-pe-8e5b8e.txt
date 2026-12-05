@@ -1,0 +1,11 @@
+URL: https://catalog.northeastern.edu/undergraduate/academic-policies-procedures/personal-information/
+Title: Personal Information < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+## Change of Name
+Report all name changes to the Office of the University Registrar immediately by submitting a Personal Details Update ServiceNow ticket. Official documentation of the name change is required.
+F-1/J-1 international students studying at a U.S. campus must also report all name changes to the Office of Global Services.
+## Change of Address
+Report all address changes via the Student Hub. Both the permanent home address and the local address are required.
+F-1/J-1 international students studying at a U.S. campus must report these changes within 10 days in order to comply with immigration regulations.

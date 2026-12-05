@@ -1,0 +1,149 @@
+URL: https://catalog.northeastern.edu/undergraduate/arts-media-design/architecture/architectural-studies-business-administration-bs-bos/
+Title: Architectural Studies and Business Administration, BS (Boston) < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+The combined major in architectural studies and business administration focuses on advancing environmentally, socially, and economically sustainable urban development and innovating governance, finance, and business practices associated with the built environment: architecture, urban planning, real estate and resource development, management, and construction. Students build knowledge and skills associated with the analysis, design, construction, historical context, and technologies of the built environment. Simultaneously, students advance their knowledge in the theory and practice of management, economics, accounting, and quantitative methods. The curriculum offers study of economic and financial systems and how those systems operate. Through integrative courses, co-op opportunities, experiential learning, and capstone projects, students specifically study real estate, urban development, regulations of the built environment, and the innovation of new business models in historical and contemporary contexts.
+This combined major is organized to position students toward careers in public agencies, private business, institutions, and nonprofit sectors. The program capitalizes on relationships with a vast range of affiliates in such sectors across the global network of Northeastern University.
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where specified and complete any additional courses needed beyond specific college and major requirements to satisfy graduation credit requirements.
+## Universitywide Requirements
+All undergraduate students are required to complete the Universitywide Requirements.
+## NUpath Requirements
+All undergraduate students are required to complete the NUpath Requirements.
+## Foundational Coursework
+Course List
+Code | Title | Hours
+ARCH 1000
+| Architecture at Northeastern |
+or BUSN 1102
+| Personal Skill Development for Business
+EEAM 2000
+| Professional Development for Co-op |
+or BUSN 1103
+| Professional Development for Business Co-op
+## Architectural Studies Courses
+Course List
+Code | Title | Hours
+Required Courses |
+ARCH 1110 | Fundamental Architectural Representation | 4
+ARCH 1120 | Fundamental Architectural Design | 6
+ARCH 1310
+and ARCH 1311 | Buildings and Cities, A Global History
+and Recitation for ARCH 1310 | 4
+ARCH 2130 | Site, Space, Program | 6
+ARCH 2140 | Urban Housing | 6
+ARCH 5530 | Innovative Models in Real Estate Development and Design | 4
+LARC 2330 | Cities, Landscape, and Modern Culture | 4
+Electives | 8-12
+Note: Students who plan to apply for admission to the two-year Master of Architecture degree program should choose the following electives, in addition to completing calculus and physics: ARCH 2240, ARCH 3170, and ARCH 5230.
+|
+ARCH 1450
+| Understanding Design |
+ARCH 1453
+| Designing the American City: Civic Aspirations and Urban Form |
+ARCH 2240
+| Architectonic Systems |
+ARCH 2260
+| Introduction to Building Systems |
+ARCH 2340
+| Modern Architecture |
+ARCH 3170
+| Architecture, Infrastructure, and the City |
+ARCH 5230
+and ARCH 5231
+| Structural Systems
+and Recitation for ARCH 5230 |
+ARCH 5530
+| Innovative Models in Real Estate Development and Design |
+LARC 2130
+| Sustainable Urban Site Design |
+LARC 2230
+| Introduction to Sustainable Site Planning and Design |
+LARC 2340
+| Cities, Landscape, and Contemporary Culture |
+LARC 2430
+| Plants, People, and Landscape Change |
+LARC 2440
+| Planting Design |
+## Business Administration Courses
+Course List
+Code | Title | Hours
+Required Courses |
+ACCT 1201 | Financial Accounting and Reporting | 4
+ECON 1116 | Principles of Microeconomics | 4
+or ECON 1115 | Principles of Macroeconomics
+MATH 1231 | Calculus for Business and Economics (MATH1231 is highly recommended for students in this combined major) | 4
+or MATH 1241 | Calculus 1
+or MATH 1245 | Calculus with Applications
+or MATH 1340 | Intensive Calculus for Engineers
+or MATH 1341 | Calculus 1 for Science and Engineering
+Complete one of the following (MGSC 2301 is highly recommended for this combined major): | 4
+MGSC 2301
+| Business Statistics |
+MATH 2280
+| Statistics and Software |
+MATH 3081
+| Probability and Statistics |
+Electives |
+Complete 4 courses from the following: | 16
+ACCT 2301
+| Profit Analysis for Managers and Advisors |
+FINA 2201
+| Financial Management |
+INNO 2301
+| Innovation! |
+INTB 1203
+| International Business and Global Social Responsibility |
+MISM 2301
+| Introduction to Information Systems and Digital Technologies |
+MKTG 2201
+| Introduction to Marketing |
+ORGB 3201
+| Organizational Behavior |
+or ORGB 3203
+| Behavioral Aspects of Digital Transformation
+SCHM 2301
+| Supply Chain and Operations Management |
+## Integrative Coursework
+Course List
+Code | Title | Hours
+ARCH 5314 | Planning and the Built Environment | 4
+## Concentrations
+Complete one of the following business concentrations:
+- Accounting
+- Accounting and Advisory Services
+- Brand Management
+- Business Analytics
+- Corporate Innovation
+- Entrepreneurial Startups
+- Finance
+- Fintech
+- Healthcare Management and Consulting
+- International Business (available only as a second concentration)
+- Management
+- Management Information Systems
+- Marketing
+- Marketing Analytics
+- Social Innovation and Entrepreneurship
+- Supply Chain Management
+## Capstone Requirement
+Course List
+Code | Title | Hours
+ARCH 4960 | Architectural Studies Capstone | 4
+or STRT 4501 | Strategy in Action
+## Experiential Requirements
+Course List
+Code | Title | Hours
+COOP 3945 | Co-op Work Experience | 0
+or BUSN 4945 | Experiential Professional Practicum
+or COOP 3946 | Co-op Work Experience--Half Time
+or COOP 3947 | Co-op Work Experience Abroad--Half Time
+or COOP 3948 | Co-op Work Experience Abroad
+or EEBA 2945 | Internship Experience
+or EEBA 2948 | Internship Experience Abroad
+## Combined Major GPA Requirement
+Minimum 2.500 GPA required
+## Business GPA Requirement
+Minimum 2.000 GPA required in all business courses
+## Program Requirement
+128 total semester hours required

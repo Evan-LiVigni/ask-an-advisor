@@ -1,0 +1,7 @@
+URL: https://catalog.northeastern.edu/undergraduate/admission/conditional-admission/
+Title: Conditional Admission < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+## Conditional Admission
+Students who have not submitted required admissions documents, such as official transcripts, prior to admission must do so within 30 days of the start of the academic term. A student who has been admitted on condition to provide admissions documents will not be permitted to register for a future term.

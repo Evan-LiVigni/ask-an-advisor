@@ -1,0 +1,31 @@
+URL: https://catalog.northeastern.edu/undergraduate/arts-media-design/communication-studies/cinema-studies-minor/
+Title: Cinema Studies, Minor < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+The interdisciplinary cinema studies minor appeals to students aspiring to supplement their major program of study with courses that promote the study of film, television, and digital media. In addition to film analysis and film theory, students choose from electives on culture and film, film and television history, and gender and film. This results in a minor that combines the academic study of cinema along with the crafts of filmmaking and screenwriting.
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where specified.
+Media and Screen Studies majors may not declare the cinema studies minor. Students must complete a minimum of three courses exclusive to this minor beyond the courses required for the student’s declared major(s) and additional minor(s).
+## Requirements
+Course List
+Code | Title | Hours
+MSCR 2895 | Film Analysis | 4
+MSCR 3600 | Film Theory | 4
+## Electives
+Course List
+Code | Title | Hours
+Complete three of the following: | 12
+ARTH 2212
+| Survey of the Still and Moving Image |
+MSCR 2220
+| Understanding Media |
+MSCR 2336
+| American Film and Culture |
+MSCR 3389
+| Screenwriting: Short Film |
+MSCR 3392
+| Gender and Film |
+MUSC 1113
+| Film Music |
+## GPA Requirement
+2.000 GPA required in the minor

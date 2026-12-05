@@ -1,0 +1,14 @@
+URL: https://coe.northeastern.edu/academics-experiential-learning/undergraduate-studies/accreditation/
+Title: Accreditation - Northeastern University College of Engineering
+Type: page
+Scraped: 2026-12-05
+---
+# Accreditation
+- The BS in Bioengineering is accredited by the Engineering Accreditation Commission of ABET under the commission’s General Criteria and Program Criteria for Bioengineering and Biomedical and Similarly Named Engineering programs.
+- The BS in Chemical Engineering is accredited by the Engineering Accreditation Commission of ABET under the commission’s General Criteria and Program Criteria for Chemical, Biochemical, Biomolecular, and Similarly Named Engineering Programs.
+- The BS in Civil Engineering is accredited by the Engineering Accreditation Commission of ABET under the commission’s General Criteria and Program Criteria for Civil and Similarly Named Engineering Programs.
+- The BS in Computer Engineering is accredited by the Engineering Accreditation Commission of ABET under the commission’s General Criteria and Program Criteria for Electrical, Computer, Communications, Telecommunication(s), and Similarly Named Engineering Programs.
+- The BS in Electrical Engineering is accredited by the Engineering Accreditation Commission of ABET under the commission’s General Criteria and Program Criteria for Electrical, Computer, Communications, Telecommunication(s), and Similarly Named Engineering Programs.
+- The BS in Environmental Engineering is accredited by the Engineering Accreditation Commission of ABET under the commission’s General Criteria and Program Criteria for Environmental Engineering and Similarly Named Engineering Programs.
+- The BS in Industrial Engineering is accredited by the Engineering Accreditation Commission of ABET under the commission’s General Criteria and Program Criteria for Industrial and Similarly Named Engineering Programs.
+- The BS in Mechanical Engineering is accredited by the Engineering Accreditation Commission of ABET under the commission’s General Criteria and Program Criteria for Mechanical and Similarly Named Engineering Programs.

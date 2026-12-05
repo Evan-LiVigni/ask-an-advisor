@@ -1,0 +1,263 @@
+URL: https://international.northeastern.edu/ogs/employment/working-after-graduation/24-stem-opt/
+Title: Applying for the F-1 STEM OPT Extension - Office of Global Services
+Type: page
+Scraped: 2026-12-05
+---
+## Immigration Alert: DHS Rule Vacated
+### Updated November 20, 2026
+On November 16, 2026, a federal court vacated the DHS rule that would have eliminated "Duration of Status (D/S)" for F and J nonimmigrants. All current F-1/J-1 regulations remain unchanged.
+OGS is closely monitoring the developments regarding this rule. This page will be updated as new information becomes available.
+Guidance on New DHS Rule
+## Recent USCIS Policy Updates
+Last Updated September 11, 2026
+## What is the STEM OPT Extension?
+The 24-month STEM OPT Extension is a type of employment authorization adjudicated by U.S. Citizenship and Immigration Services (USCIS). It is available to eligible F-1 students for the purpose of gaining practical experience directly related to their program of study. A STEM Extension application requires a student to be on an approved period of Post-Completion OPT, to have an E-verify employer that provides a student with formal training and learning, a STEM OPT recommendation on the Form I-20, then a timely application to USCIS for final adjudication. If successful, USCIS will issue an Employment Authorization Document (EAD) granting the student 24-months of work authorization.
+## Eligibility
+#### To be eligible for the 24-month STEM OPT Extension you must meet all of the following requirements:
+- Be maintaining F-1 status
+- Be on an authorized period of Post-Completion OPT
+- Please be sure that your Post-OPT EAD expiration date is correct. It should never be more than 14 months after the program end date on your OPT recommendation I-20. If your EAD contains an error, or the end date is MORE than 14 months after your I-20 program end date, please follow the instructions here to request a corrected EAD.
+- Have earned a bachelor’s, master’s, or PhD (certificate programs are not eligible) degree within the last 10 years in an eligible STEM field as listed on the DHS STEM Designated Program List (from a SEVP-certified school that is accredited when the student submits their STEM OPT extension application to USCIS)
+- See below for more details about how to find out if your degree is STEM designated
+- Have an offer of employment from an employer that is enrolled in the U.S. Government’s E-Verify program.
+- Work in a position directly related to your STEM program major as listed on your Form I-20
+- Work a minimum of 20-hours per week per employer
+- Not be self-employed
+- Be employed in a paid position as a W-2 employee
+- You must be paid at the same level as “similarly situated” U.S. workers in comparable positions.
+- STEM OPT participants must work in positions that provide structured, supervised training experiences as W-2 employees. Northeastern University does not authorize STEM OPT for employment arrangements that classify F-1 alumni as independent contractors or 1099 workers. Alumni seeking STEM OPT authorization should ensure they will be hired as employees with direct employer supervision and as W-2 employees.
+#### To be eligible for the STEM OPT Extension, your employer must:
+- Be enrolled in the U.S. Government’s E-Verify program
+- Have a federal EIN
+- Agree to all terms of the STEM OPT Extension by completing the required sections of the Form I-983
+- Hire you as a W-2 employee
+- Be prepared for possible employer site visits
+#### STEM Designated Degrees
+To verify STEM eligibility, look at the code listed under “Primary Major” on Page 1 of your I-20 and compare that code in the Classification of Instructional Programs (CIP) column of the U.S. Department of Homeland Security STEM Designated Degree Programs list. If your major code is on the list, then it is considered to be STEM eligible.
+You can learn more about CIP Codes and the CIP Code assignment process at Northeastern University here.
+Please note: the DHS STEM Designated Degree Programs list was recently updated on July 22, 2024. Please be sure you are accessing the most recent STEM list linked above, which can also be found on the U.S. Immigrations and Customs Enforcement website on this page in the “Resources” section under the “DHS STEM Designated Degree Program List and CIP Code Nomination Process” tab. No students at Northeastern University were impacted by the update.
+Important Note for Alumni with an Approved Cap-Gap Extension
+F-1 alumni with an approved Cap-Gap Extension may be eligible to apply for the STEM OPT Extension as long as USCIS receives their application before the expiration of their Post-OPT EAD. However, if your Post-OPT EAD end date is already in the past (even if you have received a Cap-Gap Extension), an application for the STEM OPT Extension is likely to be denied by USCIS.
+Please review the information on the H-1B and the Cap-Gap Extension page of our website for more details.
+## STEM Extension Application Timeline
+Students may apply to USCIS for the STEM OPT Extension work authorization no earlier than 90 days prior to the Post-OPT EAD expiration date.
+Completed applications must be received by USCIS within 60 days of the STEM OPT recommendation date and prior to the expiration date on the Post-Completion OPT EAD to be properly (timely) filed. USCIS will not accept applications for the STEM Extension that are received beyond the expiration date of the Post-OPT EAD.
+Students must also be inside the U.S. when submitting their application to USCIS.
+## Completing the Form I-983 With Your Employer
+All students must submit a completed Form I-983 to OGS in order to receive the STEM OPT Extension recommendation on their Form I-20. Students should reference the official USCIS Instructions of the Form I-983 and the resources available on the Study in the States website as they complete the I-983.
+Additionally, OGS has prepared a supplemental guide to filling out the Form I-983 to assist students as they complete their application for the STEM OPT Extension. Because the STEM OPT Extension application is a personal petition to USCIS, OGS is unable to advise on how to complete each section of the form. However, this guide offers clarification on some of the I-983 instructions provided by USCIS.
+Please Note: All fields on the Form I-983 must be completed in full when you submit your STEM Extension request to OGS. This resource does not provide guidance on how to complete every field of every section of the I-983; rather, it has been created to help guide students through the most frequently questioned sections.
+## Form I-983 Supplemental Guide
+### Please first review USCIS' I-983 instructions that are linked in the section above. Then, you may use this supplemental guide for additional clarity if needed.
+#### Section 1: Student Information (completed by student):
+- SEVIS School Code of School Recommending STEM OPT: SEVIS School Code can be found in the school information section on page one of your I-20, under school code and approval date.
+- DSO Name, Email, and Phone Number: Enter the information found below. The email address below must be visible on the I-983:
+- DSO Name: Rachael Elliott
+- DSO Email: [email protected]
+- DSO Phone Number: 617.373.2310
+- Note: STEM OPT Employers have specific reporting requirements outlined in Section 4 of the I-983 during STEM OPT. To comply with those reporting requirements, employers may email [email protected].This email address is only monitored for employer correspondence. Student/Alumni inquiries will not receive a response and must be submitted via OGS’ inquiry form.
+- STEM OPT Requested Period: “From” date should be the day after your current 12-month OPT ends and “To” date should be 2 years minus one day. For example, 06/06/2022 – 06/05/2024
+- Qualifying Major and Classification of Instructional Programs (CIP) Code: Enter both your major and the degree’s (CIP) code found on page 1 of your I-20
+- Level/Type of Qualifying Degree: Enter the academic level upon which you are basing STEM OPT. (Ex, Bachelor’s, Master’s, or Ph.D.)
+- Date Awarded: Enter the date on your transcript or diploma
+- Based on Prior Degree?: Check this box only if your STEM OPT is based on a previously obtained STEM degree (not your most recently earned degree)
+- Employment Authorization Number: This is the 9-digit number found on your OPT EAD
+#### Section 2: Student Certification (completed by student):
+All fields must be completed in full. Please pay particular attention to the following section:
+- Student Certification: Review the certification and affirm the statement with your signature. If signing digitally, you may sign all signature fields on the Form I-983 using electronic signatures produced with software programs or applications or use digitally reproduced copies of a signature.
+- Typed signatures on the I-983 will not be accepted
+#### Section 3: Employer Information (completed by employer):
+Instructions for employers to complete this section can be found on the USCIS I-983 Instructions PDF.
+All fields must be completed in full. Please pay particular attention to the following sections:
+- Number of Full-Time Employees in U.S.: Provide the number of full‐time employees in the United States (must be more than one)
+- Start Date of Employment: Please use the first day you will begin the STEM OPT training with your employer (the date that your STEM Extension will begin), not your first date of employment with the employer
+#### Section 4: Employer Certification (completed by employer):
+All fields must be completed in full. Please pay particular attention to the following section:
+- Printed Name and Title of Employer Official with Signatory Authority: Employer’s name and title must be included. If signing digitally, official may sign all signature fields on the Form I-983 using electronic signatures produced with software programs or applications or use digitally reproduced copies of a signature
+- Typed signatures on the I-983 will not be accepted
+#### Section 5: Training Plan for STEM OPT Students (completed by student and employer):
+Instructions for both employer and student to complete this section can be found on the USCIS I-983 Instructions PDF.
+All fields must be completed in full. Please pay particular attention to the following sections:
+- Employer Name: Enter the company’s name, as it appears in “Section 3: Employer Information.”
+- Site Name: May be the same as employer name in Section 3. However, if you are working for a branch or subsidiary, or anywhere other than the headquarters, provide the name of this work site
+- Site Address: Enter the exact address of the work site where you will be physically working. The physical location of employment is where you conduct your day-to-day duties. The physical location may be different from an employer’s primary address.
+- If you are working fully remotely then the section 5 address may be the address of the location where you are physically performing your work
+- You must consult with your employer if you are unsure about which address to input in section 5
+- Name of Official: Please be advised that the person listed here will be listed directly in SEVIS.
+#### Section 6: Employer Official Certification (completed by employer):
+All fields must be completed in full. Please pay particular attention to the following section:
+- Printed Name and Title of Employer Official with Signatory Authority: Employer’s name and title must be included. If signing digitally, official may sign all signature fields on the Form I-983 using electronic signatures produced with software programs or applications or use digitally reproduced copies of a signature.
+- Typed signatures on the I-983 will not be accepted
+- The individual who signs this Certification may be the same individual who signed the Employer Certification in Section 4
+#### Evaluation on Student Progress (completed by student and employer):
+This page must be blank when you are submitting STEM I-20 request to OGS.
+You will be required to submit a validation report to OGS every 6 months, as well as a 12-month and 24-month evaluation. You can learn more on the Reporting STEM OPT Extension webpage.
+## OGS and USCIS Application Process
+### (For more information, click each step below)
+#### Step 1: Pay the STEM OPT Administrative Fee
+During the STEM OPT period, there are significant mandatory federal reporting requirements that require extended support from the Office of Global Services.
+To provide continued support and service for an extended period of 24-months, including extensive tracking and reporting to SEVP, alumni who request STEM OPT Extension recommendation from OGS will be required to pay a $400 STEM OPT administrative fee.
+The payment option will be embedded in the STEM I-20 request e-form. Students will upload the payment receipt in the STEM I-20 request form as evidence of payment.
+#### Step 2: Submit the STEM Extension I-20 Request to OGS
+Click here to submit the STEM OPT Extension Application e-form
+You must upload the following documents on the e-form:
+- I-983 completed by you and your employer
+- Copy of OPT EAD card
+- Northeastern University Transcript
+- Proof of the STEM fee payment (screenshot of confirmation page)
+#### Step 3: Prepare your STEM OPT Extension Application for USCIS
+IMPORTANT: All documents must be received by USCIS within 60 days of the STEM OPT recommendation date and prior to the expiration date on your Post-Completion OPT EAD!
+Do not submit your application to USCIS before receiving the Post-OPT Recommendation on your I-20 from OGS!
+Applying Online (Recommended):
+Create an account with USCIS and file the Form I-765 online. Follow the instructions to File a form online, then select the form you want to file online (I-765, Application for Employment Authorization). You do not need to upload a PDF version of the Form I-765. Follow the online instructions to prepare to submit the following documents:
+- Copy of Form I-20 with STEM OPT Extension recommendation on page two. You must sign the I-20 in ink at the bottom of page 1
+- Do not submit the Form I-765 without the I-20 with STEM OPT recommendation. This will result in the denial of your application
+- Copies of all previous I-20s that indicate that you were authorized for employment
+- Copy of passport identity page — include all correction and extension pages
+- Copy of most current F-1 student visa stamp or change of status approval notice
+- Copy of most recent electronic I-94 printout or copy of I-94 card (front and back)
+- Copy of previous Employment Authorization Document (front and back)
+- One passport sized photo with white background
+- photos MUST be less than 30 days old
+- glasses should not be worn
+- photos must be unmounted and unretouched (they must not be edited or digitally enhanced)
+- Evidence of your STEM degree. This can be either your diploma or official transcript. We highly recommend submitting both to help show a clear relationship between your STEM major and CIP code to avoid receiving a Request for Evidence (RFE) from USCIS
+- If you are applying for the STEM Extension based on a prior degree (rare), you should prepare a copy of the STEM-eligible diploma and transcript and a copy of the institutional accreditation from the school that conferred your STEM-eligible degree. You may also upload the I-20 from the previous institution
+- $470 OPT application fee (Payment may be made via a credit card, debit card, or bank transfer. If a credit card is used, it must be issued by a U.S. bank)
+Applying by Mail
+Submit the documents listed below to USCIS
+- Original paper Form I-765 – please refer to OGS’s supplemental I-765 guide for assistance
+- Original G-1145
+- Copy of Form I-20 with STEM OPT Extension recommendation on page two. You must sign the I-20 in ink at the bottom of page one
+- Do not submit the application to USCIS without the I-20 with OPT recommendation. This will result in the denial of your application
+- Copy of all previous I-20s
+- Copy of passport identity page — include all correction and extension pages
+- Copy of most current F-1 student visa stamp or change of status approval notice
+- Copy of most recent electronic I-94 printout or copy of I-94 card (front and back)
+- Copy of previous EADs (front and back)
+- $520 USCIS I-765 Paper Filing Application Fee
+- Payment Options:
+- Electronic ACH debit from a U.S. bank account: File the G-1650 along with your application
+- Note: If USCIS receives your application with the wrong fee payment, your application will be rejected and returned to you. (If this occurs, do not resubmit your application; contact an OGS advisor as you may need a new STEM OPT recommendation)
+- Two passport photos with white background (lightly print name and SEVIS ID on back of each photo; passport photo MUST be less than 30 days old and glasses should not be worn in photo)
+- Evidence of your STEM degree. This can be either your diploma or official transcript. We highly recommend submitting both to help show a clear relationship between your STEM major and CIP code to avoid receiving a Request for Evidence (RFE) from USCIS
+- If you are applying for the STEM Extension based on a prior degree (rare), you should prepare a copy of the STEM-eligible diploma and transcript and a copy of the institutional accreditation from the school that conferred your STEM-eligible degree
+Guidance for Mailing an Application to USCIS
+We strongly recommend that you make copies of your complete application for your records before mailing your application to USCIS.
+Once you have your documents and I-20 for the 24-month STEM extension, and you have copied all documentation and assembled the packet, you must send it to the USCIS address below. However, its always best practice to confirm the most up-to-date USCIS Direct Filing Addresses for Form I-765 directly on the USCIS website. It is recommended that you mail your STEM packet via certified/guaranteed mail and obtain a receipt with tracking number.
+eShipGlobal Mailing Option:
+eShipGlobal offers a shipping service for international students sending their OPT/STEM application to USCIS. Students can choose their carrier (UPS, FedEx, or USPS) and type of delivery (next day, 2-day, etc.) and ship at discounted rates. This service is not a Northeastern service. All inquiries should be directed to eShipGlobal directly.
+USCIS Processing Times:
+- USCIS advertises normal processing time for STEM OPT requests as being around 100 days.
+- You can check current processing times on USCIS’s website
+After the documentation leaves the respective Lockbox, it is forwarded to the USCIS Service Center. About fifteen days after USCIS receives your application for the 24-month OPT extension, you should receive a Form I-797, a receipt notice from USCIS.
+#### Step 4: (Optional) Premium Processing
+In 2023, USCIS introduced the availability of Premium Processing for F-1 students submitting the Form I-765, Application for Employment Authorization. As of March 2026, the fee for Premium Processing for the I-765 is $1,780.
+The fee guarantees the USCIS will take adjudicative action (approval, denial, request for evidence, notice of intent to deny) on the case within 30 business days.
+Premium Processing can be requested using the Form I-907. Students may request Premium Processing during their initial submission of the Form I-765 or may upgrade their request by applying for Premium Processing while their application is pending with USCIS.
+Notes from OGS
+- Requests for premium processing must be made directly to USCIS. OGS is unable to assist students with the application process
+- Applying for premium processing with USCIS will not impact OGS processing time
+- OGS recognizes that not all students will have the means to request premium processing from USCIS due to its high cost. We recognize the disparity that this may cause and encourage students to submit their applications as early as possible to ensure timely adjudication by USCIS
+#### Step 5: Prepare for a USCIS Review of Publicly Available Social Media
+U.S. Citizenship and Immigration Services (USCIS) may review publicly available social media content in connection with certain applications. This may include applications submitted by F-1 students for benefits such as OPT, STEM OPT Extension or change of status. These reviews are intended to support eligibility verification and national security screening. For more, visit USCIS.gov.
+Within their review, USCIS will also consider if the applicant has demonstrated “Anti-American” or “Antisemitic” activity. You can review OGS’ USCIS Policy Changes page for more information.
+#### Step 6: Attend a Biometrics Appointment (if scheduled)
+- Check your mail regularly and/or your USCIS online account for a Request for Evidence (RFE) and/or a biometrics appointment notification (e.g. ASC Appointment Notice)
+- If you receive an RFE or ASC Appointment Notice, please submit the USCIS Case Evidence Request e-form
+- If you receive an ASC Appointment Notice, follow all instructions on the notice and attend the biometrics appointment
+Learn more about USCIS’ policy on Biometrics Appointments here.
+#### Step 7: Respond to any Requests for Evidence (RFE) or Notices of Intent to Deny (NOID)
+RFEs and NOIDs
+If USCIS determines that something in your application requires clarification or may lead to denial, they may send you a Request for Evidence (RFE) or a Notice of Intent to Deny (NOID). If you receive an RFE or NOID, you are required to respond by the deadline listed on the notification. Before you respond, you should submit a copy of the RFE/NOID to OGS via the USCIS Case Evidence Request e-form so that OGS can review the notice and determine whether we can provide guidance or additional documentation to include in your response to USCIS.
+Once you have submitted the e-form, OGS will review your documentation and inform you of next steps. If it is determined that no evidence is needed from OGS or from your former academic department, you will receive an email with suggestions about who can provide the requested evidence. If it is determined you need documentation from OGS or your academic department, you will receive an email stating what additional documentation will be provided.
+RFE/NOID Review Process
+All document requests from USCIS are unique, therefore, all supporting letters and documents are drafted based on the specific request. Processing times for RFEs vary based on:
+- The complexity of the request and the number of required supporting documents
+- The production of any relevant documents that are requested by USCIS
+- The due date of the request
+## Waiting for USCIS Adjudication
+### As long as you timely filed your application with USCIS, you may continue working for up to 180 days while your application is pending!*
+#### Receipt Notice (Form I-797) and Waiting Period*
+If you submit your complete STEM OPT extension application before your current OPT expires, your work authorization will be automatically extended by 180 days while USCIS reviews your application. This temporary extension ends as soon as USCIS makes a decision on your STEM OPT extension request.
+If your application remains pending beyond the 180 day period, you must stop working.
+Receipt Notice (Form I-797)
+You should receive your I-797 Receipt Notice soon after submitting your application to USCIS:
+- Online filing: typically within 1–2 days
+- Mail filing: typically within 2 weeks
+Tracking Your Application
+Once USCIS receives your application, you can monitor your case in several ways:
+- Online: Use your receipt notice number on the USCIS website
+- By phone: Call USCIS at 800-375-5283
+- If you submitted the Form G-1145, you’ll receive email and/or text updates
+Processing Times
+Check current OPT/STEM OPT processing times on the USCIS website using these filters: Form I-765 → Category “Based on a request by a qualified F-1 academic student [(c)(3)]” → Service Center “Potomac Service Center.”
+Processing typically takes several months. Your application will show as “pending” until a decision is made – this is normal. OGS cannot expedite applications, but we’re here to help if USCIS contacts you with a Request for Evidence (RFE) or Notice of Intent to Deny (NOID). If you receive an RFE or a NOID, please refer to the guidance above in Step 7.
+*The Code of Federal Regulations, 8CFR 214.2(f)(11)(i)(C) and 8CFR 247a.12(c)(6)(iv), automatically extend your work authorization while the application is pending. However, you must have already submitted all the appropriate documentation to USCIS and paid the filing fee prior to the expiration date of your Post-Completion OPT.
+#### If your application is still pending and the 180 day extension has expired...
+If your STEM OPT application is still pending when your 180 day automatic extension expires, you must stop working immediately.
+You can review comprehensive guidance here.
+#### Premium Processing
+If you didn’t initially apply for premium processing, you are able to request premium processing while your Form I-765 is Pending with USCIS. You can learn more about Premium Processing on the USCIS website.
+#### Changing Employers while Your Application is Pending
+Changing employers while your STEM OPT application is pending can cause delays and complications, so it is generally not recommended. However, if that you do need to change your employer while your application is pending, the new employer must also be enrolled in the E-Verify program and the position must meet all STEM requirements. Please review “Changing Employers During the STEM Extension” and select Changing Employers while the STEM Extension is Pending with USCIS for more information.
+#### Do Not Travel While Your Application is Pending
+We strongly advise that you do not travel outside of the U.S. while your STEM OPT application is pending with USCIS.
+- Biometrics Appointment – Required in person
+- USCIS may schedule you for a biometrics appointment at any time while your application is pending. Attendance is mandatory. Missing this appointment will result in the denial of your STEM OPT application.
+- You cannot re-enter the U.S. without your STEM EAD if your OPT EAD end date is in the past
+- Your valid STEM OPT Employment Authorization Document (EAD) is required to re-enter the United States once your Post-OPT EAD has expired. If you leave before your STEM OPT EAD is approved and in hand, you may be unable to return.
+- Your EAD is mailed only to a U.S. address
+- USCIS will mail your EAD card to the U.S. address on file with your application. If you are abroad when your EAD is issued, you will not receive it, and will not be able to return to the U.S.
+#### Updating Your Address with USCIS
+Report any address change to USCIS within 10 days of moving, using one of these options:
+- USCIS online account (recommended)
+- Paper Form AR-11
+You can find instructions for reporting a change of address to USCIS here. For more detailed instructions on updating your address in your USCIS online account, see the USCIS video here.
+USCIS will mail your EAD card and important notices to the address on file. The U.S. Postal Service does not forward EAD cards, even with mail forwarding set up, so an outdated address could mean a missed or returned card.
+## Application Outcomes
+#### STEM OPT is Approved
+Congratulations!
+- Once USCIS adjudicates your application and your STEM OPT is approved, expect to first receive an approval notice and then an Employment Authorization Document (EAD)
+- The EAD card, not your approval notice, is your work authorization documentation
+- It is important to review and comply with all reporting requirements while on STEM OPT.
+- You can learn more on our STEM OPT Reporting page
+#### STEM OPT Denied
+Please upload the denial notice to the STEM OPT Issue Reporting e-form. A DSO will review the denial notice and advise you on next steps.
+#### Received a Notice of Intent to Revoke (NOIR)
+NOIRs
+If USCIS determines that a previously approved immigration benefit may need to be revoked, they will issue a Notice of Intent to Revoke (NOIR). Unlike an RFE or NOID, a NOIR is issued after your USCIS benefit has already been approved. If you receive a NOIR, you are required to respond by the deadline listed on the notification. Before you respond, you should submit a copy of the NOIR to OGS via the USCIS Case Evidence Request e-form so that OGS can review the notice and determine whether we can provide guidance or additional documentation to include in your response to USCIS.
+Once you have submitted the e-form, OGS will review your documentation and inform you of next steps. If it is determined that no evidence is needed from OGS or from your former academic department, you will receive an email with suggestions about who can provide the requested evidence. If it is determined you need documentation from OGS or your academic department, you will receive an email stating what additional documentation will be provided.
+NOIR Review Process
+All document requests from USCIS are unique, therefore, all supporting letters and documents are drafted based on the specific request. Processing times for RFEs vary based on:
+- The complexity of the request and the number of required supporting documents
+- The production of any relevant documents that are requested by USCIS
+- The due date of the request
+## Resolving Common OPT and STEM Application and EAD Issues
+### Problems or Issues with your OPT/STEM OPT application or EAD card(s)? Check out our knowledge base article on how to resolve common OPT/STEM OPT application and EAD card issues.
+Click Here
+## Important Reminders
+- Do not submit STEM OPT application to USCIS before receiving the STEM OPT recommendation on your I-20
+- USCIS must receive the STEM OPT application within 60 days of the STEM OPT recommendation made by OGS; if the application is not received by USCIS within 60 days after the issuance of STEM OPT recommendation, the application will be denied
+- You must comply with all reporting requirements while on the STEM OPT Extension
+### Exceeding Unemployment during the STEM Extension
+If you accrue more than the aggregate limit of 150 days of unemployment during your Post-OPT and STEM Extension periods, your SEVIS record may be automatically terminated. It is your responsibility to appropriately report all employment to OGS.
+## Responsibilities During the STEM OPT Extension
+#### Reporting Employment during STEM OPT
+#### It is the responsibility of the student to determine if the potential employment is related to their program of study and to timely report all employment to OGS via the appropriate e-form. You can learn more on our STEM OPT Employment Reporting page.
+#### Traveling During STEM OPT
+If you travel outside the U.S. or its territories during the approved STEM OPT extension period, to re-enter the country, you must present the following documents at the port of entry:
+- A passport which should be valid for at least six months from the date you return to the U.S. and your unexpired F-1 visa stamp
+- I-20 with a valid travel signature (While you are participating in OPT, travel signatures are valid for only 6 months)
+- Your Employment Authorization Document card for STEM OPT extension*
+- Proof of employment
+- If you are not currently employed, we do not recommend traveling outside of the U.S. as re-entry to the U.S. is granted at the discretion of Customs and Border Protection (CBP)
+*If your STEM OPT application is pending and you plan to travel abroad, please make sure your Post-OPT Employment Authorization Document is still valid. If your Post-OPT Employment Authorization Document is already expired, traveling abroad is NOT recommended.
+If you travel during your OPT or STEM period and your F-1 visa has expired, you will need to obtain a new F-1 visa. While on OPT/STEM, you are still considered to be an F-1 student. Expect to show similar documents as the first time you applied for your visa (check with your local US embassy for requirements). Additionally, you should have your valid STEM EAD card, I-20 with STEM recommendation on page 2 and travel signature within 6 months, passport valid within 6 months, and proof of employment. Please see Renewing your F-1 visa for further instructions on how to renew your visa.
+#### Studying During STEM OPT
+While recreational or avocational study is permissible during the STEM OPT extension, students cannot pursue a degree-seeking program while simultaneously working on the STEM Extension. You should speak with a DSO in OGS to make sure your study qualifies. U.S. Federal Regulations state that employment authorization is automatically terminated when a student begins study at another education level or transfers to another school.
+## Related Articles:
+### Reporting STEM OPT Extension (F-1)
+### Form I-983 Supplemental Guide
+### Form I-765 Supplemental Guide
+### USCIS Case Evidence Request

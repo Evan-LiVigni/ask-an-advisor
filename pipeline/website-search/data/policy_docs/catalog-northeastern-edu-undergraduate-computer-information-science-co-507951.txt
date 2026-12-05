@@ -1,0 +1,52 @@
+URL: https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-science/computer-science.pdf
+Title: Computer Science
+Type: pdf
+Scraped: 2026-12-05
+---
+Computer Science 1
+Computer Science
+Computer science involves the application of theoretical concepts in the context of software development to the solution of problems that arise in
+almost every human endeavor. Computer science as a discipline draws its inspiration from mathematics, logic, science, and engineering. From these
+roots, computer science has fashioned paradigms for program structures, algorithms, data representations, efﬁcient use of computational resources,
+robustness and security, and communication within computers and across networks. The ability to frame problems, select computational models,
+design program structures, and develop efﬁcient algorithms is as important in computer science as software implementation skill. Computer science
+is concerned with bringing together all of the intellectual resources needed to enable the rapid and effective development of software to meet the
+needs of business, research, and end users.
+The goal of the undergraduate program in computer science is to teach students the conceptual and practical skills that will enable them to contribute
+to the development of computational principles and to play a productive role in the software community. To that end, the undergraduate program
+focuses on the fundamentals of program design including object-oriented design, software development, computer organization, systems and
+networks, theory of computation, principles of languages, and advanced algorithms and data. The program also offers a variety of electives at the
+upper undergraduate and beginning graduate levels ranging from more theoretical courses to those that focus on important applications.
+Students in the undergraduate program in computer science choose a concentration. Each concentration includes a curated set of courses that help
+students specialize their conceptual and practical skills. The ﬁve concentrations are:
+1. Artiﬁcial Intelligence: focuses on the theory and practice of artiﬁcial intelligence. Presents the mathematical,  statistical, and algorithmic
+underpinnings of different approaches to machine intelligence. Engages with the training and evaluation of artiﬁcial intelligence models, as well as
+the design of systems that utilize artiﬁcial intelligence. Critically engages with the societal and ethical facets of artiﬁcial intelligence.
+2. Foundations: focuses on the theoretical and mathematical foundations of computer science. Explores techniques for bounding the complexity
+and runtime of algorithms, proving the correctness of software, logically reasoning about software behavior, and quantifying the security of data
+through cryptography.
+3. Human-centered Computing: focuses on the quantitative and qualitative aspects of the interfaces between computing, people, and society.
+Centers the practice and methods of studying people and user experience. Explores practical use cases such as the design of graphical user
+interfaces and the visualization of information.
+4. Software: focuses on the theory and practice of computer programming and software design. Focuses on programming languages as objects of
+study, the design of compilers, the formal foundations of software correctness, and speciﬁc applications of software design in contexts like the
+web and mobile devices.
+5. Systems: focuses on the theory and implementation of computer systems, including topics like the internet protocol stack and operating systems.
+Discusses the boundaries between hardware and software, the engineering trade-offs that underlie computing paradigms, and the cybersecurity
+aspects of stand-alone and networked software.
+Programs
+Bachelor of Science in Computer Science (BSCS)
+• Computer Science (Boston) (https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-science/bscs/)
+• Computer Science (Oakland) (https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-science/bscs-oak/)
+Bachelor of Arts in Computer Science (BACS)
+• Computer Science (Boston) (https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-science/bacs/)
+Bachelor of Science (BS)
+• Computing and Law (Boston) (https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-science/computing-law-
+bs/)
+• Interdisciplinary Studies (Oakland) (https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-science/
+interdisciplinary-studies-bs/)
+Minor
+• Computer Science (https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-science/minor/)
+Accelerated Programs
+See Accelerated Bachelor/Graduate Degree Programs (https://catalog.northeastern.edu/undergraduate/computer-information-science/accelerated-
+bachelor-graduate-degree-programs/#programstext)

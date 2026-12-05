@@ -1,0 +1,19 @@
+URL: https://coe.northeastern.edu/academics-experiential-learning/undergraduate-studies/special-programs/non-coe-minors/
+Title: Non-COE Minors - Northeastern University College of Engineering
+Type: page
+Scraped: 2026-12-05
+---
+# Non-COE Minors
+Below is a compilation of requirements for minors outside of COE frequently chosen by engineering students. Students should declare their intent to earn a minor as early as possible, and meet with an engineering advisor to develop a program of study. Students must also apply to the department offering the minor. For a list of all minors offered by the university, please refer to the current undergraduate catalog.
+- Biology
+- Business
+- Chemistry
+- Computer Science
+- Environmental Chemistry
+- Environmental Studies
+- Geosciences
+- Marine Sciences
+- Mathematics
+- Political Science
+- Psychology
+- Supply Chain Management

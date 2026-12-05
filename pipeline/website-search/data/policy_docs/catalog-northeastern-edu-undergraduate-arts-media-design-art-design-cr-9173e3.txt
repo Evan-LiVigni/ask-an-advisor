@@ -1,0 +1,45 @@
+URL: https://catalog.northeastern.edu/undergraduate/arts-media-design/art-design/creative-computing-minor/
+Title: Creative Computing, Minor < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+The minor in creative computing is designed to equip students to use code as a medium for art, design, and games, focusing on the expressive, aesthetic, and reflexive dimensions of programming. It introduces students to computational forms of creative and critical thinking, bolstering Northeastern University's offering of humanics-centered courses.
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where specified. Students who wish to register for 2000-level courses and above need to plan ahead in order to complete prerequisite course(s) ahead of time.
+A student pursuing this minor must complete a minimum of three courses exclusive to this minor beyond the courses required for the student’s declared major(s), minor(s), or PlusOne.
+## Required
+Course List
+Code | Title | Hours
+ARTD 2340 | Introduction to Computational Creative Practice | 4
+ARTG 2262
+and ARTG 2263 | Prototyping with Code
+and Lab for ARTG 2262 | 4
+## Electives
+Course List
+Code | Title | Hours
+Complete two of the following (note that some courses may require prerequisites). At least one course must be above 3000 level. | 8
+ARTD 2000
+| Introduction to Immersive Media |
+ARTD 3471
+| Virtual Environment Design |
+ARTG 2400
+| Interaction Design Principles (with optional ARTG 2400) |
+ARTG 3100
+| Physical and Digital Fabrication |
+ARTG 3250
+| Physical Computing |
+GAME 3400
+| Level Design and Game Architecture |
+GE 1501
+| Cornerstone of Engineering 1 |
+JRNL 3610
+| Digital Storytelling and Social Media |
+JRNL 3700
+| Data Storytelling |
+MUST 2431
+| Computer Music Fundamentals |
+MUST 3603
+| Embedded Audio Programming |
+THTR 2370
+| Lighting Design |
+## GPA Requirement
+A 2.500 GPA is required in the minor.

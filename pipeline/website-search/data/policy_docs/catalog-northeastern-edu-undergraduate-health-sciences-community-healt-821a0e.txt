@@ -1,0 +1,291 @@
+URL: https://catalog.northeastern.edu/undergraduate/health-sciences/community-health-behavioral-sciences/public-health-communication-studies-ba-oak/
+Title: Public Health and Communication Studies, BA (Oakland) < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+The combined Bachelor of Arts in Public Health and Communication Studies offers an interdisciplinary approach to public health communication. Students combine courses from public health, social sciences, and communication studies to study the important role of communication in shaping the public’s understanding of health issues. The interdisciplinary curriculum is enhanced by experiential learning opportunities and is designed to prepare students for challenging careers that involve crafting messages about health, developing strategies for promoting access to healthcare services, and specific applications such as disease awareness and prevention.
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where specified and complete any additional courses needed beyond specific college and major requirements to satisfy graduation credit requirements.
+## Universitywide Requirements
+All undergraduate students are required to complete the Universitywide Requirements.
+## BA Language Requirements
+All BA students are required to complete the BA degree language requirements, for a total of 12 semester hours of language study or demonstrated equivalent proficiency, as described in Additional Requirements for BA students. Successful demonstration of proficiency does not reduce total minimum semester hours of study required to earn the BA degree.
+## NUpath Requirements
+All undergraduate students are required to complete the NUpath Requirements.
+## Public Health Requirements
+Course List
+Code | Title | Hours
+Public Health Core |
+PHTH 1260 | The U.S. Healthcare System | 4
+or PHTH 1261 | Comparative Healthcare Systems
+PHTH 2210 | Foundations of Biostatistics | 4
+PHTH 2350 | Community and Public Health | 4
+or PHTH 2351 | Community and Public Health - Global
+PHTH 2515 | Healthcare Policy and Administration | 4
+PHTH 4120 | Global Perspectives on Discrimination and Health | 4
+PHTH 4202 | Principles of Epidemiology in Medicine and Public Health | 4
+PHTH 4540 | Health Education and Program Planning | 4
+## Science Requirements
+Course List
+Code | Title | Hours
+Biology |
+Complete one of the following options: | 8-10
+Option 1 |
+BIOL 1141
+| Microbes and Society |
+or BIOL 1143
+| Biology and Society
+BIOL 1147
+| The Human Organism |
+Option 2 |
+BIOL 1111
+and BIOL 1112
+| General Biology 1
+and Lab for BIOL 1111 |
+BIOL 1113
+and BIOL 1114
+| General Biology 2
+and Lab for BIOL 1113 |
+Psychology |
+PSYC 1101 | Foundations of Psychology | 4
+## Public Health Social Science Requirements
+Course List
+Code | Title | Hours
+Introductory Course |
+Complete one of the following: | 4
+ANTH 1101
+| Peoples and Cultures |
+ECON 1115
+| Principles of Macroeconomics |
+ECON 1116
+| Principles of Microeconomics |
+ENGL 1300
+| Introduction to Health and Humanities |
+HUSV 1101
+| Social Change and Human Services |
+INTL 1101
+| Globalization and International Affairs |
+PHIL 1101
+| Introduction to Philosophy |
+POLS 1160
+| International Relations |
+SOCL 1101
+| Introduction to Sociology |
+Upper-Level Course |
+Complete one of the following (categories provided for reference): | 3-4
+Society and Behavior |
+ANTH 3441
+| Medical Anthropology |
+CRIM 3040
+| Psychology of Crime |
+HLTH 5280
+| The (in)Visibility of (dis)Ability in Society |
+PHTH 5222
+| Health Advocacy |
+PSYC 3402
+| Social Psychology |
+PSYC 3404
+| Developmental Psychology |
+PSYC 3450
+| Learning and Motivation |
+SOCL 3241
+| Violence and Society |
+SOCL 3441
+| Sociology of Health and Illness |
+SOCL 4520
+| Race, Class, and Gender |
+Globalization and Global Health |
+AFCS 3424
+| Epidemiology of Pandemic Diseases and Health Disparities in the African Diaspora |
+ECON 3404
+| International Food Policy |
+INTL 3200
+| Cities in a Global Context |
+or INTL 3201
+| Cities in a Global Context (Abroad)
+INTL 3400
+| International Conflict and Negotiation |
+POLS 3487
+| Politics of Developing Nations |
+Environmental Health and Climate Change |
+ECON 3423
+| Environmental Economics |
+INTL 5100
+| Climate and Development |
+or PPUA 5100
+| Climate and Development
+PPUA 5238
+| Climate Change and Global Urbanization |
+Law, Policy, and Human Rights |
+ECON 3424
+| Law and Economics |
+PHIL 5001
+| Global Justice |
+PHIL 5002
+| Ethics and Public Policy |
+POLS 3307
+| Public Policy and Administration |
+Healthcare Administration and Management |
+ECON 3413
+| Health Economics and Healthcare Policy |
+MGMT 3340
+| Healthcare Management, Innovation, and Design |
+ORGB 3201
+| Organizational Behavior |
+PHTH 4511
+| Healthcare Management |
+PHTH 5232
+| Evaluating Healthcare Quality |
+PHTH 5234
+| Economic Perspectives on Health Policy |
+## Communication Studies Requirements
+Course List
+Code | Title | Hours
+Common Requirements |
+COMM 1101 | Introduction to Communication Studies | 4
+COMM 1112 | Public Speaking | 4
+or COMM 2301 | Communication Research Methods
+Foundation Course |
+Complete 4 semester hours from the following: | 4
+COMM 1210
+| Persuasion and Rhetoric |
+COMM 1225
+| Communication Theory |
+COMM 1231
+| Principles of Organizational Communication |
+COMM 1255
+| Communication in a Digital Age |
+Cluster Course |
+Complete 4 semester hours from the following: | 4
+COMM 1131
+| Sex, Relationships, and Communication |
+COMM 2303
+| Global and Intercultural Communication |
+COMM 2304
+| Communication and Gender |
+COMM 2501
+| Communication Law |
+COMM 2551
+| Free Speech in Cyberspace |
+Writing-Intensive Courses |
+Complete 8 semester hours from the following: | 8
+COMM 3200
+| Mobile Communication |
+COMM 3230
+| Interpersonal Communication |
+COMM 3304
+| Communication and Inclusion |
+COMM 3320
+| Political Communication |
+COMM 3415
+| Communication Criticism |
+COMM 3500
+| Environmental Issues, Communication, and the Media |
+COMM 3501
+| Free Speech: Law and Practice |
+COMM 3530
+| Communication and Sexualities |
+COMM 3532
+| Theories of Conflict and Negotiation |
+COMM 4535
+| Nonverbal Social Interaction |
+COMM 4605
+| Youth and Communication Technology |
+COMM 4631
+| Crisis Communication and Image Management |
+Communication Studies Electives |
+Complete 12 semester hours from the following: | 12
+COMM courses between COMM 1100-4999 that have not been used to satisfy other degree requirements
+|
+JRNL 2301
+| Visual Storytelling in Journalism |
+MSCR 1230
+| Introduction to Film Production |
+MSCR courses in the ranges MSCR 2100-2199, MSCR 3100-3199, and MSCR 4100-4199
+|
+PREL 1425
+| Public Relations Principles |
+PREL 3625
+| Public Relations Practice |
+## Integrative Requirements
+Course List
+Code | Title | Hours
+Complete 8 semester hours from the following: | 8
+COMM 3201
+| Health Communication |
+PHTH 2300
+| Communication Skills for the Health Professions |
+or PHTH 2301
+| Communication Skills for the Health Professions—Global
+## Capstone Experience Course
+Course List
+Code | Title | Hours
+Complete 3-4 semester hours from the following: | 3-4
+COMM 4102
+| Health Communication Campaigns |
+COMM 4608
+| Strategic Communication Capstone |
+HINF 5301
+| Evaluating Health Technologies |
+HSCI 4720
+| Health Science Capstone—Service 1 |
+HSCI 4730
+| Health Science Capstone—Research 1 |
+HSCI 4740
+| Health Science Capstone Seminar |
+HSCI 4970
+and HSCI 4971
+| Junior/Senior Honors Project 1
+and Junior/Senior Honors Project 2 2 |
+PHTH 4515
+| Critical Issues in Health and Public Health Policy |
+PHTH 4602
+| Private Guns, Public Health |
+PHTH 4616
+| Addressing Rural Health Inequities |
+PHTH 4717
+| Advancing Health Justice Through the Law |
+PHTH 4818
+| Let’s Talk About Sex: Exploring Key Topics and Current Issues in Sexual and Reproductive Health |
+PHTH 5214
+| Environmental Health |
+PHTH 5230
+| Global Health |
+PHTH 5236
+| Food, Nutrition, and Health |
+PHTH 5560
+| Public and Community Health Program Evaluation |
+PHTH 5603
+| Qualitative Methods |
+1
+Must complete Capstone Project Design and Planning (HSCI 4700), 0 semester hours, as a prerequisite.
+2
+Junior/Senior Honors Project 1 (HSCI 4970) will count as a 4-semester-hour general elective.
+## Supporting Courses
+Course List
+Code | Title | Hours
+Introduction to College |
+COMM 1000 | Communication Studies at Northeastern | 1
+or HSCI 1000 | College: An Introduction
+Experiential Education |
+EEAM 2000 | Professional Development for Co-op | 1
+or HSCI 2000 | Professional Development for Bouvé Co-op
+Writing Courses |
+First-Year Writing |
+ENGW 1111 | First-Year Writing | 4
+or ENGW 1102 | First-Year Writing for Multilingual Writers
+or ENGW 1114 | First-Year Writing with Service-Learning
+Advanced Writing in the Disciplines |
+COMM 3409 | Advocacy Writing | 4
+or ENGW 3306 | Advanced Writing in the Health Professions
+or ENGW 3314 | Advanced Writing in the Arts, Media, and Design
+or ENGW 3315 | Interdisciplinary Advanced Writing in the Disciplines
+## General Electives
+Course List
+Code | Title | Hours
+Complete the remaining semester hours to meet the required minimum by taking general electives. |
+## Public Health Major Requirement
+A grade of C or higher is required for the public health core; science requirement; public health social science requirement; and HINF, HSCI, and PHTH capstone courses. Students who take College: An Introduction (HSCI 1000) and Professional Development for Bouvé Co-op (HSCI 2000) must achieve a C or higher.
+## Communication Studies Grade Requirement
+No more than two grades below a C in COMM courses may be used to satisfy degree requirements.
+## Program Requirement
+128 semester hours required

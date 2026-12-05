@@ -1,0 +1,13 @@
+URL: https://admissions.northeastern.edu/visit/request-information/
+Title: Request Information | Undergraduate Admissions
+Type: page
+Scraped: 2026-12-05
+---
+Visit and Connect
+# Request Information
+## Connect with Northeastern
+Complete this form to receive valuable information, advice, and next steps from Northeastern University.
+### Click here to complete our interest form.
+Northeastern will contact you primarily through email. We recommend using an email address to which you will always have access, even after you graduate from high school. To ensure you don't miss any messages, add [email protected] to your approved senders list.
+If your parent or guardian would like to receive information from The Office of Undergraduate Admissions you may submit their information alongside yours in the form provided above.
+We look forward to connecting with you!

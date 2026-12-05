@@ -1,0 +1,9 @@
+URL: https://registrar.northeastern.edu/group/majors-information/
+Title: Majors Information - Office of the University Registrar at Northeastern University
+Type: page
+Scraped: 2026-12-05
+---
+Northeastern University Major CIP Codes
+A list of CIP codes for Northeastern University majors.
+Independent Majors
+Independent majors form an integrated program focusing on some issue, theme, or subject area not available within the context of existing curricula.

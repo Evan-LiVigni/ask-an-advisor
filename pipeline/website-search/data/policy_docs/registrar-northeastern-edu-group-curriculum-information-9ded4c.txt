@@ -1,0 +1,23 @@
+URL: https://registrar.northeastern.edu/group/curriculum-information/
+Title: Curriculum Information - Office of the University Registrar at Northeastern University
+Type: page
+Scraped: 2026-12-05
+---
+Minor Codes and Colleges
+Current minor codes and colleges in Excel workbook format.
+Course Number System/Leveling
+Every course number consists of a subject code and a four-digit number.
+College, Department, and Subject Codes
+A list of college, department, and course subject codes.
+Reserved Course Numbers
+A list of course numbers reserved for special purposes.
+Program, Major, and Concentration Codes
+Current program, major, and concentration codes in Excel workbook format.
+Courseleaf: Course, Program, and Catalog Management
+Overview of processes for establishing new courses and programs, initiating changes to existing courses and programs, and updating the university catalog.
+PlusOne Program (Accelerated Bachelor/Graduate Degree Programs)
+Information and procedures regarding the PlusOne program.
+NUpath
+NUpath is the core curriculum required for all freshmen who entered in fall 2016 and later.
+Course Description Requests
+Request a copy of a course description for a Northeastern University course.

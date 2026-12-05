@@ -1,0 +1,40 @@
+URL: https://www.khoury.northeastern.edu/current-undergraduate-students/current-undergraduates-coop-cycles/
+Title: Current Undergraduates: Co-op Cycles - Khoury College of Computer Sciences
+Type: page
+Scraped: 2026-12-05
+---
+# Current Undergraduates: Co-op Cycles
+### Sample Patterns of Attendance
+Below are sample co-op cycles, or patterns of attendance. First-year students will be advised of their pattern during Leadership Skill Development (CS 1200). Transfer students will meet with their academic advisor to determine their pattern.
+MB pattern | 4 year, 2 co-op (July-December)
+Year | Fall | Spring | Summer 1 | Summer 2
+1 | School | School | School | School
+2 | School | School | School | Co-op
+3 | Co-op | School | School | Co-op
+4 | Co-op | School | |
+MA pattern | 4 year, 2 co-op (January-June)
+Year | Fall | Spring | Summer 1 | Summer 2
+1 | School | School | School | School
+2 | School | Co-op | Co-op | School
+3 | School | Co-op | Co-op | School
+4 | School | School | |
+BB pattern | 5 year, 3 co-op (January-June)
+Year | Fall | Spring | Summer 1 | Summer 2
+1 | School | School | School | School
+2 | School | Co-op | Co-op | School
+3 | School | Co-op | Co-op | School
+4 | School | School | |
+ZA pattern | 5 year, 2 co-op (January-June)
+Year | Fall | Spring | Summer 1 | Summer 2
+1 | School | School | Vacation | Vacation
+2 | School | School | Vacation | Vacation
+3 | School | Co-op | Co-op | Vacation
+4 | School | Co-op | Co-op | Vacation
+5 | School | School | |
+DB pattern | 4 year, 2 co-op (6 & 4 month)
+Year | Fall | Spring | Summer 1 | Summer 2
+1 | School | School | NUterm or Vacation | Vacation
+2 | School | School | School | Co-op
+3 | Co-op | School | Co-op | Co-op
+4 | School | School | Co-op | Vacation
+5 | School | School | Classes if needed |

@@ -1,0 +1,29 @@
+URL: https://registrar.northeastern.edu/group/catalog/
+Title: Catalog - Office of the University Registrar at Northeastern University
+Type: page
+Scraped: 2026-12-05
+---
+Marymount Manhattan College Catalogs
+Administrative policies, academic curricula, and course descriptions.
+Mills College Catalogs
+Administrative policies, academic curricula, and course descriptions.
+2026–2027 Catalog and Course Descriptions
+Administrative policies, academic curricula, and course descriptions.
+2025–2026 Catalog and Course Descriptions
+Administrative policies, academic curricula, and course descriptions.
+2024–2025 Catalog and Course Descriptions
+Administrative policies, academic curricula, and course descriptions.
+Northeastern University Major CIP Codes
+A list of CIP codes for Northeastern University majors.
+Independent Majors
+Independent majors form an integrated program focusing on some issue, theme, or subject area not available within the context of existing curricula.
+Minor Codes and Colleges
+Current minor codes and colleges in Excel workbook format.
+Course Number System/Leveling
+Every course number consists of a subject code and a four-digit number.
+College, Department, and Subject Codes
+A list of college, department, and course subject codes.
+Reserved Course Numbers
+A list of course numbers reserved for special purposes.
+Program, Major, and Concentration Codes
+Current program, major, and concentration codes in Excel workbook format.

@@ -1,0 +1,28 @@
+URL: https://catalog.northeastern.edu/undergraduate/science/mathematics/mathematics-minor/mathematics-minor.pdf
+Title: Mathematics, Minor
+Type: pdf
+Scraped: 2026-12-05
+---
+Mathematics, Minor 1
+Mathematics, Minor
+A math minor can be combined with many majors at Northeastern University and be obtained by completing four math courses: two fundamental
+courses and two upper-level electives.
+Minor Requirements
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where
+speciﬁed.
+Fundamental Mathematics Courses
+Code Title Hours
+Complete two of the following: 8
+MATH 2321 Calculus 3 for Science and Engineering
+MATH 2331 Linear Algebra
+MATH 2341 Differential Equations and Linear Algebra for Engineering
+Mathematics Electives
+Code Title Hours
+Complete two courses in the following range: 8
+MATH 3001 to MATH 4699 1
+1 MATH 4000 is excluded.
+Restrictions
+The math minor is not available to students who major in physics. Students are permitted to double count a maximum of 50% of the credits required
+for a minor from their major, transfer credit, or advanced standing credit.
+GPA Requirement
+2.000 GPA required in the minor

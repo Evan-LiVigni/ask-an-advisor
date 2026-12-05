@@ -1,0 +1,25 @@
+URL: https://coe.northeastern.edu/academics-experiential-learning/undergraduate-studies/first-year-engineering/
+Title: First Year Engineering - Northeastern University College of Engineering
+Type: page
+Scraped: 2026-12-05
+---
+# First Year Engineering
+With a distinct focus on first year engineering education, the First Year Engineering Program at Northeastern University prepares undergraduate engineers with the fundamental building blocks needed for all College of Engineering majors. Emphasizing hands-on, integrated design, our program leverages a state-of-the-art maker space to provide our students with an immersive experience into the College of Engineering community. Through the lens of the engineering design process, the program weaves engineering ethics and research into designs created with CAD and software development programs used by leading industry engineering firms. Student designs are brought to life through our makerspace’s extensive fabrication tools with support from our upper-class engineering student mentors. Dedicated first-year teaching faculty with expertise in engineering pedagogical research and a diverse array of engineering backgrounds, focus on creating and evolving teaching practices to ensure that the program scaffolds students in an authentic and fully integrated manner to excel in the rest of their academic scholarship.
+### Mission of the Department
+The mission for the First Year Engineering Program is to inspire our students in their pursuit of an engineering education by fostering a diverse and inclusive learning community centered around project-based experiential learning.
+### Program Values
+To accomplish our mission, we aim to:
+- Provide state-of-the-art engineering education informed by best practices in the industry and pedagogical research.
+- Introduce the fundamentals of problem-solving while cultivating systems thinking.
+- Present engineering problems with authentic complexities that promote value-sensitive design and social and environmental justice.
+- Facilitate a hands-on and teamed learning experience through the access to modern design and fabrication tools in our continually evolving makerspace
+- Provide our students with the skills needed to function as independent, life-long learners.
+Students work on engineering projects in the First Year Engineering Learning and Innovation Center.
+### Related News
+More News
+Spotlight Story
+#### Where engineering meets design: Linda Yan’s path from Northeastern to a robotics career
+Linda Yan, E’25, mechanical engineering and design, completed two co-ops and led student teams at Northeastern’s Sherman Center before joining Planar Motor as a marketing designer. She’s combining both sides of her degree to make science and technology more accessible to the public.
+Spotlight Story
+#### Engineering for good: How three co-ops shaped Cassidy King’s path in sustainability
+Cassidy King, E’26, chemical and environmental engineering, completed three co-ops spanning food science, hurricane recovery, and sustainable cement. She now works full time at Foodberry, the company where her first co-op began, as a research associate focused on making production more sustainable.

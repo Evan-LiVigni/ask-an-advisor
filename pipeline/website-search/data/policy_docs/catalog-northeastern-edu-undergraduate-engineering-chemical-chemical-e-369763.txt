@@ -1,0 +1,132 @@
+URL: https://catalog.northeastern.edu/undergraduate/engineering/chemical/chemical-engineering-bioengineering-bsche/chemical-engineering-bioengineering-bsche.pdf
+Title: Chemical Engineering and Bioengineering, BSChE (Boston)
+Type: pdf
+Scraped: 2026-12-05
+---
+Chemical Engineering and Bioengineering, BSChE (Boston) 1
+Chemical Engineering and Bioengineering, BSChE (Boston)
+The Bachelor of Science in Chemical Engineering and Bioengineering provides students with a broad education built on fundamentals in science,
+mathematics, and engineering, with the breadth of knowledge and problem solving established in chemical engineering applied through a
+bioengineering focus. Chemical engineering and bioengineering have long been closely related, working to understand human diseases, developing
+new therapies and drug delivery systems, and producing new medicines through cell culture techniques. This speciﬁc combined major allows
+for chemical engineering expertise in advanced materials and chemical processes, with the additional specialized bioengineering mastery of
+the biological constraints intrinsic to supporting and designing systems to aid and repair living systems.
+Program Requirements
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where
+speciﬁed and complete any additional courses needed beyond speciﬁc college and major requirements to satisfy graduation credit requirements.
+Universitywide Requirements
+All undergraduate students are required to complete the Universitywide Requirements (https://catalog.northeastern.edu/undergraduate/university-
+academics/university-wide-requirements/).
+NUpath Requirements
+All undergraduate students are required to complete the NUpath Requirements (https://catalog.northeastern.edu/undergraduate/university-
+academics/general-education-requirements/#nupathtext).
+NUpath requirements: Interpreting Culture (IC), Understanding Societies and Institutions (SI), Engaging Differences and Diversity (DD), and Integrating
+Knowledge and Skills Through Experience (EX) are not explicitly satisﬁed by required engineering coursework. Successful completion of a
+cooperative education experience fulﬁlls the EX requirement. Students are responsible for satisfying unfulﬁlled NUpath requirements with general
+elective coursework.
+Chemical Engineering Requirements
+Code Title Hours
+Required Engineering
+CHME 2308 Conservation Principles in Chemical Engineering 4
+CHME 2310 Transport Processes 1 4
+CHME 2320 Engineering Thermodynamics 4
+CHME 3305
+and CHME 3306
+Chemical Engineering Laboratory
+and Recitation for CHME 3305
+4
+CHME 3312 Transport Processes 2 4
+CHME 3322 Chemical Thermodynamics 4
+CHME 4510 Chemical Engineering Kinetics 4
+CHME 4512 Chemical Engineering Process Control 4
+CHME 4701 Separations and Process Analysis 4
+Supplemental Credit
+2 semester hours from the following course count toward the engineering requirement: 2
+GE 1501 Cornerstone of Engineering 1
+3 semester hours from the following course count toward the engineering requirement: 3
+GE 1502 Cornerstone of Engineering 2
+Bioengineering Requirements
+Code Title Hours
+Core Bioengineering Courses
+BIOE 2355 Quantitative Physiology for Bioengineers 4
+BIOE 3210 Bioelectricity 4
+Cell and Tissue Engineering Courses
+BIOE 5410 Molecular Bioengineering 4
+BIOE 5420 Cellular Engineering 4
+BIOE 5430 Principles and Applications of Tissue Engineering 4
+Bioengineering Capstone
+2 Chemical Engineering and Bioengineering, BSChE (Boston)
+BIOE 4790 Capstone Design 1 4
+BIOE 4792 Capstone Design 2 4
+Supporting Courses: Mathematics/Science
+Complete all mathematics/science courses with a minimum of 30 semester hours.
+Code Title Hours
+Required Mathematics/Science
+BIOL 1111 General Biology 1 4
+or BIOL 1107 Foundations of Biology
+CHEM 1151
+and CHEM 1153
+General Chemistry for Engineers
+and Recitation for CHEM 1151
+4
+CHEM 2311
+and CHEM 2312
+Organic Chemistry 1
+and Lab for CHEM 2311
+5
+CHEM 2313
+and CHEM 2314
+Organic Chemistry 2
+and Lab for CHEM 2313
+5
+MATH 1341 Calculus 1 for Science and Engineering 4
+MATH 1342 Calculus 2 for Science and Engineering 4
+MATH 2321 Calculus 3 for Science and Engineering 4
+MATH 2341 Differential Equations and Linear Algebra for Engineering 4
+PHYS 1151
+and PHYS 1152
+and PHYS 1153
+Physics for Engineering 1
+and Lab for PHYS 1151
+and Interactive Learning Seminar for PHYS 1151
+5
+PHYS 1155
+and PHYS 1156
+and PHYS 1157
+Physics for Engineering 2
+and Lab for PHYS 1155
+and Interactive Learning Seminar for PHYS 1155
+5
+Supplemental Credit
+1 semester hour from the following course counts toward the mathematics/science requirement: 1
+GE 1501 Cornerstone of Engineering 1
+Professional Development
+Code Title Hours
+ENCP 2000 Introduction to Engineering Co-op Education 1
+ENCP 3000 Professional Issues in Engineering 1
+GE 1000 First-Year Seminar 1
+Additional Required Courses
+1 semester hour from the following course counts toward the professional development requirement: 1
+GE 1501 Cornerstone of Engineering 1
+1 semester hour from the following course counts toward the professional development requirement: 1
+GE 1502 Cornerstone of Engineering 2
+Writing Requirements
+Code Title Hours
+A grade of C or higher is required:
+ENGW 1111 First-Year Writing 4
+ENGW 3302 Advanced Writing in the Technical Professions 4
+or ENGW 3315 Interdisciplinary Advanced Writing in the Disciplines
+Required General Electives
+Code Title Hours
+Complete 8 semester hours of academic, nonremedial, nonrepetitive courses. 8
+Chemical Engineering and Bioengineering, BSChE (Boston) 3
+Integrative Courses
+Code Title Hours
+These courses are already required above and also fulﬁll the integrative requirement.
+CHME 3305 Chemical Engineering Laboratory
+CHME 4510 Chemical Engineering Kinetics
+Major GPA Requirement
+2.000 minimum GPA required in CHME coursework
+2.000 minimum GPA required in all BIOE coursework
+Program Requirement
+135 total semester hours required

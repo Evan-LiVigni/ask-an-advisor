@@ -1,0 +1,240 @@
+URL: https://international.northeastern.edu/ogs/employment/off-campus-employment/applying-for-post-completion-opt-f-1/
+Title: Applying For F-1 Post-Completion OPT - Office of Global Services
+Type: page
+Scraped: 2026-12-05
+---
+## Immigration Alert: DHS Rule Vacated
+### Updated November 20, 2026
+On November 16, 2026, a federal court vacated the DHS rule that would have eliminated "Duration of Status (D/S)" for F and J nonimmigrants. All current F-1/J-1 regulations remain unchanged.
+OGS is closely monitoring the developments regarding this rule. This page will be updated as new information becomes available.
+Guidance on New DHS Rule
+## Recent USCIS Policy Updates
+Last September 11, 2026
+## What is OPT?
+Post-Completion Optional Practical Training (Post-OPT) is a type of employment authorization adjudicated by U.S. Citizenship and Immigration Services (USCIS). It is available to eligible F-1 students for the purpose of gaining practical experience directly related to their program of study. A Post-OPT application first requires an OPT recommendation on a student’s Form I-20, then a timely application to USCIS for final adjudication. If successful, USCIS will issue an Employment Authorization Document (EAD).
+September 2026 OPT Webinar »
+## Eligibility
+Students may apply for a maximum of 12-months of Post-Completion OPT upon completion of each higher degree level. Only one Post-Completion OPT application is allowed per academic degree level (i.e. Bachelor’s, Master’s, PhD).
+You may apply for Post-Completion OPT only if all of the following criteria have been met:
+- You have maintained a valid F-1 student status
+- You have been enrolled full-time for at least one academic year
+- You have completed fewer than 365 days of full-time Curricular Practical Training (CPT) at the degree level for which you are applying for OPT
+- You have completed all coursework (may be in final stages of thesis/dissertation)
+- You are inside the U.S.
+Note: If you depart the U.S. before your OPT application has been filed, received and receipted by the USCIS, you become ineligible to apply for Post-Completion OPT if your program has ended.
+Important Considerations for Students with Pending Pre-OPT Applications
+- OGS generally advises against applying for post‑OPT while a pre‑OPT application is still pending with USCIS. If you choose to apply for post‑OPT anyway, you should first request to withdraw your pre‑OPT application to avoid delays or processing errors. Having two OPT applications pending at the same time can lead to significant USCIS delays or incorrect EAD dates, since any approved pre‑OPT time must be deducted from post‑OPT.
+- If your pre-OPT adjudication is delayed and you want to withdraw the application, see the instructions in the Frequently Asked Questions” section on the pre-OPT page.
+- If you request an OPT recommendation I-20 while your pre-OPT is still pending, and OGS advisor will contact you to confirm you understand the risks with having multiple pending USCIS applications.
+## Application Timeline and Start Date
+### Updated September 17, 2026
+OPT Application Timelines
+Current application timelines are based on the new DHS regulation that was scheduled to take effect September 15, 2026, but has been postponed by a federal court injunction issued September 14, 2026, pending ongoing litigation. We recommend following these anticipated timelines now, rather than waiting to see whether the rule is reinstated. Doing so helps reduce risk if the court lifts the injunction, or a new ruling reinstates the rule, while you are preparing your application. Students should review OGS’ new Post-OPT Advising Supplement (log in required with your NU ID) to learn more about these recommendations.
+| Earliest you may apply | Latest date USCIS can receive your application | EAD start date
+120-day application window (OGS recommended) | 90 days before program end date | 30 days after program end date | Within 30 days of program end date
+150-day application window (Available but not recommended) | 90 days before program end date | 60 days after program end date | Within 60 days of program end date
+USCIS must also receive your application within 30-days of the OPT recommendation on your I-20 from OGS.
+Important reminder about Your Program Completion Date
+The program end date on your I-20 is an estimated program end date, which may be different from your actual program end date. You must apply for OPT based on your last registered term. For immigration purposes, program completion date corresponds with the last term of enrollment, not necessarily the date of the graduation ceremony or degree conferral date.
+For example, if you finish all of your courses in May, but your degree conferral is in August, your I-20 end date will be a May date if you have no registration over the summer.
+PhD student Program Completion Dates
+Students in a PhD program may choose a date of completion based on any of the following dates:
+- Dissertation defense date, or
+- Dissertation/correction submission date, or
+- End of last registered term
+## Choosing Your Start Date
+If you have not used any Pre-Completion OPT time, you may request up to 12-months of Post-Completion OPT. Students are responsible for selecting their own OPT start date within the available application window. A job offer is not required!
+As a reminder:
+If you use the recommended 120-day application window:
+- You may request a start date within 30-days of your program end date
+If you use the 150-day application window:
+- You may request a start date within 60-days of your program end date
+- Remember, this 150-day window may change with short notice if the New DHS Rule goes into effect.
+Here are some general suggestions to help you make the best decision for your situation:
+- If you have a job offer and it starts during your application period, use the job start date (or earlier) as your requested start of OPT
+- If you have a job offer and it starts after your application period ends, use the latest date possible (the last day of your application period) for your OPT start date
+- If you choose an earlier OPT start date without employment lined up, you may start accruing unemployment (you are granted up to 90-days of unemployment)
+Reminder: Students are not eligible to begin working until the Post-OPT has been approved by USCIS, they have received their EAD, and the start date on the EAD has arrived.
+## Note for PhD Students
+If a PhD student has completed all their coursework but is in the final stages of thesis/dissertation, they may be eligible to apply for either Pre-Completion OPT or Post-Completion OPT while completing their thesis/dissertation.
+In this case, the PhD student and their college need to determine the end date of program completion, and the student’s I-20 will be updated to reflect it as the completion date of the program.
+If you choose to apply for Post-Completion OPT while completing thesis/dissertation:
+- You must fulfill the reporting requirements of Post-Completion OPT
+- Days you do not have a job count toward 90 days of unemployment time
+- You cannot request program extension even if your thesis/dissertation is not completed after Post-Completion OPT is expired
+## OGS and USCIS Application Process
+### (For more information, click each step below)
+#### Step 1: Log in to myOGS
+Log in to Office of Global Services Post-Completion Optional Practical Training Central.
+#### Step 2: Complete the Post-OPT Quiz
+Complete and pass the OPT Quiz through Optional Practical Training Central.
+#### Step 3: Submit the Post-OPT I-20 Request to OGS
+Submit Post-Completion OPT Recommendation Request through Optional Practical Training Central.
+You must upload the following documents on the e-form:
+- Copy of completed Certification of Program Completion
+- Copy of passport identity page
+- Electronic I-94 printout
+- Screenshot of $200 Post Graduation Fee receipt (paid through NUPay in the Student Hub)
+- To pay the Post Graduation Fee: Log in to the Student Hub > Resources > Financial services > Make a payment with E-check (this opens NUPay) > select “Make a Payment” in the left panel > scroll through the options (select show all options) > find the $200 OGS Post-Graduation Administrative Fee
+OGS requires up to 15 business days to process a request for Post-Completion OPT recommendation.
+#### Step 4: Prepare your OPT Application for USCIS
+IMPORTANT: All documents must be received by USCIS within 30 days of the OPT recommendation date on your I-20 and prior to the end of your application period as outlined above!
+Do not submit your application to USCIS before receiving the Post-OPT Recommendation on your I-20 from OGS!
+NEW! How F-1 Students Seeking OPT Can Avoid Form I-765 Delays
+Applying Online (Recommended)
+You may create an account with USCIS and file the Form I-765 online. Follow the instructions to File a form online, then Select the form you want to file online (I-765, Application for Employment Authorization). You do not need to upload a PDF version of the Form I-765. Follow the online instructions to prepare to submit the following documents:
+- Copy of Form I-20 with OPT recommendation on page two
+- Click here for a sample OPT recommendation on a Form I-20
+- Do not submit the Form I-765 without the I-20 with OPT recommendation. This will result in the denial of your application.
+- Please note: you must print the I-20 with OPT recommendation that has been electronically signed by the DSO, sign the bottom of Page 1 in the Student Attestation section, then scan a copy of all 3 pages of the fully signed I-20 to include with your OPT application to USCIS.
+- Copies of all previous I-20s that indicate that you were authorized for employment
+- Copy of passport identity page — include all correction and extension pages
+- Copy of most current F-1 student visa stamp or change of status approval notice
+- Copy of most recent electronic I-94 printout or copy of I-94 card (front and back)
+- Copy of previous Employment Authorization Document (front and back) – if applicable
+- One passport sized photo with white background
+- photos MUST be less than 30 days old
+- glasses should not be worn
+- photos must be unmounted and unretouched (they must not be edited or digitally enhanced)
+- Copy of your Northeastern transcript (optional)
+- $470 OPT application fee (Payment may be made via a credit card, debit card, or bank transfer. If a credit card is used, it must be issued by a U.S. bank)
+Applying by Mail
+Submit the documents listed below to USCIS
+- Original paper Form I-765 – please refer to OGS’s supplemental I-765 guide for assistance
+- You must sign the form in wet ink. Do not use an electronic signature of any kind.
+- Original G-1145
+- Copy of new I-20 with OPT recommendation on page 2
+- Click here for a sample OPT recommendation on a Form I-20
+- Do not submit the Form I-765 without the I-20 with OPT recommendation. This will result in the denial of your application
+- Copies of all previous I-20s for the current degree level
+- Copy of passport identity page — include all correction and extension pages
+- Copy of most current F-1 student visa stamp or change of status approval notice
+- Copy of most recent electronic I-94 printout or copy of I-94 card (front and back)
+- Copy of previous Employment Authorization Document (front and back) – if applicable
+- Two passport photos with white background (lightly write your name and SEVIS ID number with a pencil on the back of each photo; photos MUST be less than 30 days old and glasses should not be worn in photo)
+- $520 USCIS I-765 Paper Filing Application Fee
+- Payment Options:
+- Electronic ACH debit from a U.S. bank account: File the G-1650 along with your application
+- Credit card payment: File the G-1450 along with your application
+- Note: If USCIS receives your application with the wrong fee payment, your application will be rejected and returned to you. (If this occurs, do not resubmit your application; contact an OGS advisor as you may need a new post-OPT recommendation)
+- Copy of your Northeastern transcript (optional)
+Guidance for Mailing an Application to USCIS
+We strongly recommend that you make copies of your complete application for your records before mailing your application to USCIS.
+Once you have your documents and I-20 for Post-Completion OPT and you have copied all documentation and assembled the packet, you must send it to the USCIS address below. However its always best practice to confirm the most up-to-date USCIS Direct Filing Addresses for Form I-765 directly on the USCIS website. It is recommended you mail your OPT packet through certified mail which includes a tracking number and guaranteed delivery date.
+#### eShipGlobal mailing option
+eShipGlobal offers a shipping service for international students sending their OPT/STEM application to USCIS. Students can choose their carrier (UPS, FedEx, or USPS) and type of delivery (next day, 2-day, etc.) and ship at discounted rates. This service is not a Northeastern service. All inquiries should be directed to eShipGlobal directly.
+#### USCIS Processing Times
+- USCIS advertises normal processing time for OPT requests as being around 100 days.
+- You can check current processing times on USCIS’s website
+After the documentation leaves the respective Lockbox, it is forwarded to the USCIS Service Center. About fifteen days after USCIS receives your application for Post-Completion OPT, you should receive a receipt notice (Form I-797) from USCIS.
+#### Step 5: (Optional) Premium Processing
+In 2023, USCIS introduced the availability of Premium Processing for F-1 students submitting the Form I-765, Application for Employment Authorization. As of March 2026 the fee for Premium Processing for the I-765 is $1,780.
+The fee guarantees the USCIS will take adjudicative action (approval, denial, request for evidence, notice of intent to deny) on the case within 30 business days.
+Premium Processing can be requested using the Form I-907. Students may request Premium Processing during their initial submission of the Form I-765 or may upgrade their request by applying for Premium Processing while their application is pending with USCIS.
+Notes from OGS
+- Requests for premium processing must be made directly to USCIS. OGS is unable to assist students with the application process
+- Applying for premium processing with USCIS will not impact OGS processing time
+- OGS recognizes that not all students will have the means to request premium processing from USCIS due to its high cost. We recognize the disparity that this may cause and encourage students to submit their applications as early as possible to ensure timely adjudication by USCIS
+#### Step 6: Prepare for a USCIS Review of Publicly Available Social Media
+U.S. Citizenship and Immigration Services (USCIS) may review publicly available social media content in connection with certain applications. This may include applications submitted by F-1 students for benefits such as OPT, STEM OPT Extension or change of status. These reviews are intended to support eligibility verification and national security screening. For more, visit USCIS.gov.
+Within their review, USCIS will also consider if the applicant has demonstrated “Anti-American” or “Antisemitic” activity. You can review OGS’ USCIS Policy Changes page for more information.
+#### Step 7: Attend a Biometrics Appointment (if scheduled)
+- Check your mail regularly and/or your USCIS online account for a Request for Evidence (RFE) and/or a biometrics appointment notification (e.g. ASC Appointment Notice)
+- If you receive an RFE or ASC Appointment Notice, please submit the USCIS Case Evidence Request e-form
+- If you receive an ASC Appointment Notice, follow all instructions on the notice and attend the biometrics appointment
+Learn more about USCIS’ policy on Biometrics Appointments here.
+#### Step 8: Respond to any Requests for Evidence (RFE) or Notices of Intent to Deny (NOID)
+RFEs and NOIDs
+If USCIS determines that something in your application requires clarification or may lead to denial, they may send you a Request for Evidence (RFE) or a Notice of Intent to Deny (NOID). If you receive an RFE or NOID, you are required to respond by the deadline listed on the notification. Before you respond, you should submit a copy of the RFE/NOID to OGS via the USCIS Case Evidence Request e-form so that OGS can review the notice and determine whether we can provide guidance or additional documentation to include in your response to USCIS.
+Once you have submitted the e-form, OGS will review your documentation and inform you of next steps. If it is determined that no evidence is needed from OGS or from your former academic department, you will receive an email with suggestions about who can provide the requested evidence. If it is determined you need documentation from OGS or your academic department, you will receive an email stating what additional documentation will be provided.
+RFE/NOID Review Process
+All document requests from USCIS are unique, therefore, all supporting letters and documents are drafted based on the specific request. Processing times for RFEs vary based on:
+- The complexity of the request and the number of required supporting documents
+- The production of any relevant documents that are requested by USCIS
+- The due date of the request
+### Do Not Travel Abroad While Your Application is Pending with USCIS
+You may be scheduled for a required in-person biometrics appointment — missing it will result in denial of your application. Additionally, your EAD can only be mailed to a U.S. address, and you cannot re-enter the U.S. without it.
+## Waiting for USCIS Adjudication
+### Remember, you must not begin working until you have your physical Employment Authorization Document (EAD) in hand!
+#### Receipt Notice (Form I-797) and Waiting Period
+Receipt Notice (Form I-797)
+You should receive your I-797 Receipt Notice soon after submitting your application to USCIS:
+- Online filing: typically within 1–2 days
+- Mail filing: typically within 2 weeks
+Tracking Your Application
+Once USCIS receives your application, you can monitor your case in several ways:
+- Online: Use your receipt notice number on the USCIS website
+- By phone: Call USCIS at 800-375-5283
+- If you submitted the Form G-1145, you’ll receive email and/or text updates
+Processing Times
+Check current OPT/STEM OPT processing times on the USCIS website using these filters: Form I-765 → Category “Based on a request by a qualified F-1 academic student [(c)(3)]” → Service Center “Potomac Service Center.”
+A note on timelines: Processing typically takes several months. Your application will show as “pending” until a decision is made – this is normal. OGS cannot expedite applications, but we’re here to help if USCIS contacts you with a Request for Evidence (RFE) or Notice of Intent to Deny (NOID). If you receive an RFE or a NOID, please refer to the guidance above in Step 8.
+#### Premium Processing
+If you didn’t initially apply for premium processing, you are able to request premium processing while your Form I-765 is Pending with USCIS. You can learn more about Premium Processing on the USCIS website.
+#### Do Not Travel While Your Application is Pending
+We strongly advise that you do not travel outside of the U.S. while your OPT application is pending with USCIS.
+- Biometrics Appointment – Required in person
+- USCIS may schedule you for a biometrics appointment at any time while your application is pending. Attendance is mandatory. Missing this appointment will result in the denial of your OPT application.
+- You cannot re-enter the U.S. without your EAD if your I-20 end date is in the past
+- Your Employment Authorization Document (EAD) is required to re-enter the United States once your program has ended. If you leave before your EAD is approved and in hand, you may be unable to return.
+- Your EAD is mailed only to a U.S. address
+- USCIS will mail your EAD card to the U.S. address on file with your application. If you are abroad when your EAD is issued, you will not receive it, and will not be able to return to the U.S.
+#### Updating Your Address with USCIS
+Report any address change to USCIS within 10 days of moving, using one of these options:
+- USCIS online account (recommended)
+- Paper Form AR-11
+You can find instructions for reporting a change of address to USCIS here. For more detailed instructions on updating your address in your USCIS online account, see the USCIS video here.
+USCIS will mail your EAD card and important notices to the address on file. The U.S. Postal Service does not forward EAD cards, even with mail forwarding set up, so an outdated address could mean a missed or returned card.
+Keep your USCIS address current throughout your entire OPT/STEM OPT period, not just at the time of your initial application.
+Note: Updating your address with Northeastern or OGS only updates your SEVIS record. It does not update your USCIS account. You must update both separately.
+## Application Outcomes
+#### Post-OPT Approved
+Congratulations!
+- Once USCIS adjudicates your application and your Post-OPT is approved, expect to first receive an approval notice and then an Employment Authorization Document (EAD)
+- The EAD card, not your approval notice, is your work authorization documentation
+- You must not work until you receive your EAD card and you may only work within the dates specified on the EAD card
+- Check the validity dates of your EAD – your EAD expiration date should never be more than 14 months after the program end date on your OPT recommendation I-20. If your EAD contains an error, or the end date is MORE than 14 months after your I-20 program end date, please follow the instructions here to request a corrected EAD.
+- If you do not already have a Social Security Number (SSN), you may apply for a SSN in person at a local SSA after receiving your OPT EAD.
+Please review and comply with all reporting requirements while on Post-OPT.
+- - You can learn more on our OPT Employment Reporting page.
+#### Post-OPT Denied
+Please upload the denial notice to the OPT Issue Reporting e-form in OPT Central. A DSO will review the denial notice and advise you on next steps.
+#### Received a Notice of Intent to Revoke (NOIR)
+NOIRs
+If USCIS determines that a previously approved immigration benefit may need to be revoked, they will issue a Notice of Intent to Revoke (NOIR). Unlike an RFE or NOID, a NOIR is issued after your USCIS benefit has already been approved. If you receive a NOIR, you are required to respond by the deadline listed on the notification. Before you respond, you should submit a copy of the NOIR to OGS via the USCIS Case Evidence Request e-form so that OGS can review the notice and determine whether we can provide guidance or additional documentation to include in your response to USCIS.
+Once you have submitted the e-form, OGS will review your documentation and inform you of next steps. If it is determined that no evidence is needed from OGS or from your former academic department, you will receive an email with suggestions about who can provide the requested evidence. If it is determined you need documentation from OGS or your academic department, you will receive an email stating what additional documentation will be provided.
+NOIR Review Process
+All document requests from USCIS are unique, therefore, all supporting letters and documents are drafted based on the specific request. Processing times for RFEs vary based on:
+- The complexity of the request and the number of required supporting documents
+- The production of any relevant documents that are requested by USCIS
+- The due date of the request
+## Resolving Common OPT and STEM Application and EAD Issues
+### Problems or Issues with your OPT/STEM OPT application or EAD card(s)? Check out our knowledge base article on how to resolve common OPT/STEM OPT application and EAD card issues.
+Click Here
+## Important Reminders
+- Do not submit an OPT application to USCIS before receiving an OPT recommendation on your I-20
+- USCIS must receive the OPT application within 30 days of date that OPT was recommended by OGS; if the application is not received by USCIS within 30 days of the OPT recommendation, your application will be denied
+- Do not wait for a job offer in order to start the OPT application process
+- Students must abide by all reporting requirements while on Post-Completion OPT.
+### Exceeding Unemployment During Post-OPT
+If employment is not updated in the SEVP Portal within 90 days of the start date on your EAD card, or you accrue more than 90 days of unemployment during your Post-OPT period, your SEVIS record may be automatically terminated. It is your responsibility to keep a personal record of all OPT activity.
+## Responsibilities during Post-OPT
+#### Reporting Employment during Post-OPT
+#### It is the responsibility of the student to determine if the potential employment is related to his/her program of study and to timely report all employment to SEVP. You can learn more on our OPT Employment Reporting page.
+#### Traveling during Post-OPT
+Students on Post-Completion OPT are still in F-1 status and must maintain all F-1 eligibility documents in order to travel abroad. In order to re-enter the U.S., the following documents are required:
+- A passport that is valid for 6 months from the date of your return to the U.S.
+- A valid F-1 student visa
+- A valid I-20 with OPT recommendation and a valid travel signature on page 2*
+- *Travel signatures are valid for 6 months while you are on OPT.
+- A valid EAD
+- Proof of employment (e.g. paystubs)
+- If you are not currently employed, we do not recommend traveling outside of the U.S. as re-entry to the U.S. is granted at the discretion of Customs and Border Protection (CBP)
+Given the information above, travel before an EAD card has been approved and received is not advisable. Note: If you depart the U.S. before your OPT application has been filed, received, and receipted by the USCIS, you become ineligible to apply for Post-Completion OPT if your program has ended.
+Please see OGS’ page on International Travel for more information
+#### Studying during Post-OPT
+While recreational or avocational study is permissible during the Post-Completion OPT period, students cannot pursue a new degree-seeking program while simultaneously working on Post-Completion OPT. You should speak with a DSO in OGS to see if your studies would qualify. U.S. Federal Regulations state that employment authorization is automatically terminated when a student begins study at another education level or transfers their SEVIS record to another school.
+## Related Articles:
+### Form I-765 Supplemental Guide
+### USCIS Case Evidence Request
+### Reporting Post-Completion OPT

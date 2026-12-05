@@ -1,0 +1,31 @@
+URL: https://studentfinance.northeastern.edu/applying-for-aid/undergraduate/awarding-process/
+Title: Awarding Process | Student Financial Services
+Type: page
+Scraped: 2026-12-05
+---
+## Undergraduate
+# How Is My Award Determined?
+Your financial aid offer is based on several factors, including your family’s demonstrated financial need, as determined by the FAFSA and/or CSS Profile, your academic profile, and the availability of funding. Information reported on your financial aid application materials, including income, assets, household size, and home equity, are used to evaluate a family’s financial strength.
+In sum, your financial aid eligibility is derived from this equation:
+Cost of Attendance (COA) – Student Aid Index(SAI)* = Calculated Financial Need
+*For SAI, negative numbers are treated as 0
+##### The Cost of Attendance (COA) is the estimated cost of attending Northeastern University and includes both billed (direct) and nonbilled (indirect) expenses. Please note that the Cost of Attendance is not your actual bill and will vary from your billing statement. Cost of Attendance may vary based on individual enrollment, food, and housing choices.
+You can view tuition, fees, and other Cost of Attendance components on the Tuition and Fees page.
+##### Your Student Aid Index (SAI) is derived from the information reported on the FAFSA and/or CSS Profile and is used to determine a student’s eligibility for financial assistance. It is important to remember that a student’s or family’s actual out-of- pocket expenses may differ from their Student Aid Index.
+*Beginning in the 2024-2025 Award Year, the FAFSA-calculated Estimated Family Contribution (EFC) is replaced by Student Aid Index (SAI).
+- What's New(s) in Student Financial Services?
+- Helpful Links
+- Applying For Aid
+- Tuition and Fees
+- Payment Methods
+- Financing Options
+- 1098-T
+- Financial Tool Kit
+- Financial Tools and Calculators
+- Contact
+- Contact Us
+- 354 Richards Hall
+- Regular Hours: Mon-Fri 8:30 a.m.-4:30 p.m.,
+- General Inquires 4:30 p.m.- 5:00 p.m.
+- 617.373.3190 (Financial Aid)
+- 617.373.2270 (Billing & Payments)

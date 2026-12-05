@@ -1,0 +1,114 @@
+URL: https://studentfinance.northeastern.edu/policies-procedures/satisfactory-academic-progress/
+Title: Satisfactory Academic Progress | Student Financial Services
+Type: page
+Scraped: 2026-12-05
+---
+## Policies & Procedures
+# Satisfactory Academic Progress
+Satisfactory Academic Policy (SAP) is the measure of progress toward the completion of a course of study according to the standards of Northeastern University and required Federal regulations. The standards of Satisfactory Academic Progress apply to all financial assistance programs including Federal Pell Grant, Federal Work-Study, Federal Supplemental Educational Assistance Opportunity Grant (FSEOG), Federal Perkins Loan, Federal Direct Loans (Stafford and PLUS), as well as assistance from the state and the institution. SAP standards apply to all students: full-time, part-time, degree and certificate candidates.
+## Undergraduate Students
+The satisfactory academic progress of an undergraduate student will be reviewed annually based on the following standards.
+##### For qualitative purposes, satisfactory academic progress requires a cumulative Grade Point Average (GPA) of 1.800 or better for students completing their freshman year at Northeastern and a 2.000 or better each year thereafter. Undergraduate student GPAs are reviewed annually after the spring semester to evaluate eligibility for federal, state, and institutional grants, scholarships, loans, and work programs.
+##### Students must also meet quantitative requirements to retain their eligibility for financial aid. Student Financial Services measures a student’s quantitative standards by reviewing completed credits as a percentage of attempted credits after each academic year. Transfer credits earned by students from other institutions and accepted by Northeastern University are included in the determination of a student’s percentage of completed classes. Students must earn at least 67% of their cumulative attempted credits to maintain satisfactory academic progress. Attempted credit hours are totaled and multiplied by 0.67 to determine the number of credit hours a student must have earned to be considered making progress.
+Example: A student who has completed their third year should have attempted at least 95 credits, but may have only successfully completed 60. S(he) is not making progress because 95 x 0.67 = 64.
+Important Considerations
+The following are considered when evaluating a student’s satisfactory academic progress:
+- Withdrawals, incompletes, not enrolled, and failures (W, I, NE,*, F) are considered attempted but not earned hours. This includes withdrawals due to personal leave of absence and medical leave of absence.
+- Passing credits received for pass/fail courses are considered attempted and earned credits; failing grades in pass/fail courses are considered attempted but not earned.
+- Repeated courses are included in the calculation of both attempted and earned hours. A student is allowed to repeat a course only twice.
+- Transfer credits accepted by Northeastern are included in the credit completion rate and maximum time frame calculations, but not the GPA.
+##### Students who appeal their ineligibility due to not making satisfactory academic progress have the right to have their situation reviewed by Student Financial Services. Approval of a student’s financial aid appeal will be based on extenuating circumstances outside the normal school activities that have an impact on the student’s ability to achieve the minimum standards of satisfactory academic progress. Cases to consider may fall into the following categories:
+- Student becomes seriously ill
+- Student is severely injured
+- Student’s relative dies
+Other cases may be considered if they are determined to have caused physical or psychological stress on a student. Each situation is reviewed on a case-by-case basis. These requirements, stating time-frame and consequences must be submitted in writing by the student and documented in their file. A student’s eligibility for all aid will be lost in the next semester if the student does not meet the requirements in the period stated.
+##### 1. You must first make sure you have filed a FAFSA for the upcoming award year.
+- - If a FAFSA is on file with the university, you should submit a Satisfactory Academic Progress (SAP) Appeal Request via the SFS Service Portal. Note: A Northeastern login is required. To submit an appeal, you will need to include:
+- A formal appeal letter describing extenuating circumstances. You must describe why progress was not made, and what has changed that will allow for progress to be made at the next evaluation.
+- A copy of your academic plan created with your academic advisor demonstrating how you will achieve SAP during the upcoming academic year.
+2. An SFS Committee will review all required documentation once submitted. If your appeal is approved, you must sign a SAP contract for the probationary period.
+##### Students may regain eligibility for aid during the academic year if they reach the minimum standards of satisfactory progress within the same period of enrollment. Students may continue to attend courses at Northeastern University without the assistance of federal, state or institutional funding. Students are determined to be eligible for funds based on the timing in which they reach the minimum standards. The Department of Education’s standards outline different eligibility criteria for students who meet satisfactory progress standards within the current period of enrollment versus those who regain eligibility in a later period. Student Financial Services will award appropriate aid as specified by the Department of Education.
+## Graduate Students
+A graduate student’s satisfactory academic progress will be reviewed based on the following standards.
+## #####
+For qualitative purposes, satisfactory academic progress requires a cumulative Quality Point Average (QPA) of 3.000 or better. The qualitative standard will be reviewed annually. Students who fail to meet this standard will not be eligible for federal aid until the cumulative 3.000 QPA is achieved.
+##### Students must also meet two quantitative requirements to retain their eligibility for financial aid.
+1. Credit Completion Rate: Student Financial Services measures a student’s quantitative standards by reviewing completed credits as a percentage of attempted credits. Students must earn at least 50% of their cumulative attempted credits to maintain satisfactory academic progress. To calculate this number, all attempted hours will be totaled and multiplied by 0.50 to determine the number of credit hours a student must have earned in order to continue to receive financial aid.
+Example: A student who has completed their first year should have attempted at least 24 credits, but may have only successfully completed 6. S(he) is not making progress because 24×0.50=12.
+2. Maximum Time Frame Standard: Students will not be eligible to receive financial aid once they have attempted more than 200% of the normal credits required for their degree or certificate program. Day students should refer to their College or program for the number of credits required for their degree. In the College of Professional Studies, students in programs requiring 40 quarter hours for graduation will be eligible for financial aid during the first 80 attempted quarter hours.
+Important Considerations
+The following are considered when evaluating a student’s satisfactory academic progress:
+- Withdrawals, incompletes, not enrolled, and failures (W, I, NE,*, F) are considered attempted but not earned hours. This includes withdrawals due to personal leave of absence and medical leave of absence.
+- Passing credits received for pass/fail courses are considered attempted and earned credits; failing grades in pass/fail courses are considered attempted but not earned.
+- A grade of “IP” (In Progress) is considered to be a successful grade for students enrolled in dissertation continuation courses.
+- Repeated courses are included in the calculation of both attempted and earned hours. A student is allowed to repeat a course only twice.
+- Transfer credits accepted by Northeastern are included in the credit completion rate and maximum time frame calculations, but not the GPA.
+##### Students who appeal their ineligibility due to not making satisfactory academic progress have the right to have their situation reviewed by Student Financial Services. Approval of a student’s financial aid appeal will be based on extenuating circumstances outside the normal school activities that have an impact on the student’s ability to achieve the minimum standards of satisfactory academic progress. Cases to consider may fall into the following categories:
+- Student becomes seriously ill
+- Student is severely injured
+- Student’s relative dies
+Other cases may be considered if they are determined to have caused physical or psychological stress on a student. Each situation is reviewed on a case-by-case basis. These requirements, stating time-frame and consequences must be submitted in writing by the student and documented in their file. A student’s eligibility for all aid will be lost in the next semester if the student does not meet the requirements in the period stated.
+##### 1. You must first make sure you have filed a FAFSA for the upcoming award year.
+- - If a FAFSA is on file with the university, you should submit a Satisfactory Academic Progress (SAP) Appeal Request via the SFS Service Portal. Note: A Northeastern login is required. To submit an appeal, you will need to include:
+- A formal appeal letter describing extenuating circumstances. You must describe why progress was not made, and what has changed that will allow for progress to be made at the next evaluation.
+- A copy of your academic plan created with your academic advisor demonstrating how you will achieve SAP during the upcoming academic year.
+2. An SFS Committee will review all required documentation once submitted. If your appeal is approved, you must sign a SAP contract for the probationary period.
+##### Students may regain eligibility for aid during the academic year if they reach the minimum standards of satisfactory progress within the same period of enrollment. Students may continue to attend courses at Northeastern University without the assistance of federal, state or institutional funding. Students are determined to be eligible for funds based on the timing in which they reach the minimum standards. The Department of Education’s standards outline different eligibility criteria for students who meet satisfactory progress standards within the current period of enrollment versus those who regain eligibility in a later period. Student Financial Services will award appropriate aid as specified by the Department of Education.
+## College of Professional Studies
+Federal Law requires that all students who receive financial aid have their records reviewed at least once a year to ensure that they are making satisfactory academic progress. Northeastern University is required to conduct a Qualitative and Quantitative review of students’ records. As the requirements vary based upon student type, please see below for additional information.
+##### ### Qualitative Standard
+For qualitative purposes, satisfactory academic progress requires a cumulative Grade Point Average (GPA) 2.000a or better. Undergraduate student GPAs are reviewed annually after the winter quarter to evaluate eligibility for federal, state, and institutional grants, scholarships, and loan programs.
+### Quantitative Standard
+Students must also meet quantitative requirements to retain their eligibility for financial aid.
+Student Financial Services measures a student’s quantitative standards by reviewing completed credits as a percentage of attempted credits after each academic year. Transfer credits earned by students from other institutions and accepted by Northeastern University are included in the determination of a student’s percentage of completed classes. Students must earn at least 67% of their cumulative attempted credits to maintain satisfactory academic progress. Attempted credit hours are totaled and multiplied by 0.67 to determine the number of credit hours a student must have earned to be considered making progress.
+Example: A student who has completed their third year should have attempted at least 95 credits, but may have only successfully completed 60. S(he) is not making progress because 95 x 0.67 = 64.
+### Important Considerations
+The following are considered when evaluating a student’s satisfactory academic progress:
+- Withdrawals, incompletes, not enrolled, and failures (W, I, NE,*, F) are considered attempted but not earned hours. This includes withdrawals due to personal leave of absence and medical leave of absence.
+- Passing credits received for pass/fail courses are considered attempted and earned credits; failing grades in pass/fail courses are considered attempted but not earned.
+- Repeated courses are included in the calculation of both attempted and earned hours. A student is allowed to repeat a course only twice.
+- Transfer credits accepted by Northeastern are included in the credit completion rate and maximum time frame calculations, but not the GPA.
+##### ### Qualitative Standard
+For qualitative purposes, satisfactory academic progress requires a cumulative Grade Point Average (GPA) of 3.000 or better. The qualitative standard will be reviewed annually. Students that fail to meet this standard will not be eligible for federal aid until the cumulative 3.000 GPA is achieved.
+### Quantitative Standards
+Students must also meet two quantitative requirements to retain their eligibility for financial aid.
+1. Credit Completion Rate: Student Financial Services measures a student’s quantitative standards by reviewing completed credits as a percentage of attempted credits. Students must earn at least 50% of their cumulative attempted credits to maintain satisfactory academic progress. To calculate this number, all attempted hours will be totaled and multiplied by 0.50 to determine the number of credit hours a student must have earned in order to continue to receive financial aid.
+Example: A student who has completed their first year should have attempted at least 24 credits, but may have only successfully completed 6. S(he) is not making progress because 24×0.50=12.
+2. Maximum Time Frame Standard: Students will not be eligible to receive financial aid once they have attempted more than 200% of the normal credits required for their degree or certificate program. Day students should refer to their College or program for the number of credits required for their degree. In the College of Professional Studies, students in programs requiring 40 quarter hours for graduation will be eligible for financial aid during the first 80 attempted quarter hours.
+### Important Considerations
+The following are considered when evaluating a student’s satisfactory academic progress:
+- WWithdrawals, incompletes, not enrolled, and failures (W, I, NE,*, F) are considered attempted but not earned hours. This includes withdrawals due to personal leave of absence and medical leave of absence.
+- Passing credits received for pass/fail courses are considered attempted and earned credits; failing grades in pass/fail courses are considered attempted but not earned.
+- A grade of “IP” (In Progress) is considered to be a successful grade for students enrolled in dissertation continuation courses.
+- Repeated courses are included in the calculation of both attempted and earned hours. A student is allowed to repeat a course only twice.
+- Transfer credits accepted by Northeastern are included in the credit completion rate and maximum time frame calculations, but not the GPA.
+##### ### Appeals
+Students who appeal their ineligibility due to not making satisfactory academic progress have the right to have their situation reviewed by Student Financial Services. Approval of a student’s financial aid appeal will be based on extenuating circumstances outside the normal school activities that have an impact on the student’s ability to achieve the minimum standards of satisfactory academic progress. Cases to consider may fall into the following categories:
+- Student becomes seriously ill
+- Student is severely injured
+- Student’s relative dies
+Other cases may be considered if they are determined to have caused physical or psychological stress on a student. Each situation is reviewed on a case-by-case basis. These requirements, stating time-frame and consequences must be submitted in writing by the student and documented in their file. A student’s eligibility for all aid will be lost in the next term if the student does not meet the requirements in the period stated.
+### Appeal Process
+1. You must first make sure you have filed a FAFSA for the upcoming award year.
+- - If a FAFSA is on file with the university, you should submit a Satisfactory Academic Progress (SAP) Appeal Request via the SFS Service Portal. Note: A Northeastern login is required. To submit an appeal, you will need to include:
+- A formal appeal letter describing extenuating circumstances. You must describe why progress was not made, and what has changed that will allow for progress to be made at the next evaluation.
+- A copy of your academic plan created with your academic advisor demonstrating how you will achieve SAP during the upcoming academic year.
+2. An SFS Committee will review all required documentation once submitted. If your appeal is approved, you must sign a SAP contract for the probationary period.
+### Regaining Eligibility
+Students may regain eligibility for aid during the academic year if they reach the minimum standards of satisfactory progress within the same period of enrollment. Students may continue to attend courses at Northeastern University without the assistance of federal, state or institutional funding. Students are determined to be eligible for funds based on the timing in which they reach the minimum standards. The Department of Education’s standards outline different eligibility criteria for students who meet satisfactory progress standards within the current period of enrollment versus those who regain eligibility in a later period. Student Financial Services will award appropriate aid as specified by the Department of Education.
+- What's New(s) in Student Financial Services?
+- Helpful Links
+- Applying For Aid
+- Tuition and Fees
+- Payment Methods
+- Financing Options
+- 1098-T
+- Financial Tool Kit
+- Financial Tools and Calculators
+- Contact
+- Contact Us
+- 354 Richards Hall
+- Regular Hours: Mon-Fri 8:30 a.m.-4:30 p.m.,
+- General Inquires 4:30 p.m.- 5:00 p.m.
+- 617.373.3190 (Financial Aid)
+- 617.373.2270 (Billing & Payments)

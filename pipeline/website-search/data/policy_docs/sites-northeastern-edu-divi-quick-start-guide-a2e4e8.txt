@@ -1,0 +1,21 @@
+URL: https://sites.northeastern.edu/divi-quick-start-guide/
+Title: Divi Quick Start Guide – Sites at Northeastern
+Type: page
+Scraped: 2026-12-05
+---
+# Divi Quick Start Guide
+Using the Divi Builder
+Your Sites at Northeastern site comes with Divi, a visual page builder that works within WordPress to allow users to build sites without the use of code.
+This visual page builder helps users easily build websites without need for coding, or “back-end development”. Divi gives users the opportunity to build and customize websites “on the front-end,” by using modular drag and drop interfaces where you can easily modify page content.
+Sites at Northeastern is powered by WordPress, in partnership with CampusPress, a leading managed hosting provider of WordPress networks for educational institutions. WordPress is a multifunctional website building platform that helps all types of users create both customized and templated websites to share content through.
+Once a page is created or edited on a website through WordPress, a button will appear that reads “Edit with the Divi Builder”. By clicking this button, the Divi builder/editor will open. To get started, explore the following sections that further describe the basic features offered in the Divi builder.
+### Navigate WordPress Dashboard
+The WordPress Dashboard is every websites home screen. Learn how to navigate to and from ‘home’.
+### Create Divi Pages
+Create helpful static content using the Divi building, including Modules and defined sections.
+### Create Divi Posts and upload media
+Divi makes creating dynamic content, including Posts and Media, easy.
+### Website customizations
+Learn how to get started customizing websites, including photos, color schemes, and more.
+### Go-Live Checklist
+Once a website is created, it’s important others are able to find it. Follow this checklist to ensure your site is ready to go live.

@@ -1,0 +1,20 @@
+URL: https://catalog.northeastern.edu/undergraduate/arts-media-design/journalism/journalism-studies-minor/
+Title: Journalism Studies, Minor < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+With an ever-growing array of information options available, and with the news media making news in the early days of the new administration in Washington, interest in the workings of journalism has never been higher. This minor is intended for those students who wish for a sophisticated media literacy, an understanding of the field that goes deeper than what can be gained in our popular Understanding Today's News course.
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where specified.
+Note: Any student wishing to satisfy a minor in both journalism studies and journalism practice must take eight unique courses. No double counting. Journalism majors are not eligible for a minor in journalism studies.
+## Required Courses
+Course List
+Code | Title | Hours
+Foundation |
+JRNL 1150 | Understanding Today’s News | 4
+JRNL 2350 | The History of Journalism: How the News Became the News | 4
+Law |
+JRNL 3550 | The First Amendment and the Media | 4
+Elective |
+Take one JRNL course. | 4
+## GPA Requirement
+2.000 GPA required in the minor

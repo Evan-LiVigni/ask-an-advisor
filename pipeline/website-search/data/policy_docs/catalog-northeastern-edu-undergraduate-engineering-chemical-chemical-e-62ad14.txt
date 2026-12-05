@@ -1,0 +1,133 @@
+URL: https://catalog.northeastern.edu/undergraduate/engineering/chemical/chemical-engineering-computer-science-bsche/index.html
+Title: Chemical Engineering and Computer Science, BSChE (Boston) < Northeastern University Academic Catalog
+Type: page
+Scraped: 2026-12-05
+---
+The Bachelor of Science in Chemical Engineering and Computer Science provides expertise in computational modeling and simulation of chemical processes. The curriculum is designed to prepare students to practice in the engineering and control of processes involving chemicals, biotechnology feedstocks, and pharmaceuticals, as well as the fundamentals of program design, software development, and algorithms and data.
+Program educational objectives can be found on the department website.
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where specified and complete any additional courses needed beyond specific college and major requirements to satisfy graduation credit requirements.
+## Universitywide Requirements
+All undergraduate students are required to complete the Universitywide Requirements.
+## NUpath Requirements
+All undergraduate students are required to complete the NUpath Requirements.
+NUpath requirements: Interpreting Culture (IC), Understanding Societies and Institutions (SI), Engaging Differences and Diversity (DD), and Integrating Knowledge and Skills Through Experience (EX) are not explicitly satisfied by required engineering coursework. Successful completion of a cooperative education experience fulfills the EX requirement. Students are responsible for satisfying unfulfilled NUpath requirements with general elective coursework.
+## Engineering Requirements
+Course List
+Code | Title | Hours
+Required Engineering |
+CHME 2308 | Conservation Principles in Chemical Engineering | 4
+CHME 2310 | Transport Processes 1 | 4
+CHME 2320 | Engineering Thermodynamics | 4
+CHME 3305
+and CHME 3306 | Chemical Engineering Laboratory
+and Recitation for CHME 3305 | 4
+CHME 3312 | Transport Processes 2 | 4
+CHME 3322 | Chemical Thermodynamics | 4
+CHME 4510 | Chemical Engineering Kinetics | 4
+CHME 4512 | Chemical Engineering Process Control | 4
+CHME 4701 | Separations and Process Analysis | 4
+Chemical Engineering Capstone |
+CHME 4703
+and CHME 4705 | Chemical Process Design Capstone
+and Recitation for CHME 4703 | 4
+Supplemental Credit |
+2 semester hours from the following course count toward the engineering requirement: | 2
+GE 1501
+| Cornerstone of Engineering 1 1 |
+3 semester hours from the following course count toward the engineering requirement: | 3
+GE 1502
+| Cornerstone of Engineering 2 1 |
+## Computer Science Requirements
+Course List
+Code | Title | Hours
+Computer Science Fundamental Courses |
+All students can take a self-assessment to attempt to place out of CS 2000 and CS 2001. Students who place out of CS 2000 and CS 2001 will instead substitute 4-5 semester hours of CS, CY, or DS coursework at the 3000 level or higher not otherwise required in the degree. |
+CS 1800 | Discrete Structures | 4
+CS 2000
+and CS 2001 | Introduction to Program Design and Implementation
+and Lab for CS 2000 | 5
+CS 2100
+and CS 2101 | Program Design and Implementation 1
+and Lab for CS 2100 | 5
+Computer Science Required Courses |
+CS 2700
+and CS 2701 | Data Structures and Analysis
+and Lab for CS 2700 | 5
+CS 3100
+and CS 3101 | Program Design and Implementation 2
+and Lab for CS 3100 | 5
+CS 3200 | Introduction to Databases | 4
+CS 4530 | Fundamentals of Software Engineering | 4
+or CS 4535 | Professional Practicum Capstone
+Khoury Approved Electives |
+With advisor approval, a directed study, research, project study, or appropriate graduate-level course may also be taken as a computer science elective. |
+Complete 8 semester hours from within the following options: | 8
+CS 2500 or higher, except CS 5010
+|
+CY 2000 or higher, except CY 4930
+|
+DS 2000 or higher, except DS 4900
+|
+## Supporting Courses: Mathematics/Science
+Complete all mathematics/science courses with a minimum of 30 semester hours.
+Course List
+Code | Title | Hours
+Required Mathematics/Science |
+CHEM 1151
+and CHEM 1153 | General Chemistry for Engineers
+and Recitation for CHEM 1151 | 4
+MATH 1341 | Calculus 1 for Science and Engineering | 4
+MATH 1342 | Calculus 2 for Science and Engineering | 4
+MATH 2321 | Calculus 3 for Science and Engineering | 4
+MATH 2341 | Differential Equations and Linear Algebra for Engineering | 4
+PHYS 1151
+and PHYS 1152
+and PHYS 1153 | Physics for Engineering 1
+and Lab for PHYS 1151
+and Interactive Learning Seminar for PHYS 1151 | 5
+PHYS 1155
+and PHYS 1156
+and PHYS 1157 | Physics for Engineering 2
+and Lab for PHYS 1155
+and Interactive Learning Seminar for PHYS 1155 | 5
+Supplemental Credit |
+1 semester hour from the following course counts toward the mathematics/science requirement: | 1
+GE 1501
+| Cornerstone of Engineering 1 1 |
+## Professional Development
+Course List
+Code | Title | Hours
+GE 1000 | First-Year Seminar | 1
+ENCP 2000 | Introduction to Engineering Co-op Education | 1
+ENCP 3000 | Professional Issues in Engineering | 1
+Additional Required Courses |
+1 semester hour from the following course counts toward the professional development requirement: | 1
+GE 1501
+| Cornerstone of Engineering 1 1 |
+1 semester hour from the following course counts toward the professional development requirement: | 1
+GE 1502
+| Cornerstone of Engineering 2 1 |
+## Writing Requirements
+Course List
+Code | Title | Hours
+A grade of C or higher is required in each course: |
+ENGW 1111 | First-Year Writing | 4
+ENGW 3302 | Advanced Writing in the Technical Professions | 4
+or ENGW 3307 | Advanced Writing in the Sciences
+or ENGW 3315 | Interdisciplinary Advanced Writing in the Disciplines
+## Integrative Courses
+Course List
+Code | Title | Hours
+This course is already required above and also fulfills the integrative requirement. |
+CHME 4512
+| Chemical Engineering Process Control |
+## Required General Electives
+Course List
+Code | Title | Hours
+Complete 8 semester hours of academic, nonremedial, nonrepetitive courses. | 8
+1
+Students can substitute Engineering Design (GE 1110) and Engineering Problem Solving and Computation (GE 1111) for Cornerstone of Engineering 1 (GE 1501) and Cornerstone of Engineering 2 (GE 1502) .
+## Major GPA Requirement
+Minimum 2.000 GPA required in all CHME coursework
+## Program Requirement
+136 total semester hours required

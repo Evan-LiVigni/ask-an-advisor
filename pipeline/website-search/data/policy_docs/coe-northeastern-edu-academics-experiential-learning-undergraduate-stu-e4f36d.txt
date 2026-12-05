@@ -1,0 +1,25 @@
+URL: https://coe.northeastern.edu/academics-experiential-learning/undergraduate-studies/special-programs/coe-minors/
+Title: COE Minors - Northeastern University College of Engineering
+Type: page
+Scraped: 2026-12-05
+---
+# COE Minors
+- Aerospace
+- Architectural Engineering
+- Biochemical Engineering
+- Biomechanical Engineering
+- Biomedical Engineering
+- Civil Engineering
+- Computational Data Analytics
+- Computer Engineering
+- Design and Innovation in Engineering
+- Electrical Engineering
+- Entrepreneurial Engineering
+- Environmental Engineering
+- Global Perspectives in Engineering
+- Healthcare Systems Operations
+- Industrial Engineering
+- Materials Science and Engineering
+- Mechanical Engineering
+- Robotics
+- Sustainable Energy Systems

@@ -1,0 +1,221 @@
+URL: https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-science/interdisciplinary-studies-bs/interdisciplinary-studies-bs.pdf
+Title: Interdisciplinary Studies, BS (Oakland)
+Type: pdf
+Scraped: 2026-12-05
+---
+Interdisciplinary Studies, BS (Oakland) 1
+Interdisciplinary Studies, BS (Oakland)
+This program is offered at the Oakland, California campus and is supported by Discover Oakland.
+The Bachelor of Science in Interdisciplinary Studies is a dynamic program designed to provide students with a unique and customized educational
+experience. Combining a broad range of disciplines, this program allows students to tailor their academic journey to suit their interests and career
+goals.
+The interdisciplinary nature of the program encourages students to think critically, solve complex problems, and approach issues from multiple
+perspectives. With the flexibility to choose courses from various disciplines, students can align their education to explore interdisciplinary connections
+and pursue their passions.
+Through a combination of rigorous coursework, experiential learning, and personalized academic planning, students in the interdisciplinary studies
+program at Northeastern University are prepared to succeed in a variety of careers and make meaningful contributions to their communities and the
+world.
+Students will be required to declare an area of focus by the end of their third term enrolled in the program.
+The BS in Interdisciplinary Studies degree is awarded by the college associated with the student’s chosen focus area:
+• Biology—College of Science
+• Business Administration—D’Amore-McKim School of Business
+• Computer Science—Khoury College of Computer Sciences
+• Health Science—Bouvé College of Health Sciences
+• Psychology—College of Science
+• Public Health—Bouvé College of Health Sciences
+Program Requirements
+Complete all courses listed below unless otherwise indicated. Also complete any corequisite labs, recitations, clinicals, or tools courses where
+speciﬁed and complete any additional courses needed beyond speciﬁc college and major requirements to satisfy graduation credit requirements.
+Universitywide Requirements
+All undergraduate students are required to complete the Universitywide Requirements (https://catalog.northeastern.edu/undergraduate/university-
+academics/university-wide-requirements/).
+NUpath Requirements
+All undergraduate students are required to complete the NUpath Requirements (https://catalog.northeastern.edu/undergraduate/university-
+academics/general-education-requirements/#nupathtext).
+Focus Area
+Code Title Hours
+Complete all courses in one of the following focus areas: 32–56
+Biology (p. 2)
+Business Administration (p. 3)
+Computer Science (p. 3)
+Health Science (p. 3)
+Psychology (p. 4)
+Public Health (p. 4)
+Restricted Electives
+Code Title Hours
+Complete 12 semester hours of coursework from one or more subject codes in the focus area chosen above. 12
+Complete 12 semester hours of coursework from subject codes outside of the subject codes of courses in the focus area
+chosen above.
+12
+2 Interdisciplinary Studies, BS (Oakland)
+Minor Requirement
+Code Title Hours
+Complete one of the following minors outside of the chosen focus area above. Other minors not listed here may be selected
+upon approval by the program advisor.
+16–30
+Behavioral Neuroscience (https://catalog.northeastern.edu/undergraduate/science/interdisciplinary/behavioral-
+neuroscience-minor/)
+Biology (https://catalog.northeastern.edu/undergraduate/science/biology/biology-minor/)
+Business Administration (https://catalog.northeastern.edu/undergraduate/business/interdisciplinary-minors/business-
+administration-minor/)
+Communication Studies (https://catalog.northeastern.edu/undergraduate/arts-media-design/communication-studies/
+communication-studies-minor/)
+Computer Science (https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-science/
+minor/)
+Corporate Innovation (https://catalog.northeastern.edu/undergraduate/business/interdisciplinary-minors/corporate-
+innovation-minor/)
+Design (https://catalog.northeastern.edu/undergraduate/arts-media-design/art-design/design-minor/)
+Digital Communication (https://catalog.northeastern.edu/undergraduate/arts-media-design/communication-studies/digital-
+communications-minor/)
+Economics (https://catalog.northeastern.edu/undergraduate/social-sciences-humanities/economics/economics-minor/)
+Entrepreneurial Startups (https://catalog.northeastern.edu/undergraduate/business/interdisciplinary-minors/
+entrepreneurial-startups-minor/)
+Ethics (https://catalog.northeastern.edu/undergraduate/social-sciences-humanities/philosophy-religion/ethics-minor/)
+Philosophy (https://catalog.northeastern.edu/undergraduate/social-sciences-humanities/philosophy-religion/philosophy-
+minor/)
+Political Science (https://catalog.northeastern.edu/undergraduate/social-sciences-humanities/political-science/political-
+science-minor/)
+Public Health (https://catalog.northeastern.edu/undergraduate/health-sciences/community-health-behavioral-sciences/
+public-health-minor/)
+Psychology (https://catalog.northeastern.edu/undergraduate/science/psychology/psychology-minor/)
+Supporting Courses
+Some of the following requirements may be fulﬁlled by courses in the focus area chosen above.
+Code Title Hours
+Complete a course that fulﬁlls the NUpath First-Year Writing requirement. (https://catalog.northeastern.edu/undergraduate/
+university-academics/nupath/writing-intensive/)
+4
+Complete two courses that fulﬁll the NUpath Writing-Intensive requirement. (https://catalog.northeastern.edu/undergraduate/
+university-academics/nupath/writing-intensive/)
+8
+Complete the Nupath Advanced Writing in the Disciplines requirement. (https://catalog.northeastern.edu/undergraduate/
+university-academics/nupath/writing-intensive/)
+4
+General Electives
+Code Title Hours
+Complete any courses in the 1000–5999 range, in any subject code, to fulﬁll total required program hours and fulﬁll NUpath
+requirements not met through focus area courses, the restricted electives, the minor, or the supporting courses.
+Major GPA/Grade Requirement
+Minimum 2.000 GPA required
+Program Requirements
+128 total semester hours required
+BIOLOGY FOCUS AREA
+Code Title Hours
+Complete 32 semester hours of coursework preapproved by the program advisor. 32
+(Return to focus area list.)
+Interdisciplinary Studies, BS (Oakland) 3
+BUSINESS ADMINISTRATION FOCUS AREA
+Code Title Hours
+ACCT 1201 Financial Accounting and Reporting 4
+ACCT 2301 Proﬁt Analysis for Managers and Advisors 4
+FINA 2201 Financial Management 4
+INNO 2301 Innovation! 4
+INTB 1203 International Business and Global Social Responsibility 4
+MGSC 2301 Business Statistics 4
+MISM 2301 Introduction to Information Systems and Digital Technologies 4
+MKTG 2201 Introduction to Marketing 4
+ORGB 3201 Organizational Behavior 4
+SCHM 2301 Supply Chain and Operations Management 4
+STRT 4501 Strategy in Action 4
+(Return to focus area list.)
+COMPUTER SCIENCE FOCUS AREA
+Code Title Hours
+Computer Science Focus Area Required Courses
+CS 1800 Discrete Structures 4
+or MATH 1365 Introduction to Mathematical Reasoning
+CS 2000
+and CS 2001
+Introduction to Program Design and Implementation
+and Lab for CS 2000
+5
+CS 2100
+and CS 2101
+Program Design and Implementation 1
+and Lab for CS 2100
+5
+CS 3000 Algorithms and Data 4
+CS 3100
+and CS 3101
+Program Design and Implementation 2
+and Lab for CS 3100
+5
+CS 3200 Introduction to Databases 4
+CS 4500 Software Development 4
+or CS 4530 Fundamentals of Software Engineering
+Khoury College Elective
+Complete 8 semester hours of upper-division CS, CY, DS, or IS courses that are not already required above. Choose courses
+from the following ranges:
+8
+CS 2502 or higher, except CS 5010
+CY 2000 of higher, except CY 4930
+(Return to focus area list.)
+HEALTH SCIENCE FOCUS AREA
+Code Title Hours
+BIOL 1111
+and BIOL 1112
+General Biology 1
+and Lab for BIOL 1111
+5
+BIOL 1113
+and BIOL 1114
+General Biology 2
+and Lab for BIOL 1113
+5
+CHEM 1161
+and CHEM 1162
+and CHEM 1163
+General Chemistry for Science Majors
+and Lab for CHEM 1161
+and Recitation for CHEM 1161
+5
+PHTH 1260 The U.S. Healthcare System 4
+PHTH 1261 Comparative Healthcare Systems 4
+PHTH 2210 Foundations of Biostatistics 4
+PHTH 2300 Communication Skills for the Health Professions 4
+or PHTH 2301 Communication Skills for the Health Professions—Global
+PHTH 2350 Community and Public Health 4
+or PHTH 2351 Community and Public Health - Global
+PHTH 2515 Healthcare Policy and Administration 4
+PHTH 4120 Global Perspectives on Discrimination and Health 4
+4 Interdisciplinary Studies, BS (Oakland)
+PHTH 4202 Principles of Epidemiology in Medicine and Public Health 4
+PHTH 4540 Health Education and Program Planning 4
+PSYC 1101 Foundations of Psychology 4
+(Return to focus area list.)
+PUBLIC HEALTH FOCUS AREA
+Code Title Hours
+Public Health Courses
+PHTH 1260 The U.S. Healthcare System 4
+PHTH 1261 Comparative Healthcare Systems 4
+PHTH 2210 Foundations of Biostatistics 4
+PHTH 2300 Communication Skills for the Health Professions 4
+or PHTH 2301 Communication Skills for the Health Professions—Global
+PHTH 2350 Community and Public Health 4
+or PHTH 2351 Community and Public Health - Global
+PHTH 2515 Healthcare Policy and Administration 4
+PHTH 4120 Global Perspectives on Discrimination and Health 4
+PHTH 4202 Principles of Epidemiology in Medicine and Public Health 4
+PHTH 4540 Health Education and Program Planning 4
+PSYC 1101 Foundations of Psychology 4
+Biology Requirement
+Select one of the following options: 8–9
+Option 1
+BIOL 1141 Microbes and Society
+or BIOL 1143 Biology and Society
+BIOL 1147 The Human Organism
+Option 2
+BIOL 1111
+and BIOL 1112
+General Biology 1
+and Lab for BIOL 1111
+BIOL 1113
+and BIOL 1114
+General Biology 2
+and Lab for BIOL 1113
+Social Science Selectives 7–8
+Complete one introductory course as preapproved by the program advisor.
+Complete one upper-level course as preapproved by the program advisor.
+(Return to focus area list.)
+PSYCHOLOGY FOCUS AREA
+Code Title Hours
+Complete 32 semester hours of coursework preapproved by the program advisor. 32
+(Return to focus area list.)

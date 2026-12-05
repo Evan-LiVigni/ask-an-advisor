@@ -1,0 +1,51 @@
+URL: https://sites.northeastern.edu/
+Title: Sites at Northeastern – Northeastern University Websites
+Type: page
+Scraped: 2026-12-05
+---
+# Create Your Website
+Northeastern students, faculty, and staff have access to free, easy-to-use website and blog space for academic, research, and personal sites to showcase ongoing work, class projects, or program results.
+Learn more about Sites at Northeastern
+## The templates you need
+Powered by CampusPress, Sites at Northeastern provides six flexible designs to facilitate site creation and sharing your work online.
+Before you start creating, be sure to review Northeastern’s Policy on Appropriate Use of Computer and Network Resources.
+## Template features
+- Northeastern University brand standards, including the global header and footer
+- Unlimited pages
+- Prebuilt pages for reference or to build your site quickly
+- Modular page builder to customize content
+- Predesigned components available to streamline site creation
+- Blog / news platform
+- Media library
+- Social media integration
+## Choose your template
+Sites at Northeastern provides six flexible templates to facilitate site creation.
+To begin, preview the available templates, and then click the “Learn more about Sites at Northeastern” button to be guided through naming the site and selecting its template.
+Preview Portfolio Template
+Showcase research, projects, work experience, and skill sets to engage potential internships and employers.
+Preview Lab Template
+Feature lab or project results, highlight team members, and promote the work.
+Preview Business Unit Template
+Manage a business unit’s brand and promote service offerings.
+Preview Conference Template
+Invite peers and sponsors to engage and converse at your conference.
+Preview Campaign Template
+Promote the exciting new features and initiatives of your newest campaign.
+Preview Club Template
+Showcase your organization, upcoming events, and share how to get involved.
+Learn more about Sites at Northeastern
+## What’s New?
+##### Version 3.4 – November 14, 2024
+This version has been updated to the Latest Posts block, refined heading levels in page templates, reusable blocks, and block patterns.
+Previous Updates
+## Design with Purpose
+Design a site that stands out and makes an impact. For best practices, resources, and other guidance, book a consult for support with:
+- Design and development
+- Site maintenance
+- Integration and custom development
+- Content and marketing strategies
+Knowledge articles are a great first step in learning how to build out your site. A library of articles is available for your review, Sites at Northeastern Resources. Support is provided jointly by CampusPress and Northeastern’s Web Solutions Team.
+Northeastern’s Web Solutions team is available for troubleshooting and 30 minute consultations to help you enhance your site. Schedule your consultation below through the Tech Portal.
+Request a Website Consultation
+For additional general support, features, tools, and to learn more about how to create websites using CampusPress, contact CampusPress’s support team who is available 24/7 through their support hub.
+CampusPress Support Ticket

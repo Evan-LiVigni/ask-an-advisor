@@ -17,8 +17,9 @@ npm-debug.log*
 Thumbs.db
 
 # Website scraper output (each teammate rebuilds it by running the notebook)
-pipeline/website-search/data/
-pipeline/website-search/outputs/
+# Scraped pages and their list are shared in the repo; the search index is rebuilt by each person
+pipeline/website-search/outputs/*
+!pipeline/website-search/outputs/scraped_sources.csv
 .ipynb_checkpoints/
 
 # Local databases (sign-in and saved chats, item 1)

@@ -1,0 +1,55 @@
+URL: https://international.northeastern.edu/ogs/troubleshooting-myogs/
+Title: Troubleshooting myOGS - Office of Global Services
+Type: page
+Scraped: 2026-12-05
+---
+## Error Submitting E-form
+If you receive an error message when submitting an e-form to through myOGS, we recommend trying the below troubleshooting tips to resolve the error:
+- Clear your cache/browsing history or try a different browser
+- Try submitting the e-form through an incognito window
+- If you are receiving an error about an attachment, please follow these steps to update the e-form:
+- Remove the attachments from the e-form
+- Ensure that the files you are attaching comply with the following requirements:
+- Files must be in PDF or JPEG format. We also recommend compressing the file in case the file is too large.
+- Rename the files on your computer before uploading again
+- File names should contain only letters from the English alphabet, numbers and spaces
+- Do not use special characters such as \ – ; : , . /#$!)(=+& as they may cause errors
+- File names should have a maximum of 30 characters
+- Example of a valid file name: Financial information.pdf
+- Open a new or incognito browser and log in to myOGS
+- Upload the attachments to the e-form again after you’ve renamed the files
+- Do not preview the file after uploading it to the e-form
+If you are still unable to submit the e-form due to an error, please attach a screenshot of the error to our inquiry form for assistance, or call OGS at 617-373-2310.
+## Internal server error
+You can access your e-form but when you click submit, you get an unexpected error and you cannot submit your e-form.
+- It could be because your document is too large. You will need to convert your document to PDF format with Adobe Reader 7.0 or greater, upload your document and resubmit your e-form. You can test your document using the test e-form
+- Use a different browser and/or clear your browser’s cookies/cache history
+- Try using an incognito browser
+This is the image you would see:
+## New students and alumni
+#### New students
+If you cannot log in two days after receiving your acceptance letter and activating your myNortheastern account, then contact the Office of Global Services.
+#### Optional Practical Training/Science, Technology, Engineering and Math students
+Go to http://mail.google.com/a/husky.neu.edu and log in with your student username and password.
+#### Terminated, transfer out, or returning from a leave from more than 5 months
+Follow the limited access steps below.
+## When to get in touch
+If none of these scenarios work for you, please submit the OGS inquiry form explaining your situation and including a screenshot of the error message. For example, “I am a new student trying to submit an I-20 request for the College of Professional Studies program” and add a detailed explanation on the steps you are taking. For example; “I click on the link and I get the error,” or “I get the error after I click submit.” In addition, send us the link you are trying to use and a screenshot of the error.
+## Limited access
+### If you are not able to access an e-form request, you will need to use the following instructions to request a temporary Personal Identification Number (PIN) and log in to access myOGS.
+1 Click the following link to be directed to the log in to myOGS – limited services webpage.
+https://myogs.northeastern.edu/istart/controllers/admission/AdmissionEngine.cfm
+2 Request a limited access PIN.
+Click: E-mail me my Limited Access Personal Identification Number (PIN).
+3 Input your university identification number and click submit.
+4 Retrieve your limited access PIN from your email.
+If you do not receive the PIN number via email, then contact our office so we can add your personal email.
+5 Click myOGS homepage to be redirected the log in to myOGS – limited services webpage.
+6 Input your university identification number, date of birth, and limited access PIN.
+7 Click log in.
+8 Select the e-form you need to access in the top left drop down menu and submit request.
+If you need any assistance with this process, please contact the Office of Global Services.
+## Related Articles:
+### Estimate of Expenses for I-20 Requests (2027-2028)
+### Guidance on New DHS Rule
+### OGS Funding for Student Clubs and Organizations

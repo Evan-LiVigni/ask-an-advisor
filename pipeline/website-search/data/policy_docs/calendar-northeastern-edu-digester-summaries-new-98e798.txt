@@ -1,0 +1,10 @@
+URL: https://calendar.northeastern.edu/digester/summaries/new
+Title: Localist Digests - Northeastern University
+Type: page
+Scraped: 2026-12-05
+---
+Clear message
+## What's a Digest?
+Get a personalized list of events in your inbox every week!
+Digests can be customized to match your preferences for upcoming events. You choose the day of the week, and when that day comes, your inbox will have upcoming events that you know you'll be interested in.
+Digests are a great way to stay informed and engaged in your community without having to proactively visit this site.

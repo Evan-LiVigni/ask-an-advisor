@@ -1,0 +1,29 @@
+URL: https://catalog.northeastern.edu/undergraduate/business/concentrations/accounting-advisory-services/accounting-advisory-services.pdf
+Title: Accounting and Advisory Services
+Type: pdf
+Scraped: 2026-12-05
+---
+Accounting and Advisory Services 1
+Accounting and Advisory Services
+The accounting and advisory services concentration is aimed at D’Amore-McKim students who wish to pursue a career in advisory services. The
+concentration offers students an opportunity to obtain the skills necessary to enter advisory services. Students hired in advisory services work in
+interdisciplinary areas including mergers and acquisitions, risk consulting, process improvement, data analytics, and digital transformation. This
+concentration is an alternative to the standard accounting concentration, which many students pursue to prepare for CPA licensure. The accounting
+and advisory services  concentration is well suited for students who are interested in taking a managerial or advisory role to support the strategic
+goals of an organization.
+Concentration Requirements
+Concentration in Accounting and Advisory Services
+Only one course may be double counted with another business concentration.
+Code Title Hours
+Required Courses
+ACCT 3401 Financial Reporting and Analysis 1 4
+or ACCT 3402 Financial Reporting and Financial Statement Analysis
+ACCT 3403 Advisory Services and Emerging Accounting Systems 4
+ACCT 3220 Data Analytics for Advisory Services 4
+or FINA 4335 Computational Methods and Their Applications in Finance
+or MISM 2510 Fundamentals of Information Analytics
+Code Title Hours
+Elective
+Complete one of the following: 4
+ACCT 3416 Strategic Cost Analysis for Decision Making
+ACCT 4414 Income Tax Determination and Planning

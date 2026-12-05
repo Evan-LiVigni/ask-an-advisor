@@ -1,0 +1,19 @@
+URL: https://give.northeastern.edu/gifts
+Title: Northeastern Advancement
+Type: page
+Scraped: 2026-12-05
+---
+# Your Shopping Cart
+## You haven’t added any gifts yet
+Cart Summary
+Total
+$0.00
+This is the total due today and doesn’t include upcoming recurring payments or pledges.
+Continue Exploring
+# Move Gift to Favorites
+Would you like to move this fund to your favorites and remove it from your current gifts?
+Yes No
+### Need Help Making a Gift?
+Email us at giving@northeastern.edu.
+## Remove Coupon?
+Are you sure you want to remove the following coupon from the cart?

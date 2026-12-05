@@ -1,0 +1,202 @@
+URL: https://www.northeastern.edu/privacy-information/
+Title: Privacy Information - Northeastern University
+Type: page
+Scraped: 2026-12-05
+---
+# Privacy at Northeastern
+## Welcome
+Northeastern University and its subsidiaries and affiliates (“University,” “Northeastern,” “we,” “us,” or “our”) are committed to protecting the privacy of the personal information we collect when providing undergraduate, graduate, and continuing education programs, curriculum content, and services; through the use of our central websites www.northeastern.edu and neu.edu (each a “Site”) and our mobile applications (“Apps”); and in support of our marketing, fundraising, IT and other internal operations (“Operations”). When we refer to “Personal Information” it means any information related to you that identifies or can reasonably be used to identify you, directly or indirectly (including in combination with other data), by reference to an identifier such as a name, an identification number, location data, an online identifier, or to one or more factors specific to your identity.
+Northeastern has the following four core privacy policies:
+- The general Privacy Policy, which covers how Northeastern handles Personal Information collected through the use of our Sites and Apps and in support of our Operations. The terms of the general Privacy Policy are below.
+- The Policy on Privacy for Students, Applicants, and Alumni, which covers how we handle Personal Information collected when providing educational programs or services offered by Northeastern, when managing the enrollment process, or when engaging with alumni.
+- The Policy on Privacy for Employees, Job Applicants, Contractors, and others Working with the University, which covers our handling of Personal Information in connection with employment or other work with the University.
+- The Policy on Privacy in Research, which covers how Northeastern handles the Personal Information of research subjects that we collect or receive in the course of performing research and other sponsored activities.
+In each case, these policies not only identify what information we collect and how we use it, but also describe your rights and our privacy practices while we process your personal information.
+### I. General Privacy Policy Scope
+This general Privacy Policy describes how Northeastern collects and handles Personal Information through your use of our Sites and Apps and in support of our Operations. It also describes your privacy rights and choices and our privacy practices when processing personal information for these purposes.
+This general Privacy Policy does not apply to personal data information subject to the university’s Privacy Policy for Students, Applicants, and Alumni, the Policy on Privacy for Employees, Job Applicants, Contractors, and Others Working with the University, or the Policy on Privacy in Research. These policies are available on the University Policies portal.
+For more information about this Privacy Policy and your rights under applicable law, please contact us at privacy@northeastern.edu.
+### II. What information do we collect?
+We collect Personal Information that you voluntarily give us when you visit the Sites, Apps or we engage with you through our Operations, such as marketing, fundraising, and IT. This information includes:
+- Name, title, age, and date of birth
+- Contact information including address, city, state, postal code, country of residence, email address, home, cellular and other contact telephone number(s)
+- Attendance at Northeastern University events
+- Records of communications between you and the University
+- Information related to your engagement with and financial support for the University, including giving capacity and history
+- Other information pertinent to your specific interests and activities at Northeastern
+- Information to assist us in maintaining or managing our systems, diagnosing problems, assisting you with a help request, or performing investigations
+- Information gathered in connection with facility use, monitoring and investigations, such as video footage, ID badge records, driver’s license, and license plate numbers
+- Data relevant to performing due diligence in connection with, or to facilitate in the orderly transition in the event of, a transaction such as a merger or acquisition, partnership or transfer of any Northeastern or another entity’s assets.
+We also collect information you choose to provide to us when you complete any “free text” boxes in our forms (for example, support requests, blogs, or forums).
+#### Automatically collected data
+When you use the Sites and Apps, information including the following may be created and logged in our systems:
+- Log data: Information (“log data”) that your browser automatically sends whenever you visit the Sites, or that the Apps automatically send when you use them. Log data includes your Internet Protocol (“IP”) address (so we understand which country you are connecting from when you visit the website), browser type and settings, the date and time of your request, and how you interacted with the Services. We may archive this information in anonymous form for historic records.
+- Cookies: Our Site uses cookies and other technologies to make it easier for you to use the Services during future visits, to monitor traffic on our Site or Apps, and to personalize informational, educational, and other content. For more information, please see the “Cookies and other tracking technologies” section below for more about how we use cookies and similar technologies, and your choices with respect to them.
+- Device information: Includes type of device you are using, operating system, settings, unique device identifiers, network information, and other device-specific information. Information collected may depend on the type of device you use and its settings.
+- Carrier-related information: Collection of carrier-related information including the name of your wireless carrier, and IDs related to the cellphone hardware in your phone as well as the network to which the device is connected.
+- Platform-specific identifiers: Such as Apple’s Identifier for Advertising and Identifier for Vendor, and Android ID or Android’s advertising identifier.
+- Geolocation information: Including precise location data.
+- Usage information: Types of content that you view or engage with, the features you use, the actions you take, the other users you interact with and the time, frequency, and duration of your activities.
+#### Social network or third-party plug-ins or widgets
+Our Sites and Apps may include social network or third-party plug-ins or widgets that may provide information to their social networks or third parties about your interactions with our web pages, even if you do not click on or otherwise interact with the plug-in or widget. The information is transmitted from your browser and may include an identifier assigned by the social network or third party, information about your browser type, operating system, device type, IP address, and the URL of the web page where widget appears. Please read the privacy policies of these sites before you visit them or use their tools to learn what information they collect, use, and share. We are not responsible for the privacy policies or data practices of social network or third-party sites or their party plug-ins or widgets.
+### III. How we use your information
+We use your Personal Information for the purposes described below:
+- To better understand how visitors interact with our Site and Apps (including through the use of cookies and similar technologies) and ensure that our Site and Apps are presented in the most effective manner for you
+- To inform you about educational programs and services available at Northeastern
+- To engage in fundraising and other marketing and promotional activities
+- To administer the financial aspects of your relationship with us
+- To enable your use of our facilities
+- To operate physical security (including CCTV)
+- To compile statistics and conduct research for internal and statutory reporting purposes
+- To administer the financial aspects of your relationship with us and any funders
+- To enable your use of our facilities (e.g., IT, sport, libraries, accommodation, careers)
+- To operate security (including CCTV), governance, disciplinary (including plagiarism and academic misconduct), complaint, audit, and quality assurance processes and arrangements
+- To support your training, medical, safety, welfare, and religious requirements
+- To compile statistics and conduct research for internal and statutory reporting purposes
+- To fulfill our public safety obligations and monitor our responsibilities under public safety legislation
+- To send you updates and information about our new programs and services, upcoming events, or other promotions or news. Where required by law, we will only send you marketing information if you consent to us doing so at the time you provide us with your Personal Information. You may opt out of receiving such communications by following the instructions contained in each promotional email we send you. In addition, if at any time you do not wish to receive future marketing communications, please contact us at privacy@northeastern.edu.
+- To prevent fraud or criminal activity, misuse of our Sites or Apps, and ensure the security of our IT systems, architecture, and networks
+- To (a) comply with legal obligations and legal process; (b) respond to requests from public and government authorities including public and government authorities outside your country of residence; (c) enforce our terms and conditions; (d) protect our operations; (e) protect our rights, privacy, safety or property, and/or that of you or others; and (f) allow us to pursue available remedies or limit the damages that we may sustain.
+We use your information described above to fulfill contractual and legal obligations to applicants and students; perform tasks we carry out in the public interest to promote access to higher education, and inform prospective students, parents, and the public of the educational opportunities at Northeastern.
+We consider the processing of your Personal Information for these purposes to be either (i) necessary for the performance of our contractual obligations with you (e.g., to manage your student experience and welfare while you are enrolled at or employed by Northeastern), or (ii) necessary for compliance with a legal obligation (e.g., nondiscrimination monitoring), or (iii) necessary for the performance of tasks we carry out in the public interest (e.g., promoting our educational programs and research), or (iv) necessary for the pursuit of the legitimate interests of the University (e.g., to enable access to our Sites, Apps or facilities). We will not use your Personal Information for activities where the impact on your rights overrides our legitimate interests, unless we have your consent or those activities are otherwise required or permitted by law.
+### IV. How we share and disclose your information
+Except as otherwise described in this Privacy Policy, we do not sell, rent, or share your Personal Information with third parties. When third parties are given access to your Personal Information, the university requires them (where applicable) to abide by contractual provisions designed to ensure that personal information is processed only for the purpose for which it is provided, consistent with this Privacy Policy, and in accordance with applicable law. In some cases, third parties may collect information directly from you and/or establish a direct relationship with you, in which case the terms of their privacy policies will apply.
+#### Sharing and disclosure outside Northeastern
+We may share your Personal Information in the following circumstances:
+- Vendors and service providers: To assist us in meeting business operations needs and to perform certain services and functions your Personal Information may be shared with third-party providers of hosting, email communication and support services, analytics, marketing, advertising, administrative and technical services (including Amazon Web Services and Google in the United States), providers of degree verification services and electronic transcript for delivery. Following our instructions, these parties may access, process, or store Personal Information in the course of performing their duties for us. They are contractually prohibited from using or sharing your Personal Information for any purpose other than providing their services to us.
+- Legal requirements: If required to do so by law pursuant to valid legal process, applicable regulation or in the good faith belief that such action is necessary to (i) comply with a legal obligation, (ii) protect and defend our rights or property, and/or those of you or others, (iii) act in urgent circumstances to protect the personal safety of you or others, or the public, or (iv) protect us against legal liability.
+#### Sharing and disclosure within Northeastern
+As a global university, we may share your personal information for the purposes specified in Section III above. Northeastern employees at the entities specified below are authorized to access your personal information only to the extent necessary to serve a specific operational purpose consistent with their job function.
+Northeastern University
+360 Huntington Avenue
+Boston, MA 02115 USA
++1-617-373-2000
+KRI at Northeastern University, LLC
+141 South Bedford Street
+Burlington, MA 01803 USA
++1-781-238-8440
+Northeastern University – London
+Devon House, 58 St Katharine’s Way
+London, E1W 1LP, UNITED KINGDOM
++44-(0)20 7637 4550
+Dublin Innovation Institute
+Suite 3, One Earlsfort Centre, Lower Hatch Street
+Dublin 2, D02 X288 IRELAND
++353-1-6644214
+Northeastern – New York City
+221 E. 71st Street
+New York, NY 10021 USA
++1-212-517-0400
+Marymount Manhattan College
+221 E. 71st Street
+New York, NY 10021 USA
++1-212-517-0400
+Northeastern Education Services, PLC
+Unit 709, 7th Floor Ecstasy Business Park, Near City of Joy, ACC Road Mulund (West)
+Mumbai, Maharashtra, India, 400080
++91-9833484674
+### V. Cookies and other tracking technologies
+We and our partners use certain technologies to collect information about your use of our Site and Apps, in order to operate the Sites and Apps, conduct analytics, improve your user experience, and engage in advertising activities.
+#### Cookies
+Our Site uses ‘cookies,’ which are text files placed on your device when you visit a Site and help us understand how you use our Sites. Some cookies remain on your computer after you leave the Site (these are called ‘persistent’ cookies). Others are deleted automatically when you close your browser, and others simply expire (these are called ‘session’ cookies). For more details on cookies, please visit All About Cookies.
+#### General information about cookies
+A cookie can collect a range of information about your visit to our Sites. Cookies are commonly used to store preferences you’ve selected, such as privacy settings and whether you are logged in. Cookies can compile information about your browsing habits. For the most part, cookies enhance your experience of our Sites by preventing the need for you to select the same options each time you visit. A cookie can also be used to serve you advertising targeted to your particular interests based on the preferences you’ve selected or the content of the pages you have visited.
+The University uses cookies to operate our Sites, enhance and secure the user’s experience on our Site and to provide tailored information about our programs, content and services. We also use cookies to collect online information, such as your mobile device ID, IP address, and other information about your device, as well as how you are using our Sites (e.g., pages viewed, links clicked, documents downloaded).
+#### How we categorize our cookies
+We categorize the cookies we use into the following categories:
+- Required: used to operate the core functionality of our Sites and provide users to receive our educational programs and services available through our Sites, including log-in and access to secure areas. These cookies are necessary for using and navigating our Sites, and without them, basic functions of our Sites would not work.
+- Functional: used to better understand the behavior of the users on our Sites and Apps and improve the functionality and performance of Sites and Apps accordingly, for example by making sure users are finding what they need easily.
+- Advertising: we may use cookies from third parties that enable such parties to serve ads to you on our Sites or third-party sites based on your visits to our Sites. These third parties do collect certain information as a result of their JavaScript “tags” and other technologies such as web beacons or pixels being used on our Sites. The information that they collect includes the names of web pages you view (URLs), unique identifiers, your IP address, timestamp, and certain types of technical information about your device. These third-party cookies may be blocked as described in the “Your privacy choices” section below.
+#### Related technologies
+Local shared objects (“Flash” cookies) are associated with non-browser software like Flash Player. Local shared objects can be used like cookies to distinguish your device from others, but will not be deleted or blocked using browser cookie controls. Please visit adobe.com to learn how to delete and block Flash cookies.
+HTML5 local storage enables browsers to distinguish your device from others and remember data that may be important for the functioning of the website. Typically, HTML5 local storage is only deleted if all internet history, cache, and cookies are deleted. Please check your browser software for how to delete HTML5 local storage.
+E-tags are used to prevent duplicative downloading of content to your browser, which can enhance browser performance. E-tags use unique identifiers for content that can also be used to distinguish your browser in certain instances from others. Typically e-tags are only deleted if all internet history, cache, and cookies are deleted. You should check your browser software for how to delete e-tags in your particular case.
+Our mobile applications may also collect the following information for features, services, advertising, or analytics:
+- device identifiers, such as Android ID, MAC address, or UDID
+- geolocation, including precise geolocation
+#### Sharing cookies and technical information with third parties
+We have relationships with authorized third-party providers whose services and websites are accessed through our Sites. We may automatically send one or more of your cookies to the third-party site or service to enable you to access third-party services without reentering your Northeastern user ID and password, or other required information, each time.
+#### Your privacy choices
+Our cookie preference management tool (available via the “cookie preferences” link in our Site footer) allows you to control what Functional and Advertising cookies are placed on your browser. In other words, you can block all cookies that are not required for website operation. Because Required cookies are required for the functioning of our Site, they are not able to be blocked.
+Depending on the jurisdiction in which you reside, you may be presented with a banner at the bottom of the University’s Sites when you arrive that asks for your consent for the placement of cookies that are not Required. This is true in the United Kingdom, the European Union, and certain other jurisdictions. In such cases, if you do not affirmatively consent, then only Required cookies will be placed on your browser. In all cases, you can manage your cookie preferences by clicking on the link to “cookie preferences” located in the footer of our Site.
+In addition, on most web browsers, you will find a “help” section on the toolbar. Please refer to that section for information on how to receive a notification when you are receiving a new cookie and how to turn cookies off. Please see the links below for guidance on how to modify your web browser’s settings on the most popular browsers:
+- Internet Explorer
+- Mozilla Firefox
+- Google Chrome
+- Apple Safari
+### VI. Security
+We take reasonable administrative and technical steps to protect the Personal Information from loss, misuse and unauthorized access, disclosure, alteration, or destruction and, where feasible, systems that solicit or display personally identifiable information are protected by authentication and authorization controls and web-based experiences involving personal information are generally secured by SSL (Secure Sockets Layer protocol) with 128-bit encryption. However, no method of transmission over the internet is 100% secure. Therefore, while we strive to protect your data, we cannot guarantee its absolute security.
+### VII. Retention
+We will keep your Personal Information pursuant to our retention schedules which authorize retention for as long as reasonably necessary for the purposes described in this Privacy Policy, while we have a legitimate business need to do so, or as required by law (e.g., for tax, legal, accounting, or other purposes), whichever is the longer.
+If you have elected to receive marketing communications from us, we retain information about your marketing preferences until you opt out of receiving these communications and in accordance with our policies.
+To determine the appropriate retention period for your Personal Information, we will consider the amount, nature, and sensitivity of the Personal Information, the potential risk of harm from unauthorized use or disclosure of your Personal Information, the purposes for which we use your Personal Information and whether we can achieve those purposes through other means, and the applicable legal requirements. In some circumstances, we may anonymize your Personal Information so that it can no longer be associated with you, in which case it is no longer Personal Information.
+### VIII. Entity Responsible for Processing Your Personal Information
+The Northeastern entity that collects your personal information (referred to under some laws as the “data controller”) is responsible for the processing of your personal information in accordance with this policy. The Northeastern entities that may serve as a data controller are listed above in Section IV. Northeastern University – London is registered as a data controller with the UK Information Commissioner’s Office, registration number Z3136922.
+### IX. Individual Rights
+#### Consent
+Where required by applicable law, the University will ask for consent to process your personal information at the time of collection or when the university wishes to process an individual’s personal information for any additional purpose not covered above in Section III. If you decide to withdraw consent, the University will stop processing your personal information for that purpose, unless there is another lawful basis permitting university use and will inform you if that is the case. Northeastern may use your personal information to provide you with promotional information such as updates and information about new programs and services, requests for financial support, upcoming events or other promotions or news, subject to applicable law. You may opt out of receiving such communications by opting out in the link provided in the communication or by emailing privacy@northeastern.edu.
+#### Accuracy
+Northeastern makes reasonable efforts to maintain the accuracy of your Personal Information. As a general matter, you may update Personal information in the applicable Northeastern self-service applications into which you have submitted and have access to your Personal Information. For records not available via self-service, you may request a correction if there is an error or omission by submitting a request as described in the Other Rights section below. The university will correct the error or omission where required, and if it decides not to, will note that a correction request was requested but not made in the file.
+#### Automated Processing
+Northeastern may use artificial intelligence (AI) systems in various processes subject to this policy to enhance operational efficiency. Such AI systems are designed to supplement, not replace, human decision-making, and are implemented with robust safeguards to protect employee privacy, treat individuals fairly, and maintain transparency, where possible.
+In the event that the university uses your personal information to carry out wholly automated decision-making (including profiling) which produces legal or similarly significant effects concerning an individual, the university will inform you at the point where any such data is collected or by requesting consent where required by law.
+#### Other Rights
+Depending on your country of residence (such as Canada or the UK) and subject to specific exceptions under applicable laws, you be entitled to exercise of one or more of the following rights:
+- Access your personal information
+- Take your personal information (i.e., the right of portability)
+- Delete your personal information
+- Object to or restrict use of your personal information
+- Withdraw consent to processing of your personal information
+The university will comply with requests in a timely manner consistent with applicable data protection law and to the extent appropriate given the purposes for which Northeastern collected and is using your Personal Information. The University will facilitate the same, where possible, with third parties with whom it may have shared your Personal Information. In some cases, however, Northeastern may not agree to some or all of your request if: it is not permitted or required under applicable law or contractual obligation; continued processing is necessary for the purpose for which it was collected; processing is for public health, research or statistical purposes; the request is not consistent with the University’s legal obligations or is necessary for the defense of legal claims; or it is necessary for the performance of a contract between an individual and Northeastern. In such cases, Northeastern will provide reasons for its refusal and the name of the person who can answer questions about the request.
+If there are general questions about accessing Personal Information or if you would like to exercise established rights under applicable law with respect to your Personal Information that is not stored in a self-service application, you may submit a request to privacy@northeastern.edu.
+When submitting a request to exercise a right under this section, you must include:
+- Your full name, email and physical address and function
+- Sufficient details to enable Northeastern to identify the records (for example, the individual’s ID# or dates of employment)
+- A description of request, in as much detail as possible, including the reason for the request
+In order to process the request, the University will need original proof of identity, and if making the request on the behalf of another individual, evidence of authorization to do so. The University will process received requests promptly and within the timeframe required by applicable law.
+Additional questions about your rights can be directed to privacy@northeastern.edu.
+### X. Publicly posted information
+This Privacy Policy does not apply to any information you elect to post to any public areas of our Sites. This includes, but is not limited to, comments to Northeastern University blogs or forums. Comments posted to public areas may be viewed, accessed, and used by third parties subject to those third parties’ privacy practices and policies.
+### XI. Links to other websites
+The Site and Apps may contain links to other websites not operated or controlled by us (“Third-Party Sites”), including social media websites and services. We are not responsible for the privacy policies or data practices of such sites. By providing these links we do not imply that we endorse or have reviewed these sites. Please read the privacy policies of these sites before you visit them to understand their privacy practices and policies.
+### XII. Do not track
+Do-Not-Track is a public-private initiative that has developed a “flag” or signal that an internet user may activate in the user’s browser software to notify websites that the user does not wish to be “tracked” by third-parties as defined by the initiative. The online community has not agreed on what actions, if any, should be taken by the websites that receive the “do not track” signal, and therefore Do-Not-Track is not yet standardized. Our website does not alter its behavior or change its services when it receives a “do-not-track” flag or signal from your browser.
+### XIII. Questions or Complaints
+If you have any questions or complaints related to the handling of your Personal Information or you would like to exercise rights that you may have under applicable law (such as the right to access or remove your Personal Information stored in Northeastern University systems, you may exercise these rights by contacting the Northeastern Chief Privacy Officer via email at privacy@northeastern.edu or in writing to:
+Chief Privacy Officer
+Northeastern University
+716 Columbus Avenue, Suite 301
+Boston, MA 02115 USA
+You may also contact the Northeastern University London Data Protection Officer, whose contact information is:
+Data Protection Officer
+Northeastern University – London
+Devon House, 58 St. Katharine’s Way
+London E1W 1LP
+dpo@nulondon.ac.uk
+In order to process your complaint or request, you must include the following information:
+- your name and role (applicant, student, or employee);
+- contact information, including your email and postal addresses;
+- the nature of the compliant or request (e.g., is it related to access, correction, deletion, restriction, portability, consent, automated decision making);
+- the item(s) of information with respect to which you wish to exercise your rights);
+- the reason for the complaint or request; and
+- the names and correspondence with any University staff with whom you may have already engaged about the subject matter of the complaint or request.
+Please note that there are some instances where the University may deny a request to access or remove information in accordance with applicable law. The University will generally respond to requests no later than sixty (60) days after receipt, unless a shorter time period is provided under applicable law. If a request is denied, we will send a written explanation explaining the reason for the denial and a notification of your right to file a written statement of disagreement. The University may also provide a right to have the denial reviewed. If the University is unable to act within the earlier of sixty (60) days or the time period provided under applicable law, we may extend that time by no more than an additional thirty (30) days. If we need to extend this time, we will notify you of the extension and the date by which we will complete action on your request.
+Residents of Ireland and Canada who are not satisfied with the university’s response to a request or complaint under this Privacy Policy may have it reviewed by the data protection authority that is authorized to hear those concerns, which may include the Ireland Data Protection Commission, the Privacy Commissioner of British Columbia or Ontario or the Privacy Commissioner of Canada (as applicable). Residents of the United Kingdom may contact the Information Commissioner’s Office via its complaint form or by calling 0303-123-1113.
+### XIV. Children Under 13
+Northeastern University does not knowingly solicit or collect Personal Information from users under the age of 13. If you believe we have inadvertently collected information about a child under 13 through our Sites or the Apps, please contact us at privacy@northeastern.edu and we will endeavor to delete the information.
+### Changes
+This Privacy Policy is subject to change at any time, and the revision date will be noted here. We encourage users to regularly review the Privacy Policy for any changes. We will notify you if we make any material changes, pursuant to the applicable law. The most recent changes to this Privacy Policy occurred on April 24, 2026.
+Take Action
+Apply
+Request information
+Visit
+Quick Links
+Campus Locations
+Today, a vanguard of donors is driving Northeastern’s historic $1.75 billion fundraising campaign. With initiatives that span the globe, accelerating outcomes, we’re creating a better world right now. Learn more about our mission
+Copyright 2026 Northeastern University
+- Facebook
+- X
+- YouTube
+- LinkedIn
+- Instagram
+- TikTok
