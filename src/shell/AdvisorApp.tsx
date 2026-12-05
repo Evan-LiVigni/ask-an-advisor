@@ -7,10 +7,13 @@ import type { ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
 import { AuditPanel } from '@/features/degree-audit/components/AuditPanel';
 import { ChatPanel, type ChatUiMessage } from '@/features/chat/components/ChatPanel';
 import { UploadPanel } from '@/features/degree-audit/components/UploadPanel';
+import type { AccountView } from '@/features/auth/access';
+import { AccountMenu } from '@/features/auth/components/AccountMenu';
 
 type Phase = 'loading' | 'upload' | 'dashboard';
 
-export function AdvisorApp() {
+/** account: who's signed in (from src/app/page.tsx), or null when sign-in is turned off. */
+export function AdvisorApp({ account = null }: { account?: AccountView }) {
   const [phase, setPhase] = useState<Phase>('loading');
   const [audit, setAudit] = useState<ParsedDegreeAudit | null>(null);
   const [context, setContext] = useState<StudentContext | null>(null);
@@ -111,16 +114,20 @@ export function AdvisorApp() {
           <span className="whitespace-nowrap font-display text-lg font-bold text-ink">Ask an Advisor</span>
           <span className="hidden truncate text-sm text-muted md:inline">{program ?? 'Degree audit assistant for Northeastern undergraduates'}</span>
         </div>
-        {phase === 'dashboard' && (
-          <div className="flex shrink-0 items-center gap-2">
-            <button type="button" onClick={() => setPhase('upload')} className="rounded-md px-2.5 py-1.5 text-sm text-ink hover:bg-chip">
-              Replace<span className="hidden sm:inline"> audit</span>
-            </button>
-            <button type="button" onClick={handleClear} className="rounded-md border border-line px-2.5 py-1.5 text-sm text-ink hover:border-red hover:text-red-ink">
-              Clear<span className="hidden sm:inline"> audit</span> data
-            </button>
-          </div>
-        )}
+        <div className="flex shrink-0 items-center gap-2">
+          {phase === 'dashboard' && (
+            <>
+              <button type="button" onClick={() => setPhase('upload')} className="rounded-md px-2.5 py-1.5 text-sm text-ink hover:bg-chip">
+                Replace<span className="hidden sm:inline"> audit</span>
+              </button>
+              <button type="button" onClick={handleClear} className="rounded-md border border-line px-2.5 py-1.5 text-sm text-ink hover:border-red hover:text-red-ink">
+                Clear<span className="hidden sm:inline"> audit</span> data
+              </button>
+            </>
+          )}
+          {account && phase === 'dashboard' && <span aria-hidden="true" className="mx-1 h-5 w-px bg-line" />}
+          <AccountMenu account={account} />
+        </div>
       </header>
 
       {phase === 'loading' && <p className="p-8 text-sm text-muted">Loading…</p>}

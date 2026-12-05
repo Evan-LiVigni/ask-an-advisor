@@ -34,7 +34,7 @@ Each piece of the app lives in its own folder under `src/features/`, so teammate
 | `src/features/degree-audit/` | Reads the audit; progress view; planning tools | Unassigned | Built |
 | `src/features/chat/` | The advisor chat, answer checking, advisor hand-off email (item 5) | Evan | Chat built; hand-off planned |
 | `src/features/website-search/` | Scraped Northeastern pages searched with RAG (item 7) | Evan | Built |
-| `src/features/auth/` | Sign-in and saved chats and audits (item 1) | Evan | Planned |
+| `src/features/auth/` | Sign-in and saved chats and audits (item 1) | Evan | Google sign-in built; saved chats planned |
 | `src/features/transfer-credit/` | Transfer credit checker (item 2) | Unassigned | Planned |
 | `src/features/change-major/` | Change-of-major scenarios (item 4) | Unassigned | Planned |
 | `pipeline/website-search/` | Notebook that scrapes the website pages for item 7 | Evan | Built |
@@ -402,10 +402,10 @@ The audit is a FERPA-protected education record and was de-identified before rea
 
 - The audit and planning details live only in the server's memory. They are never written to disk or logged.
 - They are cleared on **Clear audit data**, after `SESSION_TTL_MINUTES` of inactivity (default 60), or when the server restarts.
-- The browser holds only an httpOnly, SameSite=Strict session cookie.
+- The browser holds only an httpOnly, SameSite=Strict session cookie. With Google sign-in turned on, it also holds Auth.js's encrypted sign-in cookie with the student's name and email; these are never sent to the model.
 - API responses are sent with `Cache-Control: no-store`.
 - The student's name and NUID are stripped from everything sent to the model.
-- The app loads no analytics, and fonts are self-hosted at build time. With Ollama, the running app makes no outside requests at all.
+- The app loads no analytics, and fonts are self-hosted at build time. With Ollama and sign-in off, the running app makes no outside requests at all. Google sign-in contacts Google only while someone signs in.
 
 With the default Ollama setup, your audit and questions never leave your computer. If you switch to `LLM_PROVIDER=anthropic`, the de-identified audit view and your questions are sent to Anthropic's API to generate answers. An institutional deployment would need university review, a FERPA-appropriate agreement with any hosted model provider, and a persistent encrypted session store in place of the single-process memory store.
 
@@ -444,6 +444,8 @@ This fetches the public course-description pages, keeps undergraduate courses, a
 | `ANTHROPIC_MODEL` | `claude-opus-5-5` | Claude model for the advisor and AI-assisted reading. |
 | `ANTHROPIC_EFFORT` | model default | `low`, `medium`, `high`, `xhigh`, or `max`, sent as `output_config.effort`. |
 | `SESSION_TTL_MINUTES` | 60 | Inactivity before an audit is wiped. |
+| `AUTH_SECRET`, `AUTH_GOOGLE_ID`, `AUTH_GOOGLE_SECRET` | none | Turn on Google sign-in when all three are set; see `src/features/auth/README.md`. |
+| `AUTH_ALLOWED_DOMAINS` | any | Comma-separated email domains allowed to sign in, e.g. `northeastern.edu`. |
 | `EMBED_MODEL` | `nomic-embed-text` | Ollama embedding model for the website search's meaning search. |
 | `SCRAPED_PAGES_DIR` | `pipeline/website-search/data/policy_docs` | Where the scraper saves pages. |
 | `SEARCH_INDEX_DIR` | `pipeline/website-search/outputs/search-index` | Where `npm run search:index` writes the index. |
