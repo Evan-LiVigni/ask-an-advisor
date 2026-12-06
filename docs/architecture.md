@@ -25,10 +25,11 @@ ask-an-advisor/
 │   └── features/
 │       ├── degree-audit/       Built: audit reader, progress view, planning tools
 │       ├── chat/               Built: advisor chat and answer checker. Planned: hand-off email (item 5)
-│       ├── website-search/     Search over scraped Northeastern pages with RAG (item 7)
-│       ├── auth/               Planned: sign-in and saved chats (item 1). Holds today's session store
+│       ├── website-search/     Built: search over scraped Northeastern pages with RAG (item 7)
+│       ├── auth/               Built: Google sign-in, saved audits and chats (item 1)
 │       ├── transfer-credit/    Planned: transfer credit checker (item 2)
-│       └── change-major/       Planned: change-of-major scenarios (item 4)
+│       ├── change-major/       Planned: change-of-major scenarios (item 4)
+│       └── class-openings/     Planned: live open seats and waitlists from SearchNEU
 ├── pipeline/website-search/    Scraper notebook that collects pages for item 7
 ├── scripts/                    Command-line helpers (catalog import, parser check)
 ├── tests/                      Automated tests, one file per piece

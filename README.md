@@ -15,13 +15,34 @@ ollama pull qwen3:8b            # one-time download, about 5 GB (keep the Ollama
 cd ask-an-advisor
 npm install
 cp .env.example .env.local      # defaults already point at Ollama and qwen3:8b
-npm test                        # 30 tests: parser, prerequisites, tools, escalations, verification, engine, Ollama adapter
+npm test                        # 53 tests: parser, tools, verification, engine, website search, sign-in, saved data
 npm run dev                     # http://localhost:3000
 ```
 
 To use Claude instead, set `LLM_PROVIDER=anthropic` and `ANTHROPIC_API_KEY` in `.env.local`.
 
 In the browser, choose **Try the sample audit**, then ask one of the [test questions](#test-questions) below.
+
+Optional: Google sign-in and saved chats need three keys in `.env.local` (see `src/features/auth/README.md`). Use Chrome for the sign-in; Claude's built-in browser can't finish Google's return trip to localhost.
+
+## What works now and what's next
+
+**Works now**
+- **Degree audit and planning:** upload a PDF, HTML or text audit; 8 reading checks; progress view; planning details; 5 advisor tools with credit math in code.
+- **Chat:** answers from Ollama (qwen3:8b) cited to the audit (`[§R01]`); every course code, credit figure and citation is checked; 8 situations are flagged for a person.
+- **Website search with RAG:** 1,266 scraped Northeastern pages, the `search_university_pages` tool, and `[src]` links with a source list under each answer.
+- **Google sign-in and saved data:** audits and chats saved per email in an encrypted SQLite file; Past chats panel to reopen, continue or delete; the audit comes back on the next visit; Delete all my saved data.
+
+**Still to build**
+
+| Piece | Folder | What's left |
+|---|---|---|
+| Advisor email hand-off (item 5) | `src/features/chat/` | Email an advisor when the checker can't confirm an answer or a flag needs a person |
+| Transfer credit checker (item 2) | `src/features/transfer-credit/` | Rules, equivalency list, `check_transfer_credit` tool, Transfer tab |
+| Change of major (item 4) | `src/features/change-major/` | What-if audit, `compare_programs` tool, Change-major tab |
+| Class openings | `src/features/class-openings/` | Live seats and waitlists from SearchNEU, `check_class_openings` tool |
+| Meaning search | `pipeline/website-search/` | `ollama pull nomic-embed-text`, then `npm run search:index` (keyword search works without it) |
+| Registrar pages | `pipeline/website-search/` | The December scrape saved only 5 Registrar pages; fix and rescrape |
 
 ## Team and folders
 
@@ -30,13 +51,14 @@ Each piece of the app lives in its own folder under `src/features/`, so teammate
 | Folder | What it is | Owner | Status |
 |---|---|---|---|
 | `src/shared/` | Code every feature uses: types, catalog, policy rules, AI model connection | Whole team (changes need a review) | Built |
-| `src/shell/` | The page layout: tabs on the left, chat in the middle, past chats on the right | Evan | Built (layout change planned) |
+| `src/shell/` | The page layout: audit on the left, chat in the middle, past chats on the right | Evan | Built |
 | `src/features/degree-audit/` | Reads the audit; progress view; planning tools | Unassigned | Built |
 | `src/features/chat/` | The advisor chat, answer checking, advisor hand-off email (item 5) | Evan | Chat built; hand-off planned |
 | `src/features/website-search/` | Scraped Northeastern pages searched with RAG (item 7) | Evan | Built |
 | `src/features/auth/` | Sign-in and saved chats and audits (item 1) | Evan | Built |
 | `src/features/transfer-credit/` | Transfer credit checker (item 2) | Unassigned | Planned |
 | `src/features/change-major/` | Change-of-major scenarios (item 4) | Unassigned | Planned |
+| `src/features/class-openings/` | Live open seats and waitlists from SearchNEU | Unassigned | Planned |
 | `pipeline/website-search/` | Notebook that scrapes the website pages for item 7 | Evan | Built |
 
 Each folder has its own README with the plan for that piece. [docs/architecture.md](docs/architecture.md) shows how they fit together.

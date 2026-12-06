@@ -7,13 +7,21 @@ import type { ToolContext } from '@/shared/tools/tool-context';
 import { toolFailure, type AdvisorTool, type ToolDefinition, type ToolOutcome } from '@/shared/tools/types';
 import { policyTools } from '@/features/chat/policy-tool';
 import { changeMajorTools } from '@/features/change-major/tools';
+import { classOpeningsTools } from '@/features/class-openings/tools';
 import { degreeAuditTools } from '@/features/degree-audit/tools';
 import { transferCreditTools } from '@/features/transfer-credit/tools';
 import { websiteSearchTools } from '@/features/website-search/tools';
 
 export type { ToolDefinition, ToolOutcome };
 
-const ALL_TOOLS: AdvisorTool[] = [...degreeAuditTools, ...policyTools, ...transferCreditTools, ...changeMajorTools, ...websiteSearchTools];
+const ALL_TOOLS: AdvisorTool[] = [
+  ...degreeAuditTools,
+  ...policyTools,
+  ...transferCreditTools,
+  ...changeMajorTools,
+  ...websiteSearchTools,
+  ...classOpeningsTools,
+];
 
 const BY_NAME = new Map<string, AdvisorTool>();
 for (const tool of ALL_TOOLS) {
