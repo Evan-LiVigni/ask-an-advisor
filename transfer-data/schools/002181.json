@@ -1,0 +1,525 @@
+{
+ "version": 1,
+ "code": "002181",
+ "name": "Massachusetts Maritime Academy",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "EM",
+  "EN",
+  "HU",
+  "MS",
+  "MT",
+  "SM",
+  "SS"
+ ],
+ "courses": [
+  {
+   "code": "EM 1215",
+   "title": "Emergency Policy and Procedur"
+  },
+  {
+   "code": "EM 1411",
+   "title": "Public Safety"
+  },
+  {
+   "code": "EN 1211",
+   "title": "Auxillary Machinery 1"
+  },
+  {
+   "code": "HU 1111",
+   "title": "English Composition"
+  },
+  {
+   "code": "HU 1222",
+   "title": "Analysis and Interpretation o"
+  },
+  {
+   "code": "HU 6012",
+   "title": "Advanced Expository Writing"
+  },
+  {
+   "code": "HU 6062",
+   "title": "Applied Writing"
+  },
+  {
+   "code": "MS 1211",
+   "title": "MS 1211 -"
+  },
+  {
+   "code": "MS 1252",
+   "title": "Earth Science"
+  },
+  {
+   "code": "MS 2221",
+   "title": "General Biology"
+  },
+  {
+   "code": "MS 3221",
+   "title": "Oceanography"
+  },
+  {
+   "code": "MT 1111",
+   "title": "Vessel Familiarization and Sa"
+  },
+  {
+   "code": "SM 1212",
+   "title": "Calculus 1"
+  },
+  {
+   "code": "SM 1232",
+   "title": "Chemistry 2"
+  },
+  {
+   "code": "SS 1211",
+   "title": "Western Civilization"
+  }
+ ],
+ "departmentsRead": {
+  "EM": "2026-12-07",
+  "EN": "2026-12-07",
+  "HU": "2026-12-07",
+  "MS": "2026-12-07",
+  "MT": "2026-12-07",
+  "SM": "2026-12-07",
+  "SS": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "EM",
+   "transferCourses": [
+    "EM 1215"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HLTH 1900",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "HLTH1900 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "EM",
+   "transferCourses": [
+    "EM 1411"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HLTH 1990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "HLTH1990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "EN",
+   "transferCourses": [
+    "EN 1211"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ME 2990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "ME 2990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HU",
+   "transferCourses": [
+    "HU 1111"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2019 to the present",
+    "from": "Fall 2019",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "HU",
+   "transferCourses": [
+    "HU 1222"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 1400",
+     "title": "Intro to Literary Studies",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGL1400 - Intro to Literary Studies"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Writing Intensive"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HU",
+   "transferCourses": [
+    "HU 6012"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 3990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL3990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HU",
+   "transferCourses": [
+    "HU 6062"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGW2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MS",
+   "transferCourses": [
+    "MS 1211"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1101",
+     "title": "Environmental Science",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENVR1101 - Environmental Science"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "MS",
+   "transferCourses": [
+    "MS 1252"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1200",
+     "title": "Dynamic Earth",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENVR1200 - Dynamic Earth"
+    },
+    {
+     "code": "ENVR 1201",
+     "title": "Lab for ENVR 1200",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENVR1201 - Lab for ENVR 1200"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "MS",
+   "transferCourses": [
+    "MS 2221"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1111",
+     "title": "General Biology 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1111 - General Biology 1"
+    },
+    {
+     "code": "BIOL 1112",
+     "title": "Lab for BIOL 1111",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1112 - Lab for BIOL 1111"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "MS",
+   "transferCourses": [
+    "MS 3221"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENVR1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MT",
+   "transferCourses": [
+    "MT 1111"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SM",
+   "transferCourses": [
+    "SM 1212"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "SM",
+   "transferCourses": [
+    "SM 1232"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHEM 1214",
+     "title": "General Chemistry 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHEM1214 - General Chemistry 2"
+    },
+    {
+     "code": "CHEM 1215",
+     "title": "Lab for CHEM 1214",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHEM1215 - Lab for CHEM 1214"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "SS",
+   "transferCourses": [
+    "SS 1211"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "HIST1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  }
+ ]
+}
