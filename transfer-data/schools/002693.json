@@ -1,0 +1,1253 @@
+{
+ "version": 1,
+ "code": "002693",
+ "name": "CUNY John Jay College of Criminal Justice",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "ACC",
+  "ANT",
+  "BIO",
+  "CJBS",
+  "CSCI",
+  "GEN",
+  "HIS",
+  "HON",
+  "ISP",
+  "LAW",
+  "LLS",
+  "MAT",
+  "MHC",
+  "PED",
+  "PHI",
+  "POL",
+  "PSY",
+  "SCI",
+  "SOC",
+  "SPA",
+  "UGR"
+ ],
+ "courses": [
+  {
+   "code": "ACC 265",
+   "title": "Digital Forensics for the Fra"
+  },
+  {
+   "code": "ANT 100",
+   "title": "The Ethnography of Youth and"
+  },
+  {
+   "code": "ANT 208",
+   "title": "Urban Anthropology"
+  },
+  {
+   "code": "BIO 104",
+   "title": "Modern Biology II"
+  },
+  {
+   "code": "CJBS101",
+   "title": "Intro to the American Crimina"
+  },
+  {
+   "code": "CSCI271",
+   "title": "Intro to Computing and Progra"
+  },
+  {
+   "code": "CSCI272",
+   "title": "Object Oriented Programming"
+  },
+  {
+   "code": "CSCI360",
+   "title": "Cryptography and Cryptanalysi"
+  },
+  {
+   "code": "CSCI373",
+   "title": "Advanced Data Structures"
+  },
+  {
+   "code": "CSCI377",
+   "title": "Computer Algorithms"
+  },
+  {
+   "code": "CSCI404",
+   "title": "Cybersecurity Virtual Interns"
+  },
+  {
+   "code": "GEN 101",
+   "title": "Introduction to Gender Studie"
+  },
+  {
+   "code": "HIS 261",
+   "title": "Rev&Soc Change in L.A."
+  },
+  {
+   "code": "HON 201",
+   "title": "Intellectual Foundations I: W"
+  },
+  {
+   "code": "ISP 100",
+   "title": "Justice: Who"
+  },
+  {
+   "code": "ISP 101",
+   "title": "Interdisciplinary Perspective"
+  },
+  {
+   "code": "LAW 206",
+   "title": "The American Judiciary"
+  },
+  {
+   "code": "LLS 261",
+   "title": "Rev&Soc Change in L.A."
+  },
+  {
+   "code": "MAT 106",
+   "title": "Liberal Arts Math"
+  },
+  {
+   "code": "MAT 108",
+   "title": "Social Science Mathematics"
+  },
+  {
+   "code": "MAT 204",
+   "title": "Discrete Structures"
+  },
+  {
+   "code": "MAT 242",
+   "title": "Calculus II"
+  },
+  {
+   "code": "MHC 125",
+   "title": "Macaulay Seminar I: The Arts"
+  },
+  {
+   "code": "MHC 126",
+   "title": "Macaulay Seminar I: The Peopl"
+  },
+  {
+   "code": "MHC 225",
+   "title": "Science and Technology in NYC"
+  },
+  {
+   "code": "MHC 226",
+   "title": "The Future of NYC"
+  },
+  {
+   "code": "PED 110",
+   "title": "Personal and Public Health: S"
+  },
+  {
+   "code": "PHI 216",
+   "title": "Ethics and Information Techno"
+  },
+  {
+   "code": "POL 101",
+   "title": "American Government"
+  },
+  {
+   "code": "PSY 200",
+   "title": "Cognitive Psychology"
+  },
+  {
+   "code": "PSY 221",
+   "title": "Social Psychology"
+  },
+  {
+   "code": "PSY 242",
+   "title": "Psychological Disorders and D"
+  },
+  {
+   "code": "SCI 110",
+   "title": "Origins: From the Big Bang to"
+  },
+  {
+   "code": "SOC 101",
+   "title": "Introductory Sociology"
+  },
+  {
+   "code": "SOC 206",
+   "title": "Sociology of Conflict"
+  },
+  {
+   "code": "SOC 213",
+   "title": "Race and Ethnic Relations"
+  },
+  {
+   "code": "SPA 102",
+   "title": "Introductory Spanish II"
+  },
+  {
+   "code": "UGR 277",
+   "title": "Intro to Experiential Learnin"
+  }
+ ],
+ "departmentsRead": {
+  "ACC": "2026-12-07",
+  "ANT": "2026-12-07",
+  "BIO": "2026-12-07",
+  "CJBS": "2026-12-07",
+  "CSCI": "2026-12-07",
+  "GEN": "2026-12-07",
+  "HIS": "2026-12-07",
+  "HON": "2026-12-07",
+  "ISP": "2026-12-07",
+  "LAW": "2026-12-07",
+  "LLS": "2026-12-07",
+  "MAT": "2026-12-07",
+  "MHC": "2026-12-07",
+  "PED": "2026-12-07",
+  "PHI": "2026-12-07",
+  "POL": "2026-12-07",
+  "PSY": "2026-12-07",
+  "SCI": "2026-12-07",
+  "SOC": "2026-12-07",
+  "SPA": "2026-12-07",
+  "UGR": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "ACC",
+   "transferCourses": [
+    "ACC 265"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CRIM 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "CRIM2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ANT",
+   "transferCourses": [
+    "ANT 100"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ANT",
+   "transferCourses": [
+    "ANT 208"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ANTH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ANTH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BIO",
+   "transferCourses": [
+    "BIO 104"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1113",
+     "title": "General Biology 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1113 - General Biology 2"
+    },
+    {
+     "code": "BIOL 1114",
+     "title": "Lab for BIOL 1113",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1114 - Lab for BIOL 1113"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "CJBS",
+   "transferCourses": [
+    "CJBS101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CRIM 1100",
+     "title": "Intro to Criminal Justice",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CRIM1100 - Intro to Criminal Justice"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "SI"
+   ],
+   "nupathLabels": [
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "CSCI",
+   "transferCourses": [
+    "CSCI271"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 2990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 2990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CSCI",
+   "transferCourses": [
+    "CSCI272"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 2990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 2990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CSCI",
+   "transferCourses": [
+    "CSCI360"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 4770",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 4770 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CSCI",
+   "transferCourses": [
+    "CSCI373"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 3000",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 3000 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CSCI",
+   "transferCourses": [
+    "CSCI377"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 3000",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 3000 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CSCI",
+   "transferCourses": [
+    "CSCI404"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CRIM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "CRIM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "GEN",
+   "transferCourses": [
+    "GEN 101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "WMNS 1103",
+     "title": "Intro Womens/Gender/Sexuality",
+     "elective": false,
+     "noCredit": false,
+     "raw": "WMNS1103 - Intro Womens/Gender/Sexuality"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Humanities 1"
+   ],
+   "nupath": [
+    "DD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "HIS",
+   "transferCourses": [
+    "HIS 261"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "INTL 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "INTL2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HON",
+   "transferCourses": [
+    "HON 201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "INSH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "INSH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ISP",
+   "transferCourses": [
+    "ISP 100"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CRIM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "CRIM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ISP",
+   "transferCourses": [
+    "ISP 101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARTD 2360",
+     "title": "Introduction to Photography",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ARTD2360 - Introduction to Photography"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "LAW",
+   "transferCourses": [
+    "LAW 206"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 3302",
+     "title": "Judicial Process and Behavior",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS3302 - Judicial Process and Behavior"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "LLS",
+   "transferCourses": [
+    "LLS 261"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "INTL 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "INTL2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 106"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1215",
+     "title": "Mathematical Thinking",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1215 - Mathematical Thinking"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "AD",
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 108"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1215",
+     "title": "Mathematical Thinking",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1215 - Mathematical Thinking"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "AD",
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 204"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2310",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2310 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 242"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1342",
+     "title": "Calculus 2 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1342 - Calculus 2 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "MHC",
+   "transferCourses": [
+    "MHC 125"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARTH 1111",
+     "title": "Renaissance-Modern A&D History",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ARTH1111 - Renaissance-Modern A&D History"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Arts 1"
+   ],
+   "nupath": [
+    "IC",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Interpreting Culture",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "MHC",
+   "transferCourses": [
+    "MHC 126"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "INSH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "INSH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MHC",
+   "transferCourses": [
+    "MHC 225"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "EEMB 2400",
+     "title": "Introduction to Evolution",
+     "elective": false,
+     "noCredit": false,
+     "raw": "EEMB2400 - Introduction to Evolution"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "MHC",
+   "transferCourses": [
+    "MHC 226"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "INSH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "INSH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PED",
+   "transferCourses": [
+    "PED 110"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HSCI 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "HSCI1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PHI",
+   "transferCourses": [
+    "PHI 216"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHIL 1145",
+     "title": "Technology and Human Values",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHIL1145 - Technology and Human Values"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [
+    "ER",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Ethical Reasoning",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "POL",
+   "transferCourses": [
+    "POL 101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 1150",
+     "title": "American Government",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS1150 - American Government"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "SI"
+   ],
+   "nupathLabels": [
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "PSY",
+   "transferCourses": [
+    "PSY 200"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 3466",
+     "title": "Cognition",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC3466 - Cognition"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PSY",
+   "transferCourses": [
+    "PSY 221"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 3402",
+     "title": "Social Psychology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC3402 - Social Psychology"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PSY",
+   "transferCourses": [
+    "PSY 242"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CAEP 6242",
+     "title": "Psychopathology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CAEP6242 - Psychopathology"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SCI",
+   "transferCourses": [
+    "SCI 110"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENVR1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SOC",
+   "transferCourses": [
+    "SOC 101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SOCL 1101",
+     "title": "Introduction to Sociology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SOCL1101 - Introduction to Sociology"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "SOC",
+   "transferCourses": [
+    "SOC 206"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SOCL 3241",
+     "title": "Violence and Society",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SOCL3241 - Violence and Society"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "SI"
+   ],
+   "nupathLabels": [
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "SOC",
+   "transferCourses": [
+    "SOC 213"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SOCL 3270",
+     "title": "Race and Ethnic Relations",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SOCL3270 - Race and Ethnic Relations"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "DD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "SPA",
+   "transferCourses": [
+    "SPA 102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SPNS 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "SPNS1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "UGR",
+   "transferCourses": [
+    "UGR 277"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CRIM 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "CRIM2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  }
+ ]
+}

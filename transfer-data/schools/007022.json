@@ -1,0 +1,792 @@
+{
+ "version": 1,
+ "code": "007022",
+ "name": "Lehman College (CUNY)",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "ACC",
+  "ANT",
+  "BIO",
+  "ECO",
+  "ENG",
+  "HIU",
+  "HIW",
+  "LTS",
+  "MAT",
+  "MSH",
+  "PHI",
+  "PSY",
+  "THE",
+  "WST"
+ ],
+ "courses": [
+  {
+   "code": "ACC 272",
+   "title": "Principles of Accounting II"
+  },
+  {
+   "code": "ANT 120",
+   "title": "Human Evolutionary Biology"
+  },
+  {
+   "code": "ANT 212",
+   "title": "Ancient Peoples & Cultures"
+  },
+  {
+   "code": "BIO 173",
+   "title": "Human Biology"
+  },
+  {
+   "code": "ECO 167",
+   "title": "Introduction to Microeconomic"
+  },
+  {
+   "code": "ENG 111",
+   "title": "English Composition I"
+  },
+  {
+   "code": "ENG 121",
+   "title": "ENG 121 -"
+  },
+  {
+   "code": "HIU 323",
+   "title": "Protest in America"
+  },
+  {
+   "code": "HIW 305",
+   "title": "Arab Israeli Conflict"
+  },
+  {
+   "code": "LTS 242",
+   "title": "Latinos in the United States"
+  },
+  {
+   "code": "MAT 126",
+   "title": "Quantitative reasoning"
+  },
+  {
+   "code": "MAT 128",
+   "title": "Foundations of Data Science"
+  },
+  {
+   "code": "MAT 132",
+   "title": "Intro to Statistics"
+  },
+  {
+   "code": "MAT 176",
+   "title": "Calculus II"
+  },
+  {
+   "code": "MSH 114",
+   "title": "Introduction to Music"
+  },
+  {
+   "code": "PHI 171",
+   "title": "Problems of Philosophy"
+  },
+  {
+   "code": "PHI 172",
+   "title": "Contemporary Moral Issues"
+  },
+  {
+   "code": "PHI 175",
+   "title": "Philosophy of Religion"
+  },
+  {
+   "code": "PHI 234",
+   "title": "Philosophy of Law"
+  },
+  {
+   "code": "PSY 166",
+   "title": "General Psychology"
+  },
+  {
+   "code": "THE 241",
+   "title": "The Art of the Theatre"
+  },
+  {
+   "code": "WST 206",
+   "title": "Anthropology of Sex, Gender,"
+  }
+ ],
+ "departmentsRead": {
+  "ACC": "2026-12-07",
+  "ANT": "2026-12-07",
+  "BIO": "2026-12-07",
+  "ECO": "2026-12-07",
+  "ENG": "2026-12-07",
+  "HIU": "2026-12-07",
+  "HIW": "2026-12-07",
+  "LTS": "2026-12-07",
+  "MAT": "2026-12-07",
+  "MSH": "2026-12-07",
+  "PHI": "2026-12-07",
+  "PSY": "2026-12-07",
+  "THE": "2026-12-07",
+  "WST": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "ACC",
+   "transferCourses": [
+    "ACC 272"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ACCT 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ACCT1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ANT",
+   "transferCourses": [
+    "ANT 120"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ANT",
+   "transferCourses": [
+    "ANT 212"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ANTH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ANTH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BIO",
+   "transferCourses": [
+    "BIO 173"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1147",
+     "title": "The Human Organism",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1147 - The Human Organism"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "ECO",
+   "transferCourses": [
+    "ECO 167"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1116",
+     "title": "Principles of Microeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1116 - Principles of Microeconomics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 111"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1110",
+     "title": "Introductory 1st-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1110 - Introductory 1st-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 111",
+    "ENG 121"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 121"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1110",
+     "title": "Introductory 1st-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1110 - Introductory 1st-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HIU",
+   "transferCourses": [
+    "HIU 323"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "HIST1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HIW",
+   "transferCourses": [
+    "HIW 305"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "HIST1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "LTS",
+   "transferCourses": [
+    "LTS 242"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "LACS 1220",
+     "title": "Latino, Latin Am & Carib Std",
+     "elective": false,
+     "noCredit": false,
+     "raw": "LACS1220 - Latino, Latin Am & Carib Std"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "IC",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Interpreting Culture",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 126"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 128"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "DS 3000",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "DS 3000 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 132"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2280",
+     "title": "Statistics and Software",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2280 - Statistics and Software"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 176"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1342",
+     "title": "Calculus 2 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1342 - Calculus 2 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "MSH",
+   "transferCourses": [
+    "MSH 114"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MUSC 1101",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "MUSC1101 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Arts 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PHI",
+   "transferCourses": [
+    "PHI 171"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHIL 1101",
+     "title": "Introduction to Philosophy",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHIL1101 - Introduction to Philosophy"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [
+    "ER",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Ethical Reasoning",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "PHI",
+   "transferCourses": [
+    "PHI 172"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHIL 1102",
+     "title": "Intro Contmporary Moral Issues",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHIL1102 - Intro Contmporary Moral Issues"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2018 to the present",
+    "from": "Fall 2018",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [
+    "ER",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Ethical Reasoning",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "PHI",
+   "transferCourses": [
+    "PHI 175"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHIL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "PHIL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PHI",
+   "transferCourses": [
+    "PHI 234"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHIL 2301",
+     "title": "Phil Problems of Law & Justice",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHIL2301 - Phil Problems of Law & Justice"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [
+    "ER",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Ethical Reasoning",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "PSY",
+   "transferCourses": [
+    "PSY 166"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 1101",
+     "title": "Foundations of Psychology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC1101 - Foundations of Psychology"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "ND",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "THE",
+   "transferCourses": [
+    "THE 241"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "THTR 1101",
+     "title": "Introduction to Theatre",
+     "elective": false,
+     "noCredit": false,
+     "raw": "THTR1101 - Introduction to Theatre"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Arts 1"
+   ],
+   "nupath": [
+    "EI",
+    "IC"
+   ],
+   "nupathLabels": [
+    "Creative Express/Innov",
+    "Interpreting Culture"
+   ]
+  },
+  {
+   "department": "WST",
+   "transferCourses": [
+    "WST 206"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ANTH 2302",
+     "title": "Gender/Sexuality: Cross-Cult",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ANTH2302 - Gender/Sexuality: Cross-Cult"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  }
+ ]
+}

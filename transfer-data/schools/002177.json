@@ -1,0 +1,3980 @@
+{
+ "version": 1,
+ "code": "002177",
+ "name": "Massasoit Community College",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "ACCT",
+  "ANTH",
+  "ARTG",
+  "BIOL",
+  "BLST",
+  "BUSN",
+  "CHEM",
+  "CJUS",
+  "COSC",
+  "CTIM",
+  "DANC",
+  "ECED",
+  "ECON",
+  "ENGL",
+  "ENGT",
+  "ESCI",
+  "FILM",
+  "GOVT",
+  "HIST",
+  "INTR",
+  "JOUR",
+  "MATH",
+  "MDIA",
+  "MLAR",
+  "MLFR",
+  "MLSL",
+  "MLSP",
+  "PHIL",
+  "PHYS",
+  "PSYC",
+  "SOCI",
+  "SPCH",
+  "THET",
+  "TRGE"
+ ],
+ "courses": [
+  {
+   "code": "ACCT106",
+   "title": "Principles of Financial Accou"
+  },
+  {
+   "code": "ACCT107",
+   "title": "Principles of Managerial Acco"
+  },
+  {
+   "code": "ACCT108",
+   "title": "Computer Business Application"
+  },
+  {
+   "code": "ANTH101",
+   "title": "INTRO TO ANTHROPOLOGY"
+  },
+  {
+   "code": "ARTG223",
+   "title": "Watercolor"
+  },
+  {
+   "code": "BIOL101",
+   "title": "BIOL101 -"
+  },
+  {
+   "code": "BIOL119",
+   "title": "Introduction to Evolutionary"
+  },
+  {
+   "code": "BIOL121",
+   "title": "Biological Principles (lab)"
+  },
+  {
+   "code": "BIOL122",
+   "title": "Biology Principles II"
+  },
+  {
+   "code": "BIOL138",
+   "title": "Introduction to Human Nutriti"
+  },
+  {
+   "code": "BIOL140",
+   "title": "Introductory Biology"
+  },
+  {
+   "code": "BIOL142",
+   "title": "Laboratory for Introductory B"
+  },
+  {
+   "code": "BIOL143",
+   "title": "Issues of Environmental Scien"
+  },
+  {
+   "code": "BIOL160",
+   "title": "Human Genetics"
+  },
+  {
+   "code": "BIOL201",
+   "title": "Anatomy and Physiology 1"
+  },
+  {
+   "code": "BIOL202",
+   "title": "Anatomy and Physiology 2"
+  },
+  {
+   "code": "BIOL231",
+   "title": "Microbiology"
+  },
+  {
+   "code": "BLST150",
+   "title": "BLST150 -"
+  },
+  {
+   "code": "BUSN110",
+   "title": "Introduction to Business"
+  },
+  {
+   "code": "BUSN111",
+   "title": "BUSN111 -"
+  },
+  {
+   "code": "BUSN112",
+   "title": "Principles of Management"
+  },
+  {
+   "code": "BUSN201",
+   "title": "Business Law I"
+  },
+  {
+   "code": "BUSN251",
+   "title": "BUSN251 -"
+  },
+  {
+   "code": "CHEM151",
+   "title": "General Chemistry I"
+  },
+  {
+   "code": "CHEM152",
+   "title": "General Chemistry II"
+  },
+  {
+   "code": "CHEM201",
+   "title": "Organic Chemistry I"
+  },
+  {
+   "code": "CHEM202",
+   "title": "Organic Chemistry II and Lab"
+  },
+  {
+   "code": "CJUS316",
+   "title": "Police Community and Society"
+  },
+  {
+   "code": "COSC101",
+   "title": "COSC101 -"
+  },
+  {
+   "code": "COSC129",
+   "title": null
+  },
+  {
+   "code": "COSC130",
+   "title": "Intro Data Sci Programming II"
+  },
+  {
+   "code": "COSC157",
+   "title": null
+  },
+  {
+   "code": "COSC168",
+   "title": null
+  },
+  {
+   "code": "COSC236",
+   "title": null
+  },
+  {
+   "code": "COSC237",
+   "title": null
+  },
+  {
+   "code": "CTIM168",
+   "title": "Advanced Java Programming"
+  },
+  {
+   "code": "CTIM180",
+   "title": "Computer and Information Secu"
+  },
+  {
+   "code": "CTIM236",
+   "title": "Computer Architecture"
+  },
+  {
+   "code": "CTIM237",
+   "title": "Data Structures and Algorithm"
+  },
+  {
+   "code": "CTIM281",
+   "title": "Introduction to Software Desi"
+  },
+  {
+   "code": "CTIM292",
+   "title": "Software Management and Maint"
+  },
+  {
+   "code": "CTIM375",
+   "title": "Computer Programming and Data"
+  },
+  {
+   "code": "DANC305",
+   "title": "Course Title: Contemporary Da"
+  },
+  {
+   "code": "ECED101",
+   "title": "Early Childhood Education"
+  },
+  {
+   "code": "ECED102",
+   "title": "Development in Early Childhoo"
+  },
+  {
+   "code": "ECON201",
+   "title": "Principles of Economics I"
+  },
+  {
+   "code": "ECON202",
+   "title": "Principles of Economics II"
+  },
+  {
+   "code": "ENGL091",
+   "title": "Preparing for College Reading"
+  },
+  {
+   "code": "ENGL099",
+   "title": "Introductory Writing"
+  },
+  {
+   "code": "ENGL101",
+   "title": "English Composition I"
+  },
+  {
+   "code": "ENGL102",
+   "title": "English Composition II"
+  },
+  {
+   "code": "ENGL141",
+   "title": "Women in Literature"
+  },
+  {
+   "code": "ENGL152",
+   "title": "Cross-Cultural Communication"
+  },
+  {
+   "code": "ENGL201",
+   "title": "ENGLISH LITERATURE I"
+  },
+  {
+   "code": "ENGL210",
+   "title": "GLBT Themes in Literature"
+  },
+  {
+   "code": "ENGL211",
+   "title": "World Literature I"
+  },
+  {
+   "code": "ENGL212",
+   "title": "World Literature II"
+  },
+  {
+   "code": "ENGL213",
+   "title": "American Literature to 1865"
+  },
+  {
+   "code": "ENGL214",
+   "title": "Honors American Literature II"
+  },
+  {
+   "code": "ENGL216",
+   "title": "African American Literature"
+  },
+  {
+   "code": "ENGL251",
+   "title": "Honors Seminar: Ethics"
+  },
+  {
+   "code": "ENGT140",
+   "title": "Introduction to Engineering"
+  },
+  {
+   "code": "ENGT270",
+   "title": "Engineering Circuit Theory I"
+  },
+  {
+   "code": "ENGT271",
+   "title": "Engineering Circuit Theory II"
+  },
+  {
+   "code": "ENGT272",
+   "title": "Engineering Materials"
+  },
+  {
+   "code": "ENGT273",
+   "title": "Statics"
+  },
+  {
+   "code": "ENGT274",
+   "title": "Dynamics"
+  },
+  {
+   "code": "ENGT275",
+   "title": "Strength of Materials"
+  },
+  {
+   "code": "ENGT276",
+   "title": "Engineering Thermodynamics"
+  },
+  {
+   "code": "ESCI121",
+   "title": "Geology 1"
+  },
+  {
+   "code": "FILM200",
+   "title": "Film Analysis"
+  },
+  {
+   "code": "FILM201",
+   "title": "Black Images In Film"
+  },
+  {
+   "code": "GOVT105",
+   "title": "American National Government"
+  },
+  {
+   "code": "GOVT301",
+   "title": "State and Local Government"
+  },
+  {
+   "code": "HIST101",
+   "title": "History of Western Civilizati"
+  },
+  {
+   "code": "HIST102",
+   "title": "History of Western Civilizati"
+  },
+  {
+   "code": "HIST103",
+   "title": "United States History I"
+  },
+  {
+   "code": "HIST107",
+   "title": "HIST107 -"
+  },
+  {
+   "code": "HIST108",
+   "title": "World History I"
+  },
+  {
+   "code": "HIST131",
+   "title": "United States Since 1945"
+  },
+  {
+   "code": "INTR110",
+   "title": "Intro to Global Learning"
+  },
+  {
+   "code": "JOUR120",
+   "title": "Journalism Basics for Dig Age"
+  },
+  {
+   "code": "MATH003",
+   "title": "MATH003 -"
+  },
+  {
+   "code": "MATH060",
+   "title": "Mathematical Literacy for Col"
+  },
+  {
+   "code": "MATH115",
+   "title": "Contemporary Mathematics"
+  },
+  {
+   "code": "MATH158",
+   "title": "Introduction To Statistics"
+  },
+  {
+   "code": "MATH203",
+   "title": "College Algebra"
+  },
+  {
+   "code": "MATH217",
+   "title": "Precalculus"
+  },
+  {
+   "code": "MATH218",
+   "title": "Discrete Math"
+  },
+  {
+   "code": "MATH221",
+   "title": "Calculus I"
+  },
+  {
+   "code": "MATH222",
+   "title": "Calculus II"
+  },
+  {
+   "code": "MATH223",
+   "title": "Calculus III"
+  },
+  {
+   "code": "MATH230",
+   "title": "Differential Equations"
+  },
+  {
+   "code": "MDIA111",
+   "title": "Intro to Mass Communication"
+  },
+  {
+   "code": "MDIA112",
+   "title": "TV I (TV Production)"
+  },
+  {
+   "code": "MDIA116",
+   "title": "Digital Video Editing"
+  },
+  {
+   "code": "MLAR101",
+   "title": "Beginning Arabic Language I"
+  },
+  {
+   "code": "MLFR101",
+   "title": "Beginning French I"
+  },
+  {
+   "code": "MLSL102",
+   "title": "MLSL102 Beginning American S"
+  },
+  {
+   "code": "MLSP101",
+   "title": "Beginning Spanish I"
+  },
+  {
+   "code": "MLSP102",
+   "title": "Beginning Spanish II"
+  },
+  {
+   "code": "PHIL101",
+   "title": "Introduction to Philosophy"
+  },
+  {
+   "code": "PHIL102",
+   "title": "Intro to Logic"
+  },
+  {
+   "code": "PHIL201",
+   "title": "Ethical Dilemmas"
+  },
+  {
+   "code": "PHYS161",
+   "title": "General Physics I"
+  },
+  {
+   "code": "PHYS162",
+   "title": "General Physics II"
+  },
+  {
+   "code": "PSYC101",
+   "title": "General Psychology"
+  },
+  {
+   "code": "PSYC205",
+   "title": "Human Growth & Development"
+  },
+  {
+   "code": "PSYC206",
+   "title": "Psychology of Learning"
+  },
+  {
+   "code": "PSYC209",
+   "title": "Social Psychology"
+  },
+  {
+   "code": "PSYC220",
+   "title": "Statistics for Psychology and"
+  },
+  {
+   "code": "SOCI104",
+   "title": "Principles of Sociology"
+  },
+  {
+   "code": "SOCI203",
+   "title": "SOCI203 -"
+  },
+  {
+   "code": "SOCI204",
+   "title": "Sociology of Deviance"
+  },
+  {
+   "code": "SOCI232",
+   "title": "Sociology of Race and Ethnici"
+  },
+  {
+   "code": "SPCH102",
+   "title": "Speech Communications"
+  },
+  {
+   "code": "SPCH105",
+   "title": "Speech Communication"
+  },
+  {
+   "code": "SPCH108",
+   "title": "Interpersonal Communication"
+  },
+  {
+   "code": "SPCH121",
+   "title": "Argumentation & Debate"
+  },
+  {
+   "code": "THET204",
+   "title": "Movement for Acting"
+  },
+  {
+   "code": "TRGE101",
+   "title": "Destination Geography"
+  }
+ ],
+ "departmentsRead": {
+  "ACCT": "2026-12-07",
+  "ANTH": "2026-12-07",
+  "ARTG": "2026-12-07",
+  "BIOL": "2026-12-07",
+  "BLST": "2026-12-07",
+  "BUSN": "2026-12-07",
+  "CHEM": "2026-12-07",
+  "CJUS": "2026-12-07",
+  "COSC": "2026-12-07",
+  "CTIM": "2026-12-07",
+  "DANC": "2026-12-07",
+  "ECED": "2026-12-07",
+  "ECON": "2026-12-07",
+  "ENGL": "2026-12-07",
+  "ENGT": "2026-12-07",
+  "ESCI": "2026-12-07",
+  "FILM": "2026-12-07",
+  "GOVT": "2026-12-07",
+  "HIST": "2026-12-07",
+  "INTR": "2026-12-07",
+  "JOUR": "2026-12-07",
+  "MATH": "2026-12-07",
+  "MDIA": "2026-12-07",
+  "MLAR": "2026-12-07",
+  "MLFR": "2026-12-07",
+  "MLSL": "2026-12-07",
+  "MLSP": "2026-12-07",
+  "PHIL": "2026-12-07",
+  "PHYS": "2026-12-07",
+  "PSYC": "2026-12-07",
+  "SOCI": "2026-12-07",
+  "SPCH": "2026-12-07",
+  "THET": "2026-12-07",
+  "TRGE": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "ACCT",
+   "transferCourses": [
+    "ACCT106"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ACCT 1201",
+     "title": "Financl Accounting & Reporting",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ACCT1201 - Financl Accounting & Reporting"
+    }
+   ],
+   "effective": {
+    "raw": "Winter 2025 to the present",
+    "from": "Winter 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ACCT",
+   "transferCourses": [
+    "ACCT107"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ACCT 2301",
+     "title": "Managerial Accounting",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ACCT2301 - Managerial Accounting"
+    }
+   ],
+   "effective": {
+    "raw": "Winter 2025 to the present",
+    "from": "Winter 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ACCT",
+   "transferCourses": [
+    "ACCT108"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MISM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MISM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ANTH",
+   "transferCourses": [
+    "ANTH101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ANTH 1101",
+     "title": "Peoples and Cultures",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ANTH1101 - Peoples and Cultures"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "IC"
+   ],
+   "nupathLabels": [
+    "Interpreting Culture"
+   ]
+  },
+  {
+   "department": "ARTG",
+   "transferCourses": [
+    "ARTG223"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARTE 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ARTE2990 - Elective"
+    },
+    {
+     "code": "ARTS 2340",
+     "title": "Painting Basics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ARTS2340 - Painting Basics"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "EI"
+   ],
+   "nupathLabels": [
+    "Creative Express/Innov"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "BIOL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL119"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "EEMB 2400",
+     "title": "Introduction to Evolution",
+     "elective": false,
+     "noCredit": false,
+     "raw": "EEMB2400 - Introduction to Evolution"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2018 to the present",
+    "from": "Fall 2018",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL121"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1111",
+     "title": "General Biology 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1111 - General Biology 1"
+    },
+    {
+     "code": "BIOL 1112",
+     "title": "Lab for BIOL 1111",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1112 - Lab for BIOL 1111"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL122"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1113",
+     "title": "General Biology 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1113 - General Biology 2"
+    },
+    {
+     "code": "BIOL 1114",
+     "title": "Lab for BIOL 1113",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1114 - Lab for BIOL 1113"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL138"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HSCI 1105",
+     "title": "Human Nutrition",
+     "elective": false,
+     "noCredit": false,
+     "raw": "HSCI1105 - Human Nutrition"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL140"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1143",
+     "title": "Biology and Society",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1143 - Biology and Society"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL142"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL143"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1101",
+     "title": "Environmental Science",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENVR1101 - Environmental Science"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2016 to the present",
+    "from": "Summer Full 2016",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL160"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1149",
+     "title": "Biology of Human Reproduction",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1149 - Biology of Human Reproduction"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 2217",
+     "title": "Integrated Anat & Physiol 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL2217 - Integrated Anat & Physiol 1"
+    },
+    {
+     "code": "BIOL 2218",
+     "title": "Lab for BIOL 2217",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL2218 - Lab for BIOL 2217"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL202"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 2219",
+     "title": "Integrated Anat & Physiol 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL2219 - Integrated Anat & Physiol 2"
+    },
+    {
+     "code": "BIOL 2220",
+     "title": "Lab for BIOL 2219",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL2220 - Lab for BIOL 2219"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL231"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 2221",
+     "title": "Foundations of Microbiology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL2221 - Foundations of Microbiology"
+    },
+    {
+     "code": "BIOL 2222",
+     "title": "Lab for BIOL 2221",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL2222 - Lab for BIOL 2221"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BLST",
+   "transferCourses": [
+    "BLST150"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "AFCS 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "AFCS1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BUSN",
+   "transferCourses": [
+    "BUSN110"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BUSN 1101",
+     "title": "Introduction to Business",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BUSN1101 - Introduction to Business"
+    }
+   ],
+   "effective": {
+    "raw": "Winter 2025 to the present",
+    "from": "Winter 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BUSN",
+   "transferCourses": [
+    "BUSN111"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FINA 1209",
+     "title": "Personal Finance",
+     "elective": false,
+     "noCredit": false,
+     "raw": "FINA1209 - Personal Finance"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BUSN",
+   "transferCourses": [
+    "BUSN112"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MGMT 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MGMT1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BUSN",
+   "transferCourses": [
+    "BUSN201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "LPSC 1101",
+     "title": "Introduction to Law",
+     "elective": false,
+     "noCredit": false,
+     "raw": "LPSC1101 - Introduction to Law"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BUSN",
+   "transferCourses": [
+    "BUSN251"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENTR 1201",
+     "title": "The Entrepreneurial Universe",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENTR1201 - The Entrepreneurial Universe"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CHEM",
+   "transferCourses": [
+    "CHEM151"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHEM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "CHEM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CHEM",
+   "transferCourses": [
+    "CHEM151",
+    "CHEM152"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHEM 1151",
+     "title": "General Chem for Engineers",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHEM1151 - General Chem for Engineers"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "CHEM",
+   "transferCourses": [
+    "CHEM201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHEM 2311",
+     "title": "Organic Chemistry1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHEM2311 - Organic Chemistry1"
+    },
+    {
+     "code": "CHEM 2312",
+     "title": "Lab for CHEM 2311",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHEM2312 - Lab for CHEM 2311"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2014 to the present",
+    "from": "Fall 2014",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CHEM",
+   "transferCourses": [
+    "CHEM202"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHEM 2313",
+     "title": "Organic Chemistry 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHEM2313 - Organic Chemistry 2"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CJUS",
+   "transferCourses": [
+    "CJUS316"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CRIM 2350",
+     "title": "Policing a Democratic Society",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CRIM2350 - Policing a Democratic Society"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "COSC",
+   "transferCourses": [
+    "COSC101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 1100",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 1100 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "COSC",
+   "transferCourses": [
+    "COSC129"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 2000",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 2000 -"
+    },
+    {
+     "code": "CS 2001",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 2001 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "COSC",
+   "transferCourses": [
+    "COSC130"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 2100",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 2100 -"
+    },
+    {
+     "code": "CS 2101",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 2101 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "COSC",
+   "transferCourses": [
+    "COSC157"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 2000",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 2000 -"
+    },
+    {
+     "code": "CS 2001",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 2001 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "COSC",
+   "transferCourses": [
+    "COSC168"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 2000",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 2000 -"
+    },
+    {
+     "code": "CS 2001",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 2001 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "COSC",
+   "transferCourses": [
+    "COSC236"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 3990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 3990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "COSC",
+   "transferCourses": [
+    "COSC237"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 3000",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 3000 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CTIM",
+   "transferCourses": [
+    "CTIM168"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 2990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 2990 -"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CTIM",
+   "transferCourses": [
+    "CTIM180"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 1990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 1990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CTIM",
+   "transferCourses": [
+    "CTIM236"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 3990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 3990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CTIM",
+   "transferCourses": [
+    "CTIM237"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 2990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 2990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CTIM",
+   "transferCourses": [
+    "CTIM281"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "DS 2990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "DS 2990 -"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CTIM",
+   "transferCourses": [
+    "CTIM292"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CTIM",
+   "transferCourses": [
+    "CTIM375"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 2990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 2990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "DANC",
+   "transferCourses": [
+    "DANC305"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ECED",
+   "transferCourses": [
+    "ECED101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "EDUC 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "EDUC1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ECED",
+   "transferCourses": [
+    "ECED102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "EDUC 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "EDUC1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1115",
+     "title": "Principles of Macroeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1115 - Principles of Macroeconomics"
+    }
+   ],
+   "effective": {
+    "raw": "Winter 2025 to the present",
+    "from": "Winter 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON202"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1116",
+     "title": "Principles of Microeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1116 - Principles of Microeconomics"
+    }
+   ],
+   "effective": {
+    "raw": "Winter 2025 to the present",
+    "from": "Winter 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL091"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGW1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL099"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL101",
+    "ENGL102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1110",
+     "title": "Introductory 1st-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1110 - Introductory 1st-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1110",
+     "title": "Introductory 1st-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1110 - Introductory 1st-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL141"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL152"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "COMM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "COMM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 1500",
+     "title": "British Lit to 1800",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGL1500 - British Lit to 1800"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [
+    "IC"
+   ],
+   "nupathLabels": [
+    "Interpreting Culture"
+   ]
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL210"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL211"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 3990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL3990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL212"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL213"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL214"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 3990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL3990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL216"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL251"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGW1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGT",
+   "transferCourses": [
+    "ENGT140"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGT",
+   "transferCourses": [
+    "ENGT270"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGT",
+   "transferCourses": [
+    "ENGT271"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGT",
+   "transferCourses": [
+    "ENGT272"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ME 2340",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "ME 2340 -"
+    },
+    {
+     "code": "ME 2341",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "ME 2341 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGT",
+   "transferCourses": [
+    "ENGT273"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ME 2350",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "ME 2350 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGT",
+   "transferCourses": [
+    "ENGT274"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ME 3455",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "ME 3455 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGT",
+   "transferCourses": [
+    "ENGT275"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ME 2355",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "ME 2355 -"
+    },
+    {
+     "code": "ME 2356",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "ME 2356 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGT",
+   "transferCourses": [
+    "ENGT276"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ME 2380",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "ME 2380 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ESCI",
+   "transferCourses": [
+    "ESCI121"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1200",
+     "title": "Dynamic Earth",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENVR1200 - Dynamic Earth"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2015 to the present",
+    "from": "Spring 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "FILM",
+   "transferCourses": [
+    "FILM200"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MSCR 1100",
+     "title": "Film 101",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MSCR1100 - Film 101"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Arts 1"
+   ],
+   "nupath": [
+    "DD"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity"
+   ]
+  },
+  {
+   "department": "FILM",
+   "transferCourses": [
+    "FILM201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MSCR 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MSCR1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "GOVT",
+   "transferCourses": [
+    "GOVT105"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 1150",
+     "title": "American Government",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS1150 - American Government"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "SI"
+   ],
+   "nupathLabels": [
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "GOVT",
+   "transferCourses": [
+    "GOVT301"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 2350",
+     "title": "State & Local Politics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS2350 - State & Local Politics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HIST",
+   "transferCourses": [
+    "HIST101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HIST",
+   "transferCourses": [
+    "HIST102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HIST",
+   "transferCourses": [
+    "HIST103"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HIST",
+   "transferCourses": [
+    "HIST107"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HIST",
+   "transferCourses": [
+    "HIST108"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HIST",
+   "transferCourses": [
+    "HIST131"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "INTR",
+   "transferCourses": [
+    "INTR110"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "INTL 1101",
+     "title": "Globalization & Int Affairs",
+     "elective": false,
+     "noCredit": false,
+     "raw": "INTL1101 - Globalization & Int Affairs"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "SI"
+   ],
+   "nupathLabels": [
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "JOUR",
+   "transferCourses": [
+    "JOUR120"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "JRNL 1101",
+     "title": "Jrnl 1: Fundamentls Reporting",
+     "elective": false,
+     "noCredit": false,
+     "raw": "JRNL1101 - Jrnl 1: Fundamentls Reporting"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "EI",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Creative Express/Innov",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH003"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MATH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH060"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MATH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH115"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1215",
+     "title": "Mathematical Thinking",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1215 - Mathematical Thinking"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "AD",
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH158"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2280",
+     "title": "Statistics and Software",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2280 - Statistics and Software"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH203"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MATH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH217"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1120",
+     "title": "Precalculus",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1120 - Precalculus"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH218"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 1800",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "CS 1800 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH221"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH222"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1342",
+     "title": "Calculus 2 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1342 - Calculus 2 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH223"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2321",
+     "title": "Calculus 3 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2321 - Calculus 3 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH230"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MATH2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MDIA",
+   "transferCourses": [
+    "MDIA111"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MSCR 1220",
+     "title": "Media, Culture, and Society",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MSCR1220 - Media, Culture, and Society"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Arts 1"
+   ],
+   "nupath": [
+    "IC",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Interpreting Culture",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "MDIA",
+   "transferCourses": [
+    "MDIA112"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "COMM 2655",
+     "title": "Television Studio Production",
+     "elective": false,
+     "noCredit": false,
+     "raw": "COMM2655 - Television Studio Production"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "EI"
+   ],
+   "nupathLabels": [
+    "Creative Express/Innov"
+   ]
+  },
+  {
+   "department": "MDIA",
+   "transferCourses": [
+    "MDIA116"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "COMM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "COMM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MLAR",
+   "transferCourses": [
+    "MLAR101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "LANG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "LANG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MLFR",
+   "transferCourses": [
+    "MLFR101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FRNH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FRNH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MLSL",
+   "transferCourses": [
+    "MLSL102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "AMSL 1102",
+     "title": "Elementary ASL 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "AMSL1102 - Elementary ASL 2"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MLSP",
+   "transferCourses": [
+    "MLSP101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "LANG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "LANG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Winter 2025 to the present",
+    "from": "Winter 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MLSP",
+   "transferCourses": [
+    "MLSP102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SPNS 1101",
+     "title": "Elementary Spanish 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SPNS1101 - Elementary Spanish 1"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PHIL",
+   "transferCourses": [
+    "PHIL101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHIL 1101",
+     "title": "Introduction to Philosophy",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHIL1101 - Introduction to Philosophy"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [
+    "ER",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Ethical Reasoning",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "PHIL",
+   "transferCourses": [
+    "PHIL102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHIL 1115",
+     "title": "Introduction to Logic",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHIL1115 - Introduction to Logic"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [
+    "AD",
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "PHIL",
+   "transferCourses": [
+    "PHIL201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHIL 1102",
+     "title": "Intro Contmporary Moral Issues",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHIL1102 - Intro Contmporary Moral Issues"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [
+    "ER",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Ethical Reasoning",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "PHYS",
+   "transferCourses": [
+    "PHYS161"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHYS 1151",
+     "title": "Physics for Engineering 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1151 - Physics for Engineering 1"
+    },
+    {
+     "code": "PHYS 1152",
+     "title": "Lab for PHYS 1151",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1152 - Lab for PHYS 1151"
+    },
+    {
+     "code": "PHYS 1153",
+     "title": "Interact Learn for PHYS 1151",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1153 - Interact Learn for PHYS 1151"
+    }
+   ],
+   "effective": {
+    "raw": "Winter 2025 to the present",
+    "from": "Winter 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "PHYS",
+   "transferCourses": [
+    "PHYS162"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHYS 1155",
+     "title": "Physics for Engineering 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1155 - Physics for Engineering 2"
+    },
+    {
+     "code": "PHYS 1157",
+     "title": "Interact Learn for PHYS 1155",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1157 - Interact Learn for PHYS 1155"
+    }
+   ],
+   "effective": {
+    "raw": "Winter 2025 to the present",
+    "from": "Winter 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "PSYC",
+   "transferCourses": [
+    "PSYC101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 1101",
+     "title": "Foundations of Psychology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC1101 - Foundations of Psychology"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "ND",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "PSYC",
+   "transferCourses": [
+    "PSYC205"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 3404",
+     "title": "Developmental Psychology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC3404 - Developmental Psychology"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2017 to the present",
+    "from": "Fall 2017",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PSYC",
+   "transferCourses": [
+    "PSYC206"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "PSYC1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PSYC",
+   "transferCourses": [
+    "PSYC209"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 3402",
+     "title": "Social Psychology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC3402 - Social Psychology"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PSYC",
+   "transferCourses": [
+    "PSYC220"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 2320",
+     "title": "Stats in Psychological Resrch",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC2320 - Stats in Psychological Resrch"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "SOCI",
+   "transferCourses": [
+    "SOCI104"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SOCL 1101",
+     "title": "Introduction to Sociology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SOCL1101 - Introduction to Sociology"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "SOCI",
+   "transferCourses": [
+    "SOCI203"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SOCL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "SOCL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SOCI",
+   "transferCourses": [
+    "SOCI204"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SOCL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "SOCL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SOCI",
+   "transferCourses": [
+    "SOCI232"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SOCL 2270",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "SOCL2270 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures"
+   ],
+   "nupath": [
+    "DD"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity"
+   ]
+  },
+  {
+   "department": "SPCH",
+   "transferCourses": [
+    "SPCH102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "COMM 1112",
+     "title": "Public Speaking",
+     "elective": false,
+     "noCredit": false,
+     "raw": "COMM1112 - Public Speaking"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "EI"
+   ],
+   "nupathLabels": [
+    "Creative Express/Innov"
+   ]
+  },
+  {
+   "department": "SPCH",
+   "transferCourses": [
+    "SPCH105"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "COMM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "COMM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2021 to the present",
+    "from": "Fall 2021",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SPCH",
+   "transferCourses": [
+    "SPCH108"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "COMM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "COMM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SPCH",
+   "transferCourses": [
+    "SPCH121"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "COMM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "COMM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "THET",
+   "transferCourses": [
+    "THET204"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "THTR 1260",
+     "title": "Movement for the Actor",
+     "elective": false,
+     "noCredit": false,
+     "raw": "THTR1260 - Movement for the Actor"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "TRGE",
+   "transferCourses": [
+    "TRGE101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENVR1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  }
+ ]
+}

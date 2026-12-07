@@ -1,0 +1,947 @@
+{
+ "version": 1,
+ "code": "002187",
+ "name": "Massachusetts College of Liberal Arts",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "ACCT",
+  "BADM",
+  "BUSI",
+  "CCST",
+  "ECON",
+  "ENGL",
+  "MATH",
+  "POSC",
+  "SMGT",
+  "TRVL"
+ ],
+ "courses": [
+  {
+   "code": "ACCT 211",
+   "title": "ACCT 211 -"
+  },
+  {
+   "code": "ACCT 212",
+   "title": "ACCT 212 -"
+  },
+  {
+   "code": "BADM 100",
+   "title": "Explorations in Buiness"
+  },
+  {
+   "code": "BADM 110",
+   "title": "Information Technology for Bu"
+  },
+  {
+   "code": "BADM 201",
+   "title": "Business Law I"
+  },
+  {
+   "code": "BADM 206",
+   "title": "Math Methods for Business and"
+  },
+  {
+   "code": "BADM 270",
+   "title": "Marketing"
+  },
+  {
+   "code": "BADM 342",
+   "title": "Legal and Social Environment"
+  },
+  {
+   "code": "BADM 390",
+   "title": "Managing Workplace Diversity"
+  },
+  {
+   "code": "BUSI 223",
+   "title": "BUSI 223 -"
+  },
+  {
+   "code": "BUSI 230",
+   "title": "BUSI 230 -"
+  },
+  {
+   "code": "CCST-111",
+   "title": "SEMINAR IN ALASKA: ENVIRONMEN"
+  },
+  {
+   "code": "ECON 141",
+   "title": "Macroeconomics"
+  },
+  {
+   "code": "ECON 142",
+   "title": "Microeconomics"
+  },
+  {
+   "code": "ECON 315",
+   "title": "Environmental Economics"
+  },
+  {
+   "code": "ECON 316",
+   "title": "Statistics for Business and E"
+  },
+  {
+   "code": "ECON 340",
+   "title": "Money, Banking, and Global Fi"
+  },
+  {
+   "code": "ECON 350",
+   "title": "Global Business and Economic"
+  },
+  {
+   "code": "ECON 377",
+   "title": "Economics of Culture & Touris"
+  },
+  {
+   "code": "ENGL 150",
+   "title": "College Writing 2"
+  },
+  {
+   "code": "MATH 232",
+   "title": "Introduction to Statistics"
+  },
+  {
+   "code": "POSC 201",
+   "title": "US Government"
+  },
+  {
+   "code": "POSC 202",
+   "title": "INTRODUCTION TO COMPARATIVE G"
+  },
+  {
+   "code": "POSC 210",
+   "title": "Political Science Research &"
+  },
+  {
+   "code": "POSC 308",
+   "title": "Women and Politics"
+  },
+  {
+   "code": "POSC 415",
+   "title": "US FOREIGN POLICY"
+  },
+  {
+   "code": "SMGT 200",
+   "title": "SMGT 200 -"
+  },
+  {
+   "code": "SMGT 201",
+   "title": "SMGT 201 -"
+  },
+  {
+   "code": "TRVL 300",
+   "title": "PERU TRAVEL COURSE"
+  }
+ ],
+ "departmentsRead": {
+  "ACCT": "2026-12-07",
+  "BADM": "2026-12-07",
+  "BUSI": "2026-12-07",
+  "CCST": "2026-12-07",
+  "ECON": "2026-12-07",
+  "ENGL": "2026-12-07",
+  "MATH": "2026-12-07",
+  "POSC": "2026-12-07",
+  "SMGT": "2026-12-07",
+  "TRVL": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "ACCT",
+   "transferCourses": [
+    "ACCT 211"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ACCT 1201",
+     "title": "Financl Accounting & Reporting",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ACCT1201 - Financl Accounting & Reporting"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ACCT",
+   "transferCourses": [
+    "ACCT 212"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ACCT 2301",
+     "title": "Managerial Accounting",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ACCT2301 - Managerial Accounting"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BADM",
+   "transferCourses": [
+    "BADM 100"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BUSN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "BUSN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BADM",
+   "transferCourses": [
+    "BADM 110"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BADM",
+   "transferCourses": [
+    "BADM 201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BUSN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "BUSN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BADM",
+   "transferCourses": [
+    "BADM 206"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1231",
+     "title": "Calculus for Business/Econ",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1231 - Calculus for Business/Econ"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "BADM",
+   "transferCourses": [
+    "BADM 270"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MKTG 2201",
+     "title": "Introduction to Marketing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MKTG2201 - Introduction to Marketing"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BADM",
+   "transferCourses": [
+    "BADM 342"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BUSN 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "BUSN2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BADM",
+   "transferCourses": [
+    "BADM 390"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MGMT 3350",
+     "title": "Managing a Diverse Workforce",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MGMT3350 - Managing a Diverse Workforce"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BUSI",
+   "transferCourses": [
+    "BUSI 223"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FINA 1209",
+     "title": "Personal Finance",
+     "elective": false,
+     "noCredit": false,
+     "raw": "FINA1209 - Personal Finance"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BUSI",
+   "transferCourses": [
+    "BUSI 230"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MGSC 2301",
+     "title": "Business Statistics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MGSC2301 - Business Statistics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "CCST",
+   "transferCourses": [
+    "CCST-111"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1101",
+     "title": "Environmental Science",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENVR1101 - Environmental Science"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON 141"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1115",
+     "title": "Principles of Macroeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1115 - Principles of Macroeconomics"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON 142"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1116",
+     "title": "Principles of Microeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1116 - Principles of Microeconomics"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON 315"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 3423",
+     "title": "Environmental Economics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON3423 - Environmental Economics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON 316"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2280",
+     "title": "Statistics and Software",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2280 - Statistics and Software"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON 340"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 3442",
+     "title": "Money and Banking",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON3442 - Money and Banking"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON 350"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ECON1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON 377"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ECON1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL 150"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH 232"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2280",
+     "title": "Statistics and Software",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2280 - Statistics and Software"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "POSC",
+   "transferCourses": [
+    "POSC 201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 1150",
+     "title": "American Government",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS1150 - American Government"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "SI"
+   ],
+   "nupathLabels": [
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "POSC",
+   "transferCourses": [
+    "POSC 202"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 1155",
+     "title": "Comparative Politics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS1155 - Comparative Politics"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Social Sciences 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "POSC",
+   "transferCourses": [
+    "POSC 210"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 2399",
+     "title": "Research Methods",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS2399 - Research Methods"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Writing Intensive"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "POSC",
+   "transferCourses": [
+    "POSC 308"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "WMNS 2480",
+     "title": "Women and World Politics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "WMNS2480 - Women and World Politics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "DD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "POSC",
+   "transferCourses": [
+    "POSC 415"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 3425",
+     "title": "U.S. Foreign Policy",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS3425 - U.S. Foreign Policy"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SMGT",
+   "transferCourses": [
+    "SMGT 200"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BUSN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "BUSN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SMGT",
+   "transferCourses": [
+    "SMGT 201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "HIST1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "TRVL",
+   "transferCourses": [
+    "TRVL 300"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CLTR 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "CLTR2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "version": 1,
+ "code": "E02688",
+ "name": "CUNY School of Professional Studies",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "ECO",
+  "FIN"
+ ],
+ "courses": [
+  {
+   "code": "ECO  202",
+   "title": "Macroeconomics"
+  },
+  {
+   "code": "FIN  180",
+   "title": "Consumer and Personal Finance"
+  }
+ ],
+ "departmentsRead": {
+  "ECO": "2026-12-07",
+  "FIN": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "ECO",
+   "transferCourses": [
+    "ECO 202"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1115",
+     "title": "Principles of Macroeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1115 - Principles of Macroeconomics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "FIN",
+   "transferCourses": [
+    "FIN 180"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FINA 1209",
+     "title": "Personal Finance",
+     "elective": false,
+     "noCredit": false,
+     "raw": "FINA1209 - Personal Finance"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  }
+ ]
+}

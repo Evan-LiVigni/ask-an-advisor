@@ -1,0 +1,599 @@
+{
+ "version": 1,
+ "code": "F00000",
+ "name": "International Baccalaureate (admitted FL2025 & SP2026)",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "FORLANG",
+  "IB"
+ ],
+ "courses": [
+  {
+   "code": "AFRICAN AMER ST",
+   "title": "AFRICAN AMER ST -"
+  },
+  {
+   "code": "AMHARICALITE",
+   "title": "AMHARIC A: Literature"
+  },
+  {
+   "code": "ARABIC AB",
+   "title": "ARABIC AB."
+  },
+  {
+   "code": "ARABIC B#",
+   "title": "ARABIC B# -"
+  },
+  {
+   "code": "ARABICALALI",
+   "title": "ARABIC A: Lang and Literature"
+  },
+  {
+   "code": "ARABICALITE",
+   "title": "ARABIC A: Literature"
+  },
+  {
+   "code": "ASTRONOMY",
+   "title": "ASTRONOMY -"
+  },
+  {
+   "code": "AZERBAIALIT",
+   "title": "Azerbai A: Literature"
+  },
+  {
+   "code": "BENGALIALITE",
+   "title": "BENGALI A: Literature"
+  },
+  {
+   "code": "BIOLOGY",
+   "title": "BIOLOGY -"
+  },
+  {
+   "code": "BURMESEALIT",
+   "title": "Burmese A: Literature"
+  },
+  {
+   "code": "BURMESEALITE",
+   "title": "Burmese A: Literature"
+  },
+  {
+   "code": "BUS.& MAN.",
+   "title": "BUS.& MAN. -"
+  },
+  {
+   "code": "BUS.&MAN.",
+   "title": "BUS.&MAN. -"
+  },
+  {
+   "code": "CHEMISTRY",
+   "title": "Chemistry"
+  },
+  {
+   "code": "CHINESE B#",
+   "title": "CHINESE B# -"
+  },
+  {
+   "code": "CHINESEALALI",
+   "title": "CHINESE A: Language and Liter"
+  },
+  {
+   "code": "CHINESEALITE",
+   "title": "CHINESE A: Literature"
+  },
+  {
+   "code": "CHINESEALITERAT",
+   "title": "CHINESE A: Literature"
+  },
+  {
+   "code": "COMPUTER SC.",
+   "title": "Computer Science"
+  },
+  {
+   "code": "CZECHALITE",
+   "title": "CZECH A: Literature"
+  },
+  {
+   "code": "DANCE",
+   "title": "Dance"
+  },
+  {
+   "code": "DANISHALITE",
+   "title": "DANISH A: Literature"
+  },
+  {
+   "code": "DESIGN TECH",
+   "title": "DESIGN TECH -"
+  },
+  {
+   "code": "DESIGN TECH.",
+   "title": "Design Technology"
+  },
+  {
+   "code": "DIGITAL.SOC.",
+   "title": "DIGITAL SOCIETY"
+  },
+  {
+   "code": "DUTCH B#",
+   "title": "Dutch B"
+  },
+  {
+   "code": "DUTCHALALI",
+   "title": "DUTCH A: Lang and Literature"
+  },
+  {
+   "code": "DUTCHALITE",
+   "title": "DUTCH A: Literature"
+  },
+  {
+   "code": "ECONOMICS",
+   "title": "Individuals and societies: Economics�higher level"
+  },
+  {
+   "code": "ENGLISH A#",
+   "title": "ENGLISH A# -"
+  },
+  {
+   "code": "ENGLISH A1#",
+   "title": "ENGLISH A1# -"
+  },
+  {
+   "code": "ENGLISH B",
+   "title": "ENGLISH B -"
+  },
+  {
+   "code": "ENGLISH#",
+   "title": "English- Language B, Higher L"
+  },
+  {
+   "code": "ENGLISHALANGLIT",
+   "title": "ENGLISH A:Lang and Literature"
+  },
+  {
+   "code": "ENGLISHALITERAT",
+   "title": "ENGLISH A: Literature"
+  },
+  {
+   "code": "ENV. AND SOC.",
+   "title": "Environmental Systems and Societies"
+  },
+  {
+   "code": "ENV.AND SOC.",
+   "title": "ENV.AND SOC. -"
+  },
+  {
+   "code": "ENVIRON.SYST.",
+   "title": "Environmental Systems & Socie"
+  },
+  {
+   "code": "FILIPINOALITE",
+   "title": "FILIPINO A: Literature"
+  },
+  {
+   "code": "FILM",
+   "title": "IB Film"
+  },
+  {
+   "code": "FINNISHALITE",
+   "title": "FINNISH A: Literature"
+  },
+  {
+   "code": "FRENCH AB",
+   "title": null
+  },
+  {
+   "code": "FRENCH B#",
+   "title": "FRENCH B# -"
+  },
+  {
+   "code": "FRENCHALALI",
+   "title": "FRENCH A: Lang and Literature"
+  },
+  {
+   "code": "FRENCHALITE",
+   "title": "FRENCH A: Literature"
+  },
+  {
+   "code": "FURTH.MATHS",
+   "title": "FURTH.MATHS -"
+  },
+  {
+   "code": "FURTHER MATH",
+   "title": "FURTHER MATH -"
+  },
+  {
+   "code": "GEOGRAPHY",
+   "title": "Geography"
+  },
+  {
+   "code": "GERMAN B#",
+   "title": "GERMAN B# -"
+  },
+  {
+   "code": "GERMANALALI",
+   "title": "GERMAN A: Lang and Literature"
+  },
+  {
+   "code": "GERMANALITE",
+   "title": "GERMAN A: Literature"
+  },
+  {
+   "code": "GLOBAL POLITICS",
+   "title": "Global Politics"
+  },
+  {
+   "code": "HINDI B#",
+   "title": "Hindi B Higher Level"
+  },
+  {
+   "code": "HINDIALITE",
+   "title": "HINDI A: Literature"
+  },
+  {
+   "code": "HIST.AFRICA/ME",
+   "title": "HIST.AFRICA/ME -"
+  },
+  {
+   "code": "HIST.AMERICAS",
+   "title": "IB History HL"
+  },
+  {
+   "code": "HIST.ASIA/OCE",
+   "title": "20th Century World History: A"
+  },
+  {
+   "code": "HIST.EUROPE#",
+   "title": "HIST.EUROPE# -"
+  },
+  {
+   "code": "HIST.EUROPE/ME",
+   "title": "IB History HL"
+  },
+  {
+   "code": "HISTORY EUROPE",
+   "title": "HISTORY EUROPE -"
+  },
+  {
+   "code": "HISTORY#",
+   "title": "HISTORY# -"
+  },
+  {
+   "code": "HISTORY/AS-ME",
+   "title": "History Asia/MiddleEast"
+  },
+  {
+   "code": "HUNGARIANALITE",
+   "title": "HUNGARIAN A: Literature"
+  },
+  {
+   "code": "INDONESIAN AB",
+   "title": "Indonesian AB"
+  },
+  {
+   "code": "INDONESIAN B#",
+   "title": "INDONESIAN B# -"
+  },
+  {
+   "code": "INDONESIANALITE",
+   "title": "INDONESIAN A: Literature"
+  },
+  {
+   "code": "INDONESIANLALI",
+   "title": "Indonesian Language & Literat"
+  },
+  {
+   "code": "INFO TECH GLOBA",
+   "title": "Information Technology in a G"
+  },
+  {
+   "code": "ITALIAN A1",
+   "title": null
+  },
+  {
+   "code": "ITALIAN AB",
+   "title": null
+  },
+  {
+   "code": "ITALIAN B#",
+   "title": "ITALIAN B# -"
+  },
+  {
+   "code": "ITALIANALALI",
+   "title": "ITALIAN A: Lang and Literatur"
+  },
+  {
+   "code": "ITALIANALITE",
+   "title": "ITALIAN A: Literature"
+  },
+  {
+   "code": "ITGS",
+   "title": "ITGS -"
+  },
+  {
+   "code": "JAPANESE B#",
+   "title": "JAPANESE B# -"
+  },
+  {
+   "code": "JAPANESEALALI",
+   "title": "JAPANESE A: Lang and Literatu"
+  },
+  {
+   "code": "JAPANESEALITE",
+   "title": "JAPANESE A: Literature"
+  },
+  {
+   "code": "KOREAN B",
+   "title": null
+  },
+  {
+   "code": "KOREANALALI",
+   "title": "KOREAN A: Lang and Literature"
+  },
+  {
+   "code": "KOREANALITE",
+   "title": "KOREAN A: Literature"
+  },
+  {
+   "code": "LATIN",
+   "title": "IB Latin / Foreign Language Course Description"
+  },
+  {
+   "code": "LATVIANALITE",
+   "title": "LATVIAN A: Literature"
+  },
+  {
+   "code": "LITEANDPERF",
+   "title": "LITERATURE AND PERFORMANCE"
+  },
+  {
+   "code": "MALAY AB",
+   "title": "MALAY AB -"
+  },
+  {
+   "code": "MALAY B",
+   "title": "Malay B"
+  },
+  {
+   "code": "MANDARIN AB",
+   "title": null
+  },
+  {
+   "code": "MANDARIN B#",
+   "title": "MANDARIN B"
+  },
+  {
+   "code": "MARINE SCIENCE",
+   "title": null
+  },
+  {
+   "code": "MATH#",
+   "title": "MATH# -"
+  },
+  {
+   "code": "MATH.STUDIES",
+   "title": null
+  },
+  {
+   "code": "MATH: ANALYSIS",
+   "title": "Mathematics: analysis and approaches"
+  },
+  {
+   "code": "MATH: APPLICATI",
+   "title": "MATH: APPLICATI -"
+  },
+  {
+   "code": "MATH: APPLICTI",
+   "title": "MATH: APPLICTI -"
+  },
+  {
+   "code": "MATHEMATICS",
+   "title": "Mathematics: Applications and Interpretations--Standard Level"
+  },
+  {
+   "code": "MOD.GREEKALALI",
+   "title": "MOD. GREEK A: Lang and Litera"
+  },
+  {
+   "code": "MOD.GREEKALITE",
+   "title": "MOD. GREEK A: Literature"
+  },
+  {
+   "code": "MUSIC CREATING",
+   "title": null
+  },
+  {
+   "code": "MUSIC GR.PERF",
+   "title": "MUSIC GR.PERF -"
+  },
+  {
+   "code": "MUSIC SO.PERF",
+   "title": "MUSIC SO.PERF -"
+  },
+  {
+   "code": "MUSIC##",
+   "title": "Music"
+  },
+  {
+   "code": "NATURE SCIENCE",
+   "title": "Nature of Science (Standard level)"
+  },
+  {
+   "code": "NORWEGIAN B",
+   "title": "Norwegian B, Higher Level"
+  },
+  {
+   "code": "NORWEGIANALALI",
+   "title": "NORWEGIAN A: Lang and Literat"
+  },
+  {
+   "code": "NORWEGIANALITE",
+   "title": "NORWEGIAN A: Literature"
+  },
+  {
+   "code": "PEACE&CON.ST.",
+   "title": "PEACE&CON.ST. -"
+  },
+  {
+   "code": "PERSIANALITE",
+   "title": "PERSIAN A: Literature"
+  },
+  {
+   "code": "PHILOSOPHY",
+   "title": "PHILOSOPHY -"
+  },
+  {
+   "code": "PHYSICS",
+   "title": "Sciences: Physics"
+  },
+  {
+   "code": "PILIPINO",
+   "title": "Pilipino A2 Higher Level"
+  },
+  {
+   "code": "PORTUGUESE B",
+   "title": "PORTUGUESE B -"
+  },
+  {
+   "code": "PORTUGUESEALALI",
+   "title": "PORTUGUESE A: Lang and Litera"
+  },
+  {
+   "code": "PORTUGUESEALITE",
+   "title": "PORTUGUESE A: Literature"
+  },
+  {
+   "code": "PSYCHOLOGY",
+   "title": "Individuals and societies: Psychology"
+  },
+  {
+   "code": "REF PROJECT",
+   "title": null
+  },
+  {
+   "code": "ROMANIAN A: LIT",
+   "title": "ROMANIAN A: Literature"
+  },
+  {
+   "code": "RUSSIAN B#",
+   "title": "RUSSIAN B# -"
+  },
+  {
+   "code": "RUSSIANALALI",
+   "title": "RUSSIAN A: Lang and Literatur"
+  },
+  {
+   "code": "RUSSIANALITE",
+   "title": "RUSSIAN A: Literature"
+  },
+  {
+   "code": "SOC.CUL.ANTH#",
+   "title": "SOC.CUL.ANTH# -"
+  },
+  {
+   "code": "SOC.CUL.ANTH.",
+   "title": "SOC.CUL.ANTH. -"
+  },
+  {
+   "code": "SOCIAL ANTHROPO",
+   "title": "SOCIAL ANTHROPO -"
+  },
+  {
+   "code": "SPANISH AB",
+   "title": null
+  },
+  {
+   "code": "SPANISH B#",
+   "title": "SPANISH B# -"
+  },
+  {
+   "code": "SPANISHALALI",
+   "title": "SPANISH A: Lang and Literatur"
+  },
+  {
+   "code": "SPANISHALANGLIT",
+   "title": "SPANISH A: Lang and Literatur"
+  },
+  {
+   "code": "SPANISHALITE",
+   "title": "SPANISH A: Literature"
+  },
+  {
+   "code": "SPANISHALITERAT",
+   "title": "SPANISH A: Literature"
+  },
+  {
+   "code": "SPORTS EX SCI",
+   "title": "Sports, Exercise and Health Science"
+  },
+  {
+   "code": "SWAHILI AB#",
+   "title": "SWAHILI AB# -"
+  },
+  {
+   "code": "SWEDISH B",
+   "title": "SWEDISH B -"
+  },
+  {
+   "code": "SWEDISHALALI",
+   "title": "SWEDISH A: Lang and Literatur"
+  },
+  {
+   "code": "SWEDISHALITE",
+   "title": "SWEDISH A: Literature"
+  },
+  {
+   "code": "TAMIL B",
+   "title": "TAMIL B -"
+  },
+  {
+   "code": "TEXT.PERF",
+   "title": "IB Text and Performance SL"
+  },
+  {
+   "code": "THAIALALI",
+   "title": "THAI A: Lang and Literature"
+  },
+  {
+   "code": "THAIALITE",
+   "title": "THAI A: Literature"
+  },
+  {
+   "code": "THEATRE ARTS",
+   "title": "THEATRE ARTS -"
+  },
+  {
+   "code": "THEATRE#",
+   "title": "THEATRE# -"
+  },
+  {
+   "code": "TURKEYIN20CENT",
+   "title": "TURKEY IN THE 20TH CENTURY"
+  },
+  {
+   "code": "TURKISHALALI",
+   "title": "TURKISH A: Lang and Literatur"
+  },
+  {
+   "code": "TURKISHALITE",
+   "title": "TURKISH A: Literature"
+  },
+  {
+   "code": "VIETNAMESEALANG",
+   "title": "Vietnamese A: Language & Lite"
+  },
+  {
+   "code": "VIETNAMESEALITE",
+   "title": "VIETNAMESE A: Literature"
+  },
+  {
+   "code": "VISUAL ARTS",
+   "title": "Visual Arts"
+  },
+  {
+   "code": "WORLD RELIGION",
+   "title": null
+  }
+ ],
+ "departmentsRead": {},
+ "rows": []
+}
