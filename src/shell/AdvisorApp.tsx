@@ -26,6 +26,8 @@ import type { AccountView } from '@/features/auth/access';
 import { AccountMenu } from '@/features/auth/components/AccountMenu';
 import { PastChats } from '@/features/auth/components/PastChats';
 import { SavedAudits } from '@/features/auth/components/SavedAudits';
+import { TransferTab } from '@/features/transfer-credit/components/TransferTab';
+import { METHODS, MethodMenu, type MethodId } from '@/shell/MethodMenu';
 
 type Phase = 'loading' | 'upload' | 'dashboard';
 type View = 'progress' | 'ask' | 'history';
@@ -47,6 +49,7 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
   const [messages, setMessages] = useState<ChatUiMessage[]>([]);
   const [highlightId, setHighlightId] = useState<string | null>(null);
   const [tab, setTab] = useState<View>('progress');
+  const [method, setMethod] = useState<MethodId>('audit');
   const [lastFile, setLastFile] = useState<File | null>(null);
   const [assistBusy, setAssistBusy] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
@@ -112,6 +115,7 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
 
   const handleCite = useCallback((id: string) => {
     setTab('progress');
+    setMethod('audit');
     setHighlightId(id);
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     requestAnimationFrame(() => document.getElementById(`audit-${id}`)?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' }));
@@ -252,16 +256,17 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
 
   const program = audit ? prettyTitle(audit.header.degree ?? audit.header.majors[0] ?? 'Degree audit') : null;
   const views: View[] = signedIn ? ['progress', 'ask', 'history'] : ['progress', 'ask'];
-  const viewName: Record<View, string> = { progress: audit ? 'Your progress' : 'Your audit', ask: 'Ask an advisor', history: 'Past chats' };
+  const toolName = method === 'audit' ? (audit ? 'Your progress' : 'Your audit') : (METHODS.find((m) => m.id === method)?.label ?? 'Tools');
+  const viewName: Record<View, string> = { progress: toolName, ask: 'Ask an advisor', history: 'Past chats' };
 
   return (
     <div className="flex h-dvh flex-col bg-page text-text">
-      <header className="flex shrink-0 items-center justify-between gap-4 border-t-4 border-red border-b border-b-line bg-panel px-5 py-2.5">
+      <header className="flex shrink-0 flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t-4 border-red border-b border-b-line bg-panel px-5 py-2.5">
         <div className="flex min-w-0 items-baseline gap-3">
           <span className="whitespace-nowrap font-display text-lg font-bold text-ink">Ask an Advisor</span>
           <span className="hidden truncate text-sm text-muted md:inline">{program ?? 'Degree audit assistant for Northeastern undergraduates'}</span>
         </div>
-        <div className="flex shrink-0 items-center gap-2">
+        <div className="ml-auto flex shrink-0 items-center gap-2">
           {phase === 'dashboard' && audit && (
             <>
               <button type="button" onClick={() => setPhase('upload')} className="rounded-md px-2.5 py-1.5 text-sm text-ink hover:bg-chip">
@@ -306,9 +311,20 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
               </button>
             ))}
           </nav>
-          <main className={`grid min-h-0 flex-1 ${signedIn ? 'lg:grid-cols-[minmax(380px,40%)_1fr_minmax(220px,17rem)]' : 'lg:grid-cols-[minmax(440px,46%)_1fr]'}`}>
-            <section aria-label="Degree audit summary" className={`min-h-0 overflow-y-auto bg-panel lg:block lg:border-r lg:border-line ${tab === 'progress' ? 'block' : 'hidden'}`}>
-              {audit && context ? (
+          <main
+            className={`grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] ${tab === 'progress' ? 'grid-rows-[auto_minmax(0,1fr)]' : 'grid-rows-[minmax(0,1fr)]'} lg:grid-rows-[minmax(0,1fr)] ${
+              signedIn
+                ? 'lg:grid-cols-[11rem_minmax(340px,34%)_minmax(0,1fr)_minmax(220px,16rem)]'
+                : 'lg:grid-cols-[11rem_minmax(380px,40%)_minmax(0,1fr)]'
+            }`}
+          >
+            <div className={`min-h-0 min-w-0 lg:block ${tab === 'progress' ? 'block' : 'hidden'}`}>
+              <MethodMenu active={method} onPick={setMethod} />
+            </div>
+            <section aria-label={toolName} className={`min-h-0 overflow-y-auto bg-panel lg:block lg:border-r lg:border-line ${tab === 'progress' ? 'block' : 'hidden'}`}>
+              {method === 'transfer' ? (
+                <TransferTab audit={audit} onCite={handleCite} onAuditExpired={handleExpired} />
+              ) : audit && context ? (
                 <AuditPanel
                   audit={audit}
                   context={context}

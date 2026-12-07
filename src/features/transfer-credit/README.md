@@ -56,7 +56,7 @@ The site sits behind a firewall (a `robots.txt` request was rejected), so reques
 - **API** (`src/app/api/transfer/route.ts`): `GET ?q=` school type-ahead, `GET ?school=` course list, `POST` actions `check`, `find`, `save-school`.
 - **Policy** (`src/shared/policy/nu-curriculum.ts`): new entries `transfer-equivalency-database`, `transfer-credit-limits`, `exam-credit`, so `lookup_nu_policy` finds them too.
 
-**For Evan (wiring the tab):** `<TransferTab audit={audit} onCite={handleCite} onAuditExpired={handleExpired} />` in the left column's tab list. One small follow-up in `ChatPanel`: its textarea uses `id="ask"`, so two chats on screen share that id. An optional `inputId` prop would fix it.
+**On the page:** the Transfer credit button in the Tools menu shows this tab (`src/shell/AdvisorApp.tsx`). Its chat uses its own question box id (`ask-transfer`), so it can sit beside the main chat.
 
 ## Commands
 

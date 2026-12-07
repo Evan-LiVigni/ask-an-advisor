@@ -2,23 +2,28 @@
 
 **Owner:** Evan · **Status:** built
 
-`AdvisorApp.tsx` is the whole page: the upload screen, then the three-column layout below. Signed-in people land straight on it, with their last saved audit reopened.
+`AdvisorApp.tsx` is the whole page: the upload screen, then the layout below. Signed-in people land straight on it, with their last saved audit reopened.
 
 ## Layout (after sign-in)
 
-- **Left:** tabs. Degree audit and planning, Change of major, Transfer credit checker.
-- **Middle:** the chat, on every tab.
-- **Right:** past chats (signed-in users; `src/features/auth/components/PastChats.tsx`, built).
+- **Far left: the Tools menu** (`MethodMenu.tsx`). Degree audit and Transfer credit work; Change of major and Class openings are listed as "Coming soon".
+- **Left: the panel for the chosen tool.**
+- **Middle:** the chat, the same on every tool.
+- **Right:** past chats (signed-in users).
 
-Today the left column is the degree audit panel. The tabs for change of major and transfer credit go there as those features land.
+On a phone the Tools menu becomes a row of buttons you can swipe, above the panel.
 
-Each feature builds its own tab component and hands over its name:
+## Adding a tool
 
-| Tab | Component |
+1. In `MethodMenu.tsx`, set `ready: true` on its entry (change its hint from "Coming soon").
+2. In `AdvisorApp.tsx`, render its component where the left panel checks `method === 'transfer'`.
+
+| Tool | Component |
 |---|---|
-| Degree audit and planning | `src/features/degree-audit/components/AuditPanel.tsx` (exists) |
+| Degree audit | `src/features/degree-audit/components/AuditPanel.tsx` (built) |
+| Transfer credit | `src/features/transfer-credit/components/TransferTab.tsx` (built) |
 | Change of major | `src/features/change-major/components/ChangeMajorTab.tsx` (planned) |
-| Transfer credit checker | `src/features/transfer-credit/components/TransferTab.tsx` (planned) |
+| Class openings | `src/features/class-openings/components/OpeningsPanel.tsx` (planned) |
 | Past chats | `src/features/auth/components/PastChats.tsx` (built) |
 
 The sketch is in the "Signed-in home screen" whiteboard linked from `docs/architecture.md`.

@@ -211,7 +211,7 @@ export function TransferTab({ audit, onCite, onAuditExpired }: Props) {
           <h3 className="text-sm font-semibold text-ink">Ask the advisor</h3>
           <p className="text-xs text-muted">Answers cite the Transfer Equivalency Database and the transfer rules{audit ? ', and check your audit' : ''}.</p>
         </div>
-        <ChatPanel audit={audit} messages={messages} setMessages={setMessages} suggestions={suggestions} onCite={onCite} onAuditExpired={onAuditExpired} />
+        <ChatPanel audit={audit} messages={messages} setMessages={setMessages} suggestions={suggestions} onCite={onCite} onAuditExpired={onAuditExpired} inputId="ask-transfer" />
       </section>
     </div>
   );

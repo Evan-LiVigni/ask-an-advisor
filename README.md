@@ -29,7 +29,8 @@ Optional: Google sign-in and saved chats need three keys in `.env.local` (see `s
 
 **Works now**
 - **Degree audit and planning:** upload a PDF, HTML or text audit; 8 reading checks; progress view; planning details; advisor tools with credit math in code, including `compare_audit_to_catalog` (must take, can take now, not yet eligible) and `npm run compare:audit`.
-- **Transfer credit checker (item 2):** chat tools that check courses against Northeastern's Transfer Equivalency Database and the transfer rules, `/api/transfer`, and a Transfer tab component.
+- **Transfer credit checker (item 2):** chat tools that check courses against Northeastern's Transfer Equivalency Database and the transfer rules, `/api/transfer`, and a Transfer credit tool on the page.
+- **Tools menu:** on the left of the page, picks Degree audit or Transfer credit; Change of major and Class openings are listed as coming soon.
 - **Chat:** answers from Ollama (qwen3:8b) cited to the audit (`[§R01]`); every course code, credit figure and citation is checked; 8 situations are flagged for a person.
 - **Website search with RAG:** 1,266 scraped Northeastern pages, the `search_university_pages` tool, and `[src]` links with a source list under each answer.
 - **Google sign-in and saved data:** audits and chats saved per email in an encrypted SQLite file; Past chats panel to reopen, continue or delete; the audit comes back on the next visit; Delete all my saved data.
@@ -39,7 +40,6 @@ Optional: Google sign-in and saved chats need three keys in `.env.local` (see `s
 | Piece | Folder | What's left |
 |---|---|---|
 | Advisor email hand-off (item 5) | `src/features/chat/` | Email an advisor when the checker can't confirm an answer or a flag needs a person |
-| Transfer tab on the page (item 2) | `src/shell/` | The checker works in the chat; its `TransferTab` component still needs a place on the page |
 | Change of major (item 4) | `src/features/change-major/` | What-if audit, `compare_programs` tool, Change-major tab |
 | Class openings | `src/features/class-openings/` | Live seats and waitlists from SearchNEU, `check_class_openings` tool |
 | Meaning search | `pipeline/website-search/` | `ollama pull nomic-embed-text`, then `npm run search:index` (keyword search works without it) |
@@ -52,12 +52,12 @@ Each piece of the app lives in its own folder under `src/features/`, so teammate
 | Folder | What it is | Owner | Status |
 |---|---|---|---|
 | `src/shared/` | Code every feature uses: types, catalog, policy rules, AI model connection | Whole team (changes need a review) | Built |
-| `src/shell/` | The page layout: audit on the left, chat in the middle, past chats on the right | Evan | Built |
+| `src/shell/` | The page layout: Tools menu and tool panel on the left, chat in the middle, past chats on the right | Evan | Built |
 | `src/features/degree-audit/` | Reads the audit; progress view; planning tools; audit vs. catalog comparison | Unassigned (comparison: kshahaniny) | Built |
 | `src/features/chat/` | The advisor chat, answer checking, advisor hand-off email (item 5) | Evan | Chat built; hand-off planned |
 | `src/features/website-search/` | Scraped Northeastern pages searched with RAG (item 7) | Evan | Built |
 | `src/features/auth/` | Sign-in and saved chats and audits (item 1) | Evan | Built |
-| `src/features/transfer-credit/` | Transfer credit checker (item 2) | michaeln1106-wq | Built; tab not on the page yet |
+| `src/features/transfer-credit/` | Transfer credit checker (item 2) | michaeln1106-wq | Built |
 | `src/features/change-major/` | Change-of-major scenarios (item 4) | Unassigned | Planned |
 | `src/features/class-openings/` | Live open seats and waitlists from SearchNEU | Unassigned | Planned |
 | `pipeline/website-search/` | Notebook that scrapes the website pages for item 7 | Evan | Built |

@@ -33,12 +33,14 @@ interface Props {
   /** The server saved this question to a chat (new or existing), and again once the answer is saved. */
   onSaved?: (chatId: string) => void;
   onStreamingChange?: (streaming: boolean) => void;
+  /** id for the question box; give each chat on the page its own (default "ask"). */
+  inputId?: string;
 }
 
 let counter = 0;
 const uid = () => `m${Date.now().toString(36)}${(counter += 1)}`;
 
-export function ChatPanel({ audit, messages, setMessages, suggestions, onCite, onAuditExpired, chatId = null, onSaved, onStreamingChange }: Props) {
+export function ChatPanel({ audit, messages, setMessages, suggestions, onCite, onAuditExpired, chatId = null, onSaved, onStreamingChange, inputId = 'ask' }: Props) {
   const [draft, setDraft] = useState('');
   const [streaming, setStreaming] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
@@ -176,11 +178,11 @@ export function ChatPanel({ audit, messages, setMessages, suggestions, onCite, o
 
       <form onSubmit={onSubmit} className="shrink-0 border-t border-line px-5 pb-3 pt-3 sm:px-8">
         <div className="mx-auto flex max-w-2xl items-end gap-2">
-          <label htmlFor="ask" className="sr-only">
+          <label htmlFor={inputId} className="sr-only">
             Ask a question about your degree
           </label>
           <textarea
-            id="ask"
+            id={inputId}
             value={draft}
             onChange={(e) => setDraft(e.target.value)}
             onKeyDown={onKeyDown}
