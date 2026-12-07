@@ -16,6 +16,10 @@ export const ESCALATION_INFO: Record<EscalationId, { title: string; contact: str
   INTERNATIONAL: { title: 'F-1 / J-1 enrollment rules', contact: 'An advisor at the Office of Global Services (OGS).' },
   PETITION_EXCEPTION: { title: 'Petition, substitution, or exception', contact: 'Your college academic advising office.' },
   GRADUATION_CLEARANCE: { title: 'Graduation clearance', contact: 'Your academic advisor; final clearance comes from your college and the Registrar.' },
+  CHANGE_OF_MAJOR: {
+    title: 'Change of major',
+    contact: "An advisor in the major you'd move into (they confirm its change-of-major criteria or set up a transition term), plus your current academic advisor.",
+  },
 };
 
 export function makeFlag(id: EscalationId, reason: string, source: EscalationFlag['source']): EscalationFlag {
@@ -62,6 +66,11 @@ const MESSAGE_RULES: ReadonlyArray<{ id: EscalationId; pattern: RegExp; reason: 
     id: 'GRADUATION_CLEARANCE',
     pattern: /apply (?:for|to) graduat|graduation application|clear(?:ed)? (?:to|for) graduat|commencement/i,
     reason: 'Final degree clearance comes from your college and the Registrar.',
+  },
+  {
+    id: 'CHANGE_OF_MAJOR',
+    pattern: /\b(?:change|changing|switch|switching)\s+(?:my\s+|our\s+|the\s+)?(?:majors?|programs?|degree)\b|\bmajor\s+(?:change|switch)\b|\b(?:new|different|another)\s+major\b|\bwhat[- ]if\s+audit\b|\bchange of major\b/i,
+    reason: "Changing majors needs approval from the major you'd move into; what-if audits and this app only estimate how your courses would count.",
   },
 ];
 
