@@ -76,7 +76,16 @@ export function auditImpact(input: ImpactInput): AuditImpact {
   const status = new Map(audit.nupath.map((n) => [n.code, n.status]));
   const usedByTransfer = [...new Set(audit.courses.filter((c) => c.isTransfer && c.countsTowardEarned).flatMap((c) => c.nupath).filter((code) => CAPPED.includes(code)))];
   const room = Math.max(0, TRANSFER_LIMITS.nupathTransferMax - usedByTransfer.length);
-  const fills = transferOk.filter((code) => status.get(code) === 'REMAINING' || status.get(code) === 'NOT_FOUND');
+  // Only attributes the audit shows as still needed count as "open". NOT_FOUND means the audit's
+  // NUpath section wasn't read, which says nothing either way. A duplicate fills nothing new.
+  const nupathUnread = audit.nupath.length === 0 || audit.nupath.every((n) => n.status === 'NOT_FOUND');
+  const fills = already.length ? [] : transferOk.filter((code) => status.get(code) === 'REMAINING');
+  if (!already.length && transferOk.length && nupathUnread) {
+    notes.push(`It carries NUpath ${transferOk.join(', ')}, but your audit's NUpath section wasn't read, so I can't tell whether you still need ${transferOk.length === 1 ? 'it' : 'them'}.`);
+  }
+  if (audit.parseReport.confidence === 'LOW') {
+    notes.push('Your degree audit was only partly read (low confidence), so check these points against the audit itself.');
+  }
   const fillsWithinLimit = fills.filter((code) => !CAPPED.includes(code) || usedByTransfer.includes(code) || room > 0);
   if (fills.length && fillsWithinLimit.length < fills.length) {
     notes.push(`Your audit already uses transfer or test credit for ${usedByTransfer.length} of the 5 NUpath attributes (1–8) that outside credit can meet, so ${fills.filter((c) => !fillsWithinLimit.includes(c)).join(', ')} may not count [N1].`);
