@@ -19,6 +19,7 @@ Google sign-in → email (lowercased) is the key for everything below
     audits     each uploaded audit and its planning details      (encrypted)
     chats      one row per conversation, titled by its first question (encrypted)
     messages   every question and answer, with the tools, sources and checks shown beside it (encrypted)
+    what_if_audits  the what-if audit from Change of major, one per saved audit (encrypted, file name included)
 ```
 
 - **SQLite comes with Node.js 22.13 and later**, so there's nothing to install. Node prints one "SQLite is an experimental feature" warning when the server starts; that's expected.
@@ -59,7 +60,7 @@ Teammates either get the same three values from you privately (never in Git or a
 | `actions.ts` | The sign-in, guest and sign-out buttons' server actions |
 | `db.ts` | Opens the SQLite file and creates the tables |
 | `vault.ts` | Encrypts and decrypts saved content |
-| `saved-data.ts` | Save, list, open and delete audits and chats, always for one email |
+| `saved-data.ts` | Save, list, open and delete audits, what-if audits and chats, always for one email |
 | `account-session.ts` | Joins the signed-in person to the in-memory session and restores their saved audit |
 | `session-store.ts` | The audit in memory while the app is in use |
 | `components/SignInScreen.tsx`, `AccountMenu.tsx` | Sign-in screen; name and Sign out in the header |
@@ -76,4 +77,5 @@ API routes: `src/app/api/chats` (list), `src/app/api/chats/[id]` (open, delete),
 ## Tests
 
 - `tests/auth.test.ts`: when sign-in turns on, the allowed-domain rule and the error messages.
+- `tests/what-if-saved.test.ts` (throwaway database): the what-if audit survives a restart, is owner-only, is reused for a newer copy of the same record, and is deleted with its audit or all saved data.
 - `tests/saved-data.test.ts` (throwaway database): saving and restoring audits, the 5-audit limit, chat history in order, one person can't open, add to or delete another's chat or audit, the database file holds no readable questions or audits, and Delete all my saved data.

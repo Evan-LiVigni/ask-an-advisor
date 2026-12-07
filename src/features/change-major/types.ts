@@ -9,5 +9,9 @@ export interface MajorPayload {
   /** The current audit is the built-in sample, so the sample what-if audit can be loaded. */
   sampleAvailable: boolean;
   fileName: string | null;
+  /** The what-if audit is saved, encrypted, in the signed-in student's account (it survives a restart). */
+  savedToAccount: boolean;
+  /** Signed in with a saved current audit, so an upload will be saved to the account. */
+  canSaveToAccount: boolean;
   comparison: ProgramComparison | null;
 }

@@ -16,7 +16,7 @@ Compares the student's current degree audit with a **what-if audit** for the pro
 |---|---|
 | `compare.ts` | `comparePrograms(current, whatIf)`: matches every course attempt across the two audits, sorts it into *still counts*, *loses major credit* (now a general elective) or *already elective / NUpath only*, lists what the new program still needs, what the student would leave behind, and estimates extra SH. Pure function: no files, network or AI. `comparisonToolView` is the trimmed version the model sees. |
 | `tools/index.ts` | The `compare_programs` chat tool. With no what-if audit it returns the myPAWS steps. Always raises the `CHANGE_OF_MAJOR` advisor flag. |
-| `what-if-store.ts` | Keeps the what-if audit in memory, tied to the current audit object with a `WeakMap`, so it follows the same privacy rules: never saved, cleared when the current audit is cleared, replaced or expires. |
+| `what-if-store.ts` | Keeps the what-if audit with the current audit: in memory (a `WeakMap` on the current audit object), and for a signed-in student also encrypted in their account (`what_if_audits`, next to the saved audit it was uploaded with), so it comes back after a restart. A newer upload of the same record reuses it; deleting the saved audit or all saved data deletes it. Signed out, it stays in memory only. |
 | `components/ChangeMajorTab.tsx` | The tab: upload, comparison, and an embedded advisor chat. |
 | `components/major-api.ts`, `types.ts` | Browser calls to `/api/major` and the shared response type. |
 | `sample-what-if.ts` | Synthetic Economics, BS what-if audit for the sample student. Its requirements are illustrative, not the real catalog. |

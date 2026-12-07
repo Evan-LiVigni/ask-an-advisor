@@ -5,8 +5,9 @@
  * POST   → upload a what-if audit (multipart: file | text | sample=1, or JSON { text | sample }).
  * DELETE → forget the what-if audit.
  *
- * The what-if audit is parsed with the degree-audit parser and kept in memory only, tied to the
- * current audit (see src/features/change-major/what-if-store.ts). Responses never include the
+ * The what-if audit is parsed with the degree-audit parser and kept with the current audit (see
+ * src/features/change-major/what-if-store.ts): in memory, and for a signed-in student also encrypted
+ * in their account, so it is still there after the app restarts. Responses never include the
  * student's name or NUID: the comparison carries program details and course lines only.
  */
 import { NextResponse, type NextRequest } from 'next/server';
@@ -16,7 +17,8 @@ import { allowRequest } from '@/features/auth/session-store';
 import { comparePrograms, MIN_RECORD_MATCH } from '@/features/change-major/compare';
 import type { MajorPayload } from '@/features/change-major/types';
 import { SAMPLE_WHAT_IF_TEXT } from '@/features/change-major/sample-what-if';
-import { clearWhatIf, getWhatIf, setWhatIf } from '@/features/change-major/what-if-store';
+import { clearWhatIf, getWhatIf, setWhatIf, type WhatIfOwner } from '@/features/change-major/what-if-store';
+import type { AccountSession } from '@/features/auth/account-session';
 import type { ParsedDegreeAudit } from '@/shared/types/audit';
 import { getServerConfig } from '@/shared/server/config';
 import { jsonError, withSessionCookie } from '@/shared/server/http';
@@ -26,19 +28,26 @@ export const dynamic = 'force-dynamic';
 
 const ACCEPTED_NAME = /\.(pdf|html?|txt)$/i;
 
-function payload(current: ParsedDegreeAudit | null): MajorPayload {
-  const entry = getWhatIf(current);
+/** The signed-in student and their open saved audit, so the what-if audit is kept in the account. */
+function ownerOf(state: AccountSession): WhatIfOwner | null {
+  return state.user && state.session ? { email: state.user.email, auditId: state.session.savedAuditId ?? null } : null;
+}
+
+function payload(current: ParsedDegreeAudit | null, owner: WhatIfOwner | null): MajorPayload {
+  const entry = getWhatIf(current, owner);
   return {
     hasCurrentAudit: Boolean(current),
     sampleAvailable: Boolean(current?.header.isSample),
     fileName: entry?.fileName ?? null,
+    savedToAccount: Boolean(entry?.savedId),
+    canSaveToAccount: Boolean(owner?.auditId),
     comparison: current && entry ? comparePrograms(current, entry.audit) : null,
   };
 }
 
 export async function GET(request: NextRequest) {
   const state = await accountSession(request, { create: false });
-  const res = NextResponse.json(payload(state.session?.audit ?? null));
+  const res = NextResponse.json(payload(state.session?.audit ?? null, ownerOf(state)));
   return state.session ? withSessionCookie(res, state.session.sessionId, getServerConfig().sessionTtlMinutes * 60) : res;
 }
 
@@ -100,13 +109,13 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  setWhatIf(session.audit, { audit: whatIf, fileName, attachedAt: Date.now() });
-  const res = NextResponse.json(payload(session.audit));
+  setWhatIf(session.audit, { audit: whatIf, fileName, attachedAt: Date.now() }, ownerOf(state));
+  const res = NextResponse.json(payload(session.audit, ownerOf(state)));
   return withSessionCookie(res, session.sessionId, config.sessionTtlMinutes * 60);
 }
 
 export async function DELETE(request: NextRequest) {
   const state = await accountSession(request, { create: false });
-  clearWhatIf(state.session?.audit ?? null);
-  return NextResponse.json(payload(state.session?.audit ?? null));
+  clearWhatIf(state.session?.audit ?? null, ownerOf(state));
+  return NextResponse.json(payload(state.session?.audit ?? null, ownerOf(state)));
 }

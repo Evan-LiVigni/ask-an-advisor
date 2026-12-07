@@ -69,7 +69,7 @@ const MESSAGE_RULES: ReadonlyArray<{ id: EscalationId; pattern: RegExp; reason: 
   },
   {
     id: 'CHANGE_OF_MAJOR',
-    pattern: /\b(?:change|changing|switch|switching)\s+(?:my\s+|our\s+|the\s+)?(?:majors?|programs?|degree)\b|\bmajor\s+(?:change|switch)\b|\b(?:new|different|another)\s+major\b|\bwhat[- ]if\s+audit\b|\bchange of major\b/i,
+    pattern: /\b(?:change|changing|switch|switching)\s+(?:my\s+|our\s+|the\s+)?(?:majors?\b|programs?\b|degree\b(?!\s+audit))|\bmajor\s+(?:change|switch)\b|\b(?:new|different|another)\s+major\b(?!\s+electives?)|\bwhat[- ]if\s+audit\b|\bchange of major\b/i,
     reason: "Changing majors needs approval from the major you'd move into; what-if audits and this app only estimate how your courses would count.",
   },
 ];

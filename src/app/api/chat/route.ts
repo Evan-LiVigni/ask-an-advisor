@@ -6,6 +6,7 @@ import { getServerConfig } from '@/shared/server/config';
 import { jsonError, withSessionCookie } from '@/shared/server/http';
 import { allowRequest } from '@/features/auth/session-store';
 import { accountSession } from '@/features/auth/account-session';
+import { getWhatIf } from '@/features/change-major/what-if-store';
 import { addMessage, createChat, ownsChat } from '@/features/auth/saved-data';
 import { AnswerRecorder } from '@/features/chat/transcript';
 import type { ChatRequestBody, ChatTurn } from '@/shared/types/chat';
@@ -51,6 +52,8 @@ export async function POST(request: NextRequest) {
   const { session: maybeSession, user } = await accountSession(request, { create: true });
   const session = maybeSession!;
   if (!allowRequest(session)) return jsonError('Too many questions in a short time. Wait a few minutes and try again.', 429);
+  // Signed in: bring back the what-if audit saved in their account, so compare_programs can use it after a restart.
+  if (user && session.audit) getWhatIf(session.audit, { email: user.email, auditId: session.savedAuditId ?? null });
 
   // Signed in: add this question to their saved chat (or start one) before answering.
   const question = turns[turns.length - 1].content;

@@ -125,7 +125,11 @@ export function ChangeMajorTab({ audit, onCite, onAuditExpired }: Props) {
                     </button>
                   )}
                 </div>
-                <p className="text-xs text-muted">The what-if audit stays in this server&apos;s memory with your current audit and is cleared with it. It is never saved.</p>
+                <p className="text-xs text-muted">
+                  {data?.canSaveToAccount
+                    ? 'The what-if audit is saved, encrypted, in your account with your current audit, so it is still here after the app restarts. Remove it any time with "Compare a different program".'
+                    : 'Not signed in: the what-if audit stays in memory with your current audit and is cleared when the app restarts. Sign in to keep it in your account.'}
+                </p>
               </form>
             </section>
           )}
@@ -136,7 +140,7 @@ export function ChangeMajorTab({ audit, onCite, onAuditExpired }: Props) {
             </p>
           )}
 
-          {comparison && <ComparisonView c={comparison} fileName={data?.fileName ?? null} busy={busy} onCite={onCite} onRemove={() => void run(removeWhatIf)} />}
+          {comparison && <ComparisonView c={comparison} fileName={data?.fileName ?? null} saved={Boolean(data?.savedToAccount)} busy={busy} onCite={onCite} onRemove={() => void run(removeWhatIf)} />}
 
           <section aria-label="Ask the advisor about changing majors" className="flex h-[34rem] flex-col overflow-hidden rounded-lg border border-line">
             <div className="shrink-0 border-b border-line px-4 py-2.5">
@@ -153,7 +157,7 @@ export function ChangeMajorTab({ audit, onCite, onAuditExpired }: Props) {
 
 // ---------- the comparison ----------
 
-function ComparisonView({ c, fileName, busy, onCite, onRemove }: { c: ProgramComparison; fileName: string | null; busy: boolean; onCite: (id: string) => void; onRemove: () => void }) {
+function ComparisonView({ c, fileName, saved, busy, onCite, onRemove }: { c: ProgramComparison; fileName: string | null; saved: boolean; busy: boolean; onCite: (id: string) => void; onRemove: () => void }) {
   const lost = c.courses.becomeElectives.filter((m) => m.losesProgramCredit);
   const alreadyElective = [...c.courses.becomeElectives.filter((m) => !m.losesProgramCredit), ...c.courses.notApplied];
   const { impact } = c;
@@ -250,6 +254,7 @@ function ComparisonView({ c, fileName, busy, onCite, onRemove }: { c: ProgramCom
 
       <div className="flex flex-wrap items-center gap-3 text-xs text-muted">
         {fileName && <span>What-if audit: {fileName}</span>}
+        <span>{saved ? 'Saved in your account' : 'Kept until the app restarts'}</span>
         <button type="button" disabled={busy} onClick={onRemove} className="rounded-md border border-line px-3 py-1.5 text-sm text-ink hover:border-red disabled:opacity-50">
           Compare a different program
         </button>

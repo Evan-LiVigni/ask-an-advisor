@@ -28,12 +28,13 @@ export function rememberUser(email: string, name: string): void {
     .run(normalizeEmail(email), name, t, t);
 }
 
-/** "Delete my data": removes the person's audits, chats and account row. */
+/** "Delete my data": removes the person's audits, what-if audits, chats and account row. */
 export function deleteAllData(email: string): void {
   const e = normalizeEmail(email);
   const d = db();
   d.prepare('DELETE FROM messages WHERE chat_id IN (SELECT id FROM chats WHERE user_email = ?)').run(e);
   d.prepare('DELETE FROM chats WHERE user_email = ?').run(e);
+  d.prepare('DELETE FROM what_if_audits WHERE user_email = ?').run(e);
   d.prepare('DELETE FROM audits WHERE user_email = ?').run(e);
   d.prepare('DELETE FROM users WHERE email = ?').run(e);
 }
@@ -84,7 +85,10 @@ export function saveAudit(
     ).run(id, e, seal(auditLabel(input.audit)), input.fileName, fingerprint, sealJson(input.audit), sealJson(input.context), t, t);
   }
   const extra = d.prepare('SELECT id FROM audits WHERE user_email = ? ORDER BY last_used_at DESC, rowid DESC LIMIT -1 OFFSET ?').all(e, MAX_SAVED_AUDITS) as Array<{ id: string }>;
-  for (const row of extra) d.prepare('DELETE FROM audits WHERE id = ? AND user_email = ?').run(row.id, e);
+  for (const row of extra) {
+    d.prepare('DELETE FROM what_if_audits WHERE audit_id = ? AND user_email = ?').run(row.id, e);
+    d.prepare('DELETE FROM audits WHERE id = ? AND user_email = ?').run(row.id, e);
+  }
   return id;
 }
 
@@ -125,7 +129,52 @@ export function updateAuditContext(email: string, id: string, context: StudentCo
 }
 
 export function deleteAudit(email: string, id: string): boolean {
-  return Number(db().prepare('DELETE FROM audits WHERE id = ? AND user_email = ?').run(id, normalizeEmail(email)).changes) > 0;
+  const e = normalizeEmail(email);
+  db().prepare('DELETE FROM what_if_audits WHERE audit_id = ? AND user_email = ?').run(id, e);
+  return Number(db().prepare('DELETE FROM audits WHERE id = ? AND user_email = ?').run(id, e).changes) > 0;
+}
+
+// ---------- what-if audits (change of major) ----------
+
+export interface SavedWhatIf {
+  id: string;
+  /** The saved audit it was uploaded with. */
+  auditId: string;
+  audit: ParsedDegreeAudit;
+  fileName: string | null;
+  uploadedAt: string;
+}
+
+/**
+ * Saves the what-if audit uploaded with one of the person's saved audits, replacing any earlier one
+ * for that audit. The file name is sealed along with the audit. Returns null if the saved audit
+ * isn't this person's.
+ */
+export function saveWhatIf(email: string, auditId: string, input: { audit: ParsedDegreeAudit; fileName: string | null }): string | null {
+  const e = normalizeEmail(email);
+  const d = db();
+  if (!d.prepare('SELECT 1 FROM audits WHERE id = ? AND user_email = ?').get(auditId, e)) return null;
+  const existing = d.prepare('SELECT id FROM what_if_audits WHERE user_email = ? AND audit_id = ?').get(e, auditId) as { id: string } | undefined;
+  const id = existing?.id ?? randomUUID();
+  const sealed = sealJson({ audit: input.audit, fileName: input.fileName });
+  if (existing) d.prepare('UPDATE what_if_audits SET what_if_sealed = ?, uploaded_at = ? WHERE id = ? AND user_email = ?').run(sealed, now(), id, e);
+  else d.prepare('INSERT INTO what_if_audits (id, user_email, audit_id, what_if_sealed, uploaded_at) VALUES (?, ?, ?, ?, ?)').run(id, e, auditId, sealed, now());
+  return id;
+}
+
+/** The person's saved what-if audits: the one for auditId first, then the rest, newest first. */
+export function savedWhatIfs(email: string, auditId: string | null): SavedWhatIf[] {
+  const rows = db()
+    .prepare('SELECT id, audit_id, what_if_sealed, uploaded_at FROM what_if_audits WHERE user_email = ? ORDER BY (audit_id = ?) DESC, uploaded_at DESC, rowid DESC')
+    .all(normalizeEmail(email), auditId ?? '') as Array<{ id: string; audit_id: string; what_if_sealed: string; uploaded_at: string }>;
+  return rows.flatMap((r) => {
+    const opened = openJson<{ audit: ParsedDegreeAudit; fileName: string | null }>(r.what_if_sealed);
+    return opened?.audit ? [{ id: r.id, auditId: r.audit_id, audit: opened.audit, fileName: opened.fileName ?? null, uploadedAt: r.uploaded_at }] : [];
+  });
+}
+
+export function deleteWhatIf(email: string, id: string): boolean {
+  return Number(db().prepare('DELETE FROM what_if_audits WHERE id = ? AND user_email = ?').run(id, normalizeEmail(email)).changes) > 0;
 }
 
 // ---------- chats ----------
