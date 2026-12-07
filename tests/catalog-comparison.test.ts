@@ -121,7 +121,9 @@ test('comparison: chat tool and text report', () => {
   assert.equal(result.planning_term, 'Summer 2 2027');
   assert.equal(result.must_take[0].course, 'STRT 4501');
   assert.ok(result.can_take_now.courses.length <= 15);
-  assert.equal(tool.run({}, { ...sampleCtx(), audit: null }).ok, false);
+  const none = tool.run({}, { ...sampleCtx(), audit: null });
+  assert.ok(!(none instanceof Promise));
+  assert.equal(none.ok, false);
 
   const view = comparisonToolView(compare(), 3);
   assert.equal((view.can_take_now as { courses: unknown[] }).courses.length, 3);

@@ -4,6 +4,7 @@
  */
 import { formatSh } from '@/shared/format';
 import { toolFailure as fail, type AdvisorTool } from '@/shared/tools/types';
+import { compareAuditToCatalog, comparisonToolView } from '@/features/degree-audit/catalog-comparison';
 import { checkCoursePrerequisites } from '@/features/degree-audit/tools/prerequisites';
 import { calculateCreditProjection, type PlannedCourseInput } from '@/features/degree-audit/tools/projection';
 import { getRemainingRequirements } from '@/features/degree-audit/tools/requirements';
@@ -145,6 +146,35 @@ export const degreeAuditTools: AdvisorTool[] = [
         reconciliation: a.parseReport.checks.filter((c) => ['required-hours', 'earned-vs-courses', 'remaining-math'].includes(c.id)).map((c) => ({ check: c.label, passed: c.passed })),
       };
       return { ok: true, result, summary: `${formatSh(a.credits.earned)} earned, ${formatSh(a.credits.inProgress)} in progress, ${formatSh(a.credits.remainingAfterInProgress)} SH to go`, escalations: [] };
+    },
+  },
+  {
+    label: 'Comparing your audit with the catalog',
+    personal: true,
+    definition: {
+      name: 'compare_audit_to_catalog',
+      description:
+        "Compares the student's whole degree audit with the course catalog. Returns the courses they must take (the only way left to finish a requirement), courses that count toward an open requirement and can be taken now, ones that open up once current courses finish, ones whose prerequisites are missing (with what's missing and what unlocks them), courses that could count twice, and where the audit and catalog disagree. Use it for 'what should I take next', 'what can I take this term' and 'what am I eligible for'. term: the term being planned, such as 'Fall 2027' (defaults to the planning term the student set); in-progress courses count as finished by then.",
+      input_schema: {
+        type: 'object',
+        properties: {
+          term: { type: 'string', description: "Term being planned, e.g. 'Fall 2027'. Leave out to use the student's planning term." },
+          limit: { type: 'integer', minimum: 1, maximum: 30, description: 'Most courses to list in each group (default 15).' },
+        },
+        additionalProperties: false,
+      },
+    },
+    run(input, ctx) {
+      if (!ctx.audit) return fail('No degree audit is attached, so there is nothing to compare with the catalog.');
+      const term = typeof input.term === 'string' && input.term.trim() ? input.term.trim() : ctx.context.planningTerm;
+      const limit = Math.min(30, Math.max(1, Math.round(Number(input.limit) || 15)));
+      const comparison = compareAuditToCatalog(ctx.audit, ctx.catalog, { planningTerm: term });
+      return {
+        ok: true,
+        result: comparisonToolView(comparison, limit),
+        summary: `${comparison.mustTake.length} must-take, ${comparison.canTakeNow.length} can take now`,
+        escalations: [],
+      };
     },
   },
 ];

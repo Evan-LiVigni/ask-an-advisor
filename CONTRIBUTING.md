@@ -10,7 +10,7 @@ The app is split so each person builds in their own folder. If everyone stays in
 | Website search with RAG (item 7) | `src/features/website-search/`, `pipeline/website-search/` | none (it's a chat tool) | Evan |
 | Sign-in and saved chats (item 1) | `src/features/auth/` | `src/app/api/auth/`, `src/app/api/chats/` | Evan |
 | Page layout | `src/shell/` | | Evan |
-| Transfer credit checker (item 2) | `src/features/transfer-credit/` | `src/app/api/transfer/` | Unassigned |
+| Transfer credit checker (item 2) | `src/features/transfer-credit/` | `src/app/api/transfer/` | michaeln1106-wq |
 | Change of major (item 4) | `src/features/change-major/` | `src/app/api/major/` | Unassigned |
 | Class openings (SearchNEU) | `src/features/class-openings/` | `src/app/api/openings/` | Unassigned |
 | Degree audit and planning (built) | `src/features/degree-audit/` | `src/app/api/parse-audit/` | Unassigned |
