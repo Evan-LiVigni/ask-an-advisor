@@ -20,7 +20,7 @@ export interface Method {
 export const METHODS: Method[] = [
   { id: 'audit', label: 'Degree audit', hint: 'Progress and planning', ready: true },
   { id: 'transfer', label: 'Transfer credit', hint: 'Will a course count?', ready: true },
-  { id: 'change-major', label: 'Change of major', hint: 'Coming soon', ready: false }, // src/features/change-major
+  { id: 'change-major', label: 'Change of major', hint: 'What-if comparison', ready: true }, // src/features/change-major
   { id: 'class-openings', label: 'Class openings', hint: 'Live seats, schedules', ready: true }, // src/features/class-openings
 ];
 

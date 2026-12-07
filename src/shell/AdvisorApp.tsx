@@ -28,6 +28,7 @@ import { PastChats } from '@/features/auth/components/PastChats';
 import { SavedAudits } from '@/features/auth/components/SavedAudits';
 import { TransferTab } from '@/features/transfer-credit/components/TransferTab';
 import { ClassOpeningsTab } from '@/features/class-openings/components/ClassOpeningsTab';
+import { ChangeMajorTab } from '@/features/change-major/components/ChangeMajorTab';
 import { METHODS, MethodMenu, type MethodId } from '@/shell/MethodMenu';
 
 type Phase = 'loading' | 'upload' | 'dashboard';
@@ -342,6 +343,8 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
             <section aria-label={toolName} className={`min-h-0 overflow-y-auto bg-panel lg:block lg:border-r lg:border-line ${tab === 'progress' ? 'block' : 'hidden'}`}>
               {method === 'transfer' ? (
                 <TransferTab audit={audit} onCite={handleCite} onAuditExpired={handleExpired} />
+              ) : method === 'change-major' ? (
+                <ChangeMajorTab audit={audit} onCite={handleCite} onAuditExpired={handleExpired} />
               ) : method === 'class-openings' ? (
                 <ClassOpeningsTab audit={audit} context={context} onSaveContext={handleSaveContext} onShowPlan={handleShowPlan} />
               ) : audit && context ? (

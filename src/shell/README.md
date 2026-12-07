@@ -6,7 +6,7 @@
 
 ## Layout (after sign-in)
 
-- **Far left: the Tools menu** (`MethodMenu.tsx`). Degree audit, Transfer credit and Class openings work; Change of major is listed as "Coming soon". Class openings gets a wider tool column because its weekly grid needs the room.
+- **Far left: the Tools menu** (`MethodMenu.tsx`). Degree audit, Transfer credit, Change of major and Class openings all work. Class openings gets a wider tool column because its weekly grid needs the room.
 - **Left: the panel for the chosen tool.**
 - **Middle:** the chat, the same on every tool.
 - **Right:** past chats (signed-in users).
@@ -22,7 +22,7 @@ On a phone the Tools menu becomes a row of buttons you can swipe, above the pane
 |---|---|
 | Degree audit | `src/features/degree-audit/components/AuditPanel.tsx` (built) |
 | Transfer credit | `src/features/transfer-credit/components/TransferTab.tsx` (built) |
-| Change of major | `src/features/change-major/components/ChangeMajorTab.tsx` (planned) |
+| Change of major | `src/features/change-major/components/ChangeMajorTab.tsx` (built) |
 | Class openings | `src/features/class-openings/components/ClassOpeningsTab.tsx` |
 | Past chats | `src/features/auth/components/PastChats.tsx` (built) |
 
