@@ -163,7 +163,7 @@ export async function* runAdvisorTurn(input: AdvisorTurnInput): AsyncGenerator<S
 
   yield {
     type: 'verification',
-    result: verifyAnswer(answer, { audit: input.audit, catalog: input.catalog, toolResults, webSources, userText: userTurns.map((t) => t.content).join('\n') }),
+    result: verifyAnswer(answer, { audit: input.audit, catalog: input.catalog, toolResults, webSources, userText: userTurns.map((t) => t.content).join('\n'), studentContext: input.context }),
   };
   yield { type: 'done', stopReason };
 }

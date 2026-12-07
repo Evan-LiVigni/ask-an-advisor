@@ -4,13 +4,14 @@
  * tool results (web page passages included), and the student's own words. Anything that can't be
  * traced is shown to the student as unverified.
  */
-import type { ParsedDegreeAudit } from '@/shared/types/audit';
+import type { ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
 import type { AnswerVerification, WebSource } from '@/shared/types/chat';
 import { citedSourceNumbers } from '@/features/chat/citations';
 import { findCourseCodes } from '@/shared/academic/courses';
 import { exactCodes } from '@/shared/academic/patterns';
 import type { CourseCatalog } from '@/shared/catalog/catalog';
 import { CREDIT_RULES } from '@/shared/policy/nu-curriculum';
+import { activePlan, plannedCredits, termCredits } from '@/shared/schedule/husky-plan';
 
 const FIGURE_RE = /(\d{1,3}(?:\.\d{1,2})?)\s*(?:SH\b|S\.H\.|semester[- ]hours?\b|credit[- ]hours?\b|credits?\b)/gi;
 const CITE_RE = /\[§\s*([A-Za-z0-9.]+)\]/g;
@@ -31,6 +32,8 @@ export interface VerificationSources {
   userText: string;
   /** Web pages the website search returned this turn. */
   webSources?: readonly WebSource[];
+  /** Planning details; its Husky Plan courses and hours are things the student picked, so they count as known. */
+  studentContext?: StudentContext | null;
 }
 
 export function verifyAnswer(answer: string, sources: VerificationSources): AnswerVerification {
@@ -45,6 +48,8 @@ export function verifyAnswer(answer: string, sources: VerificationSources): Answ
   }
   for (const r of sources.toolResults) for (const code of findCourseCodes(JSON.stringify(r))) knownCodes.add(code);
   for (const code of findCourseCodes(sources.userText.toUpperCase())) knownCodes.add(code);
+  const plan = activePlan(sources.studentContext?.huskyPlan, audit);
+  for (const t of plan) for (const s of t.sections) knownCodes.add(s.course);
   const mentioned = findCourseCodes(answer);
 
   const knownNumbers = new Set<string>(['0', '1', '2', '3', '4', '8', '9']);
@@ -58,6 +63,11 @@ export function verifyAnswer(answer: string, sources: VerificationSources): Answ
   }
   collectNumbers(sources.toolResults, knownNumbers);
   collectNumbers(sources.userText, knownNumbers);
+  if (plan.length) {
+    const planned = plannedCredits(plan);
+    collectNumbers([plan.map((t) => [termCredits(t), t.sections.map((s) => s.credits)]), planned], knownNumbers);
+    if (audit) collectNumbers([audit.credits.earned + audit.credits.inProgress + planned, Math.max(0, audit.credits.required - audit.credits.earned - audit.credits.inProgress - planned)], knownNumbers);
+  }
   collectNumbers(Object.values(CREDIT_RULES), knownNumbers);
   const figures = [...answer.matchAll(FIGURE_RE)].map((m) => m[1]);
 

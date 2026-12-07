@@ -5,7 +5,7 @@
  */
 import { normalizeCourseCode } from '@/shared/academic/courses';
 import { parseTerm } from '@/shared/academic/terms';
-import type { NUpathCode, ParsedDegreeAudit } from '@/shared/types/audit';
+import type { NUpathCode, ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
 import type { MeetingTime, PlannedSection, PlannedTerm, RequirementFill, Weekday } from '@/shared/types/plan';
 
 export const MAX_PLANNED_TERMS = 8;
@@ -143,4 +143,20 @@ export function planNupath(plan: readonly PlannedTerm[]): Map<NUpathCode, PlanCo
 
 export function plannedCredits(plan: readonly PlannedTerm[]): number {
   return Math.round(plan.reduce((a, t) => a + termCredits(t), 0) * 100) / 100;
+}
+
+/**
+ * Keeps the Husky Plan when the student uploads a newer audit. The upload form only sends the
+ * basic planning details, so without this a fresh audit would wipe the plan. Courses that now show
+ * up on the new audit drop out on their own (see activePlan). Nothing is carried to or from the
+ * sample audit.
+ */
+export function carryPlanForward(
+  next: StudentContext,
+  nextAudit: ParsedDegreeAudit,
+  previous: { audit: ParsedDegreeAudit | null; context: StudentContext | null } | null,
+): StudentContext {
+  if (next.huskyPlan?.length) return next;
+  const plan = previous?.audit && !previous.audit.header.isSample && !nextAudit.header.isSample ? (previous.context?.huskyPlan ?? []) : [];
+  return plan.length ? { ...next, huskyPlan: plan } : next;
 }

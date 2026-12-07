@@ -201,10 +201,13 @@ export function createBannerClient(options: BannerClientOptions = {}): BannerCli
     search(term, params, opts = {}) {
       const session = pickSession(term);
       session.pending += 1;
-      const run = session.queue.then(() => runSearch(session, term, params, opts.maxRows ?? 2000, opts.signal));
-      session.queue = run.catch(() => undefined).finally(() => {
-        session.pending -= 1;
-      });
+      // The count drops before the caller sees the result, so a follow-up search reuses this idle session.
+      const run = session.queue
+        .then(() => runSearch(session, term, params, opts.maxRows ?? 2000, opts.signal))
+        .finally(() => {
+          session.pending -= 1;
+        });
+      session.queue = run.catch(() => undefined);
       return run;
     },
   };

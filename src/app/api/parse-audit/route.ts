@@ -10,6 +10,7 @@ import { allowRequest, attachAudit } from '@/features/auth/session-store';
 import { accountSession, sessionPayload } from '@/features/auth/account-session';
 import { saveAudit } from '@/features/auth/saved-data';
 import { sanitizeStudentContext } from '@/shared/student-context';
+import { carryPlanForward } from '@/shared/schedule/husky-plan';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -90,7 +91,7 @@ export async function POST(request: NextRequest) {
     }
   }
 
-  const context = sanitizeStudentContext(contextInput, audit);
+  const context = carryPlanForward(sanitizeStudentContext(contextInput, audit), audit, { audit: session.audit, context: session.context });
   const reReading = assist ? session.savedAuditId : null;
   attachAudit(session, audit, context);
   session.savedAuditId = null;
