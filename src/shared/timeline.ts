@@ -1,8 +1,9 @@
-/** Term-by-term ribbon data for the dashboard: completed terms, current term, co-ops, open future terms. */
+/** Term-by-term ribbon data for the dashboard: completed terms, current term, co-ops, Husky Plan terms, open future terms. */
 import type { AuditTerm, CourseStatus, ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
 import { compareTerms, isHalfTerm, parseTerm, termForDate, termForGraduation, termsBetween } from '@/shared/academic/terms';
+import { activePlan } from '@/shared/schedule/husky-plan';
 
-export type TimelineKind = 'transfer' | 'complete' | 'current' | 'registered' | 'coop' | 'open';
+export type TimelineKind = 'transfer' | 'complete' | 'current' | 'registered' | 'coop' | 'planned' | 'open';
 
 export interface TimelineTerm {
   label: string;
@@ -10,7 +11,8 @@ export interface TimelineTerm {
   year: number | null;
   kind: TimelineKind;
   credits: number;
-  courses: Array<{ code: string; grade: string | null; status: CourseStatus }>;
+  /** PLANNED: picked in the Class openings tab (the Husky Plan), not registered. */
+  courses: Array<{ code: string; grade: string | null; status: CourseStatus | 'PLANNED' }>;
   isHalf: boolean;
   isTarget: boolean;
   sortKey: number;
@@ -33,12 +35,24 @@ export function buildTimeline(audit: ParsedDegreeAudit, context: StudentContext,
     if (c.countsTowardEarned || c.countsTowardInProgress) entry.credits += c.credits;
     map.set(term.label, entry);
   }
+  // Open terms are filled in after the last term on the audit (planned terms don't move that point).
+  const onAudit = [...map.values()].map((e) => e.term).filter((t) => t.year !== null).sort(compareTerms);
+  for (const planned of activePlan(context.huskyPlan, audit)) {
+    const t = parseTerm(planned.term);
+    if (!t || t.year === null) continue;
+    const entry = map.get(t.label) ?? { term: t, courses: [], credits: 0 };
+    for (const s of planned.sections) {
+      if (entry.courses.some((c) => c.code === s.course)) continue;
+      entry.courses.push({ code: s.course, grade: null, status: 'PLANNED' });
+      entry.credits += s.credits;
+    }
+    map.set(t.label, entry);
+  }
   for (const label of coopLabels) {
     const t = parseTerm(label);
     if (t && !map.has(t.label)) map.set(t.label, { term: t, courses: [], credits: 0 });
   }
-  const dated = [...map.values()].map((e) => e.term).filter((t) => t.year !== null).sort(compareTerms);
-  const last = dated.length ? dated[dated.length - 1] : current;
+  const last = onAudit.length ? onAudit[onAudit.length - 1] : current;
   const start = compareTerms(last, current) > 0 ? last : current;
   if (target && target.sortKey > start.sortKey) {
     for (const t of termsBetween(start, target)) if (!map.has(t.label)) map.set(t.label, { term: t, courses: [], credits: 0 });
@@ -52,6 +66,7 @@ export function buildTimeline(audit: ParsedDegreeAudit, context: StudentContext,
       if (term.season === 'TRANSFER') kind = 'transfer';
       else if (coopLabels.has(term.label) || allCoop) kind = 'coop';
       else if (courses.some((c) => c.status === 'IN_PROGRESS')) kind = term.sortKey <= current.sortKey + 1e-9 ? 'current' : 'registered';
+      else if (courses.length && courses.every((c) => c.status === 'PLANNED')) kind = 'planned';
       else if (courses.length) kind = 'complete';
       else kind = 'open';
       return {

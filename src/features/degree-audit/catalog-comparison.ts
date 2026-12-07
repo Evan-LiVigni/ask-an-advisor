@@ -154,6 +154,11 @@ export interface CatalogComparison {
 export interface CompareOptions {
   /** Term the student is planning, e.g. "Fall 2027". In-progress courses count as finished before it. */
   planningTerm?: string | null;
+  /**
+   * Courses the student has planned for earlier terms (the Husky Plan). They count as planned for
+   * prerequisites and are not offered again as options.
+   */
+  plannedRecords?: PrereqRecord[];
 }
 
 /* ------------------------------------------------------------------------------------------------
@@ -195,6 +200,8 @@ function eligibilityOf(code: string, records: readonly PrereqRecord[], target: n
       return { eligibility: 'ELIGIBLE_NOW', missing: [], notes: snapshot.notes };
     case 'SATISFIED_PENDING_IN_PROGRESS':
       return { eligibility: 'ELIGIBLE_AFTER_IN_PROGRESS', missing: [], notes: snapshot.notes };
+    case 'SATISFIED_IF_PLANNED':
+      return { eligibility: 'ELIGIBLE_AFTER_IN_PROGRESS', missing: [], notes: [...snapshot.notes, 'Met once the courses planned for earlier terms are finished.'] };
     case 'NEEDS_MANUAL_CHECK':
       return { eligibility: 'CHECK_MANUALLY', missing: snapshot.missing, notes: snapshot.notes };
     default:
@@ -326,10 +333,11 @@ export function compareAuditToCatalog(audit: ParsedDegreeAudit, catalog: CourseC
   const fullSubjects = subjectsWithFullData(catalog);
   const planned = options.planningTerm ? parseTerm(options.planningTerm) : null;
   const target = planned && planned.year !== null ? planned.sortKey : null;
-  const records = auditPrereqRecords(audit);
+  const fromPlan = options.plannedRecords ?? [];
+  const records = [...auditPrereqRecords(audit), ...fromPlan];
   const warnings: string[] = [];
 
-  const taken = new Set(audit.courses.filter((c) => c.countsTowardEarned || c.countsTowardInProgress).map((c) => c.courseCode));
+  const taken = new Set([...audit.courses.filter((c) => c.countsTowardEarned || c.countsTowardInProgress).map((c) => c.courseCode), ...fromPlan.map((r) => r.code)]);
   const priorAttempts = new Map<string, string[]>();
   for (const c of audit.courses) {
     if (taken.has(c.courseCode) || !['FAILED', 'WITHDRAWN', 'INCOMPLETE', 'NOT_ENROLLED'].includes(c.status)) continue;

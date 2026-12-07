@@ -5,6 +5,7 @@
  * deterministically by `src/lib/audit-parser` from a Northeastern DARS / myPAWS audit
  * (PDF, HTML, or text) and is never written to disk.
  */
+import type { PlannedTerm } from '@/shared/types/plan';
 
 /** Requirement-level status codes printed in the left margin of a DARS requirement block. */
 export type RequirementStatus = 'OK' | 'IP' | 'NO' | 'NA' | 'OPT';
@@ -283,6 +284,8 @@ export interface StudentContext {
   internationalStudent: boolean;
   /** Free-text notes (minor being considered, constraints). Never parsed for policy decisions. */
   notes: string | null;
+  /** Schedules picked in the Class openings tab, one per term (the Husky Plan). Missing on older saves. */
+  huskyPlan?: PlannedTerm[];
 }
 
 export const EMPTY_STUDENT_CONTEXT: StudentContext = {
@@ -291,6 +294,7 @@ export const EMPTY_STUDENT_CONTEXT: StudentContext = {
   targetGraduation: null,
   internationalStudent: false,
   notes: null,
+  huskyPlan: [],
 };
 
 /** Server-side, in-memory only. Wiped on "Clear audit data", inactivity, or server restart. */

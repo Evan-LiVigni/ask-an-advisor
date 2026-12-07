@@ -21,7 +21,7 @@ export const METHODS: Method[] = [
   { id: 'audit', label: 'Degree audit', hint: 'Progress and planning', ready: true },
   { id: 'transfer', label: 'Transfer credit', hint: 'Will a course count?', ready: true },
   { id: 'change-major', label: 'Change of major', hint: 'Coming soon', ready: false }, // src/features/change-major
-  { id: 'class-openings', label: 'Class openings', hint: 'Coming soon', ready: false }, // src/features/class-openings
+  { id: 'class-openings', label: 'Class openings', hint: 'Live seats, schedules', ready: true }, // src/features/class-openings
 ];
 
 export function MethodMenu({ active, onPick }: { active: MethodId; onPick: (id: MethodId) => void }) {

@@ -6,7 +6,7 @@
 
 ## Layout (after sign-in)
 
-- **Far left: the Tools menu** (`MethodMenu.tsx`). Degree audit and Transfer credit work; Change of major and Class openings are listed as "Coming soon".
+- **Far left: the Tools menu** (`MethodMenu.tsx`). Degree audit, Transfer credit and Class openings work; Change of major is listed as "Coming soon". Class openings gets a wider tool column because its weekly grid needs the room.
 - **Left: the panel for the chosen tool.**
 - **Middle:** the chat, the same on every tool.
 - **Right:** past chats (signed-in users).
@@ -23,7 +23,7 @@ On a phone the Tools menu becomes a row of buttons you can swipe, above the pane
 | Degree audit | `src/features/degree-audit/components/AuditPanel.tsx` (built) |
 | Transfer credit | `src/features/transfer-credit/components/TransferTab.tsx` (built) |
 | Change of major | `src/features/change-major/components/ChangeMajorTab.tsx` (planned) |
-| Class openings | `src/features/class-openings/components/OpeningsPanel.tsx` (planned) |
+| Class openings | `src/features/class-openings/components/ClassOpeningsTab.tsx` |
 | Past chats | `src/features/auth/components/PastChats.tsx` (built) |
 
 The sketch is in the "Signed-in home screen" whiteboard linked from `docs/architecture.md`.

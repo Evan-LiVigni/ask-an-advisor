@@ -2,6 +2,8 @@
 
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import { describePattern } from '@/shared/academic/patterns';
+import { activePlan, planFillsByRequirement, planNupath, plannedCredits, withoutPlannedTerm, type PlanCourseRef } from '@/shared/schedule/husky-plan';
+import { HuskyPlanSection } from '@/features/degree-audit/components/HuskyPlan';
 import { formatSh, monthYear, plural, prettyTitle } from '@/shared/format';
 import { CLASS_STANDING_THRESHOLDS, NUPATH_ATTRIBUTES } from '@/shared/policy/nu-curriculum';
 import { buildTimeline, type TimelineTerm } from '@/shared/timeline';
@@ -16,13 +18,29 @@ interface Props {
   canAssist: boolean;
   assistBusy: boolean;
   onAssist: () => void;
+  /** Opens the Class openings tab (to plan or change a term). */
+  onShowClassOpenings: () => void;
 }
 
 const sectionHeading = 'font-display text-lg font-semibold text-ink';
 
-export function AuditPanel({ audit, context, highlightId, onCite, onSaveContext, canAssist, assistBusy, onAssist }: Props) {
+export function AuditPanel({ audit, context, highlightId, onCite, onSaveContext, canAssist, assistBusy, onAssist, onShowClassOpenings }: Props) {
   const timeline = useMemo(() => buildTimeline(audit, context, new Date()), [audit, context]);
+  const plan = useMemo(() => activePlan(context.huskyPlan, audit), [audit, context.huskyPlan]);
+  const planFills = useMemo(() => planFillsByRequirement(plan), [plan]);
+  const plannedNupath = useMemo(() => planNupath(plan), [plan]);
+  const [planBusy, setPlanBusy] = useState(false);
   const low = audit.parseReport.confidence === 'LOW';
+
+  async function removeTerm(term: string) {
+    setPlanBusy(true);
+    try {
+      await onSaveContext({ ...context, huskyPlan: withoutPlannedTerm(context.huskyPlan, term) });
+    } finally {
+      setPlanBusy(false);
+    }
+  }
+
   return (
     <div className="pb-12">
       <ProgramHeader audit={audit} />
@@ -37,10 +55,11 @@ export function AuditPanel({ audit, context, highlightId, onCite, onSaveContext,
           )}
         </div>
       )}
-      <CreditGrid audit={audit} onCite={onCite} />
+      <CreditGrid audit={audit} onCite={onCite} planned={plannedCredits(plan)} />
       <TermRibbon terms={timeline} />
-      <NupathGrid entries={audit.nupath} onCite={onCite} />
-      <RequirementList audit={audit} highlightId={highlightId} />
+      <HuskyPlanSection audit={audit} plan={plan} onCite={onCite} onRemoveTerm={removeTerm} onShowClassOpenings={onShowClassOpenings} busy={planBusy} />
+      <NupathGrid entries={audit.nupath} onCite={onCite} planned={plannedNupath} />
+      <RequirementList audit={audit} highlightId={highlightId} planFills={planFills} />
       <PlanningDetails context={context} onSave={onSaveContext} />
       <ParseReportPanel audit={audit} />
     </div>
@@ -77,7 +96,7 @@ function ProgramHeader({ audit }: { audit: ParsedDegreeAudit }) {
   );
 }
 
-function CreditGrid({ audit, onCite }: { audit: ParsedDegreeAudit; onCite: (id: string) => void }) {
+function CreditGrid({ audit, onCite, planned }: { audit: ParsedDegreeAudit; onCite: (id: string) => void; planned: number }) {
   const { required, earned, inProgress, remainingAfterInProgress } = audit.credits;
   const cells = Math.max(1, Math.ceil(required / 4));
   const totalsId = audit.requirements.find((b) => b.category === 'TOTAL_HOURS')?.id ?? null;
@@ -98,7 +117,7 @@ function CreditGrid({ audit, onCite }: { audit: ParsedDegreeAudit; onCite: (id: 
       <p className="mt-1 text-sm text-muted">Each square is one 4 SH course; {formatSh(required)} SH are required.</p>
       <div
         role="img"
-        aria-label={`${formatSh(earned)} of ${formatSh(required)} semester hours earned, ${formatSh(inProgress)} in progress, ${formatSh(remainingAfterInProgress)} still needed`}
+        aria-label={`${formatSh(earned)} of ${formatSh(required)} semester hours earned, ${formatSh(inProgress)} in progress, ${planned ? `${formatSh(planned)} planned, ` : ''}${formatSh(remainingAfterInProgress)} still needed`}
         className="mt-4 grid gap-[3px]"
         style={{ gridTemplateColumns: `repeat(${cells}, minmax(0, 1fr))` }}
       >
@@ -106,10 +125,12 @@ function CreditGrid({ audit, onCite }: { audit: ParsedDegreeAudit; onCite: (id: 
           const start = i * 4;
           const e = clamp((earned - start) / 4);
           const ip = clamp((earned + inProgress - start) / 4) - e;
+          const pl = clamp((earned + inProgress + planned - start) / 4) - e - ip;
           return (
             <div key={i} className="relative aspect-[3/5] overflow-hidden rounded-[2px] border border-line bg-panel">
               {e > 0 && <div className="absolute inset-y-0 left-0 bg-ink" style={{ width: `${e * 100}%` }} />}
               {ip > 0 && <div className="hatch absolute inset-y-0" style={{ left: `${e * 100}%`, width: `${ip * 100}%` }} />}
+              {pl > 0 && <div className="absolute inset-y-0 bg-red/30" style={{ left: `${(e + ip) * 100}%`, width: `${pl * 100}%` }} />}
             </div>
           );
         })}
@@ -122,9 +143,10 @@ function CreditGrid({ audit, onCite }: { audit: ParsedDegreeAudit; onCite: (id: 
           </span>
         ))}
       </div>
-      <dl className="mt-3 grid grid-cols-3 gap-3">
+      <dl className={`mt-3 grid gap-3 ${planned > 0 ? 'grid-cols-2 sm:grid-cols-4' : 'grid-cols-3'}`}>
         <Legend swatch="bg-ink" label="Earned" value={earned} />
         <Legend swatch="hatch border border-ink" label="In progress" value={inProgress} />
+        {planned > 0 && <Legend swatch="bg-red/30" label="Husky Plan" value={planned} />}
         <Legend swatch="border border-line bg-panel" label="Still needed" value={remainingAfterInProgress} emphasize />
       </dl>
     </section>
@@ -156,6 +178,8 @@ function termCard(t: TimelineTerm): string {
     case 'current':
     case 'registered':
       return `${base} border-ink border-[1.5px] bg-panel`;
+    case 'planned':
+      return `${base} border-dashed border-red/60 bg-panel`;
     case 'open':
       return `${base} border-dashed border-line`;
     default:
@@ -171,18 +195,18 @@ function TermRibbon({ terms }: { terms: TimelineTerm[] }) {
         <h2 id="terms-heading" className={sectionHeading}>
           Term by term
         </h2>
-        <p className="text-xs text-muted">Co-op terms shaded red</p>
+        <p className="text-xs text-muted">Co-op terms shaded red, Husky Plan terms outlined red</p>
       </div>
       <ol className="mt-3 flex gap-2 overflow-x-auto px-6 pb-2">
         {terms.map((t) => (
           <li key={t.label} className={termCard(t)}>
-            <p className={t.kind === 'coop' ? 'text-red-ink' : 'text-muted'}>{t.season}</p>
+            <p className={t.kind === 'coop' || t.kind === 'planned' ? 'text-red-ink' : 'text-muted'}>{t.season}</p>
             <p className="text-sm font-semibold text-ink tabular">{t.year ?? 'Credit'}</p>
             <ul className="mt-2 min-h-[2.5rem] space-y-0.5">
               {t.kind === 'coop' && <li className="font-medium text-red-ink">Co-op</li>}
               {t.courses.slice(0, 5).map((c) => (
                 <li key={c.code} className="flex items-center gap-1.5 text-ink tabular">
-                  <span aria-hidden className={`inline-block h-1.5 w-1.5 rounded-[1px] ${c.status === 'IN_PROGRESS' ? 'hatch border border-ink' : 'bg-ink'}`} />
+                  <span aria-hidden className={`inline-block h-1.5 w-1.5 rounded-[1px] ${c.status === 'IN_PROGRESS' ? 'hatch border border-ink' : c.status === 'PLANNED' ? 'bg-red/40 ring-1 ring-red' : 'bg-ink'}`} />
                   {c.code}
                 </li>
               ))}
@@ -198,15 +222,16 @@ function TermRibbon({ terms }: { terms: TimelineTerm[] }) {
   );
 }
 
-function nupathTile(n: NUpathStatusEntry): string {
+function nupathTile(n: NUpathStatusEntry, planned: boolean): string {
   const base = 'relative h-full min-h-[4.75rem] w-full rounded-md p-1.5 text-left';
   if (n.status === 'SATISFIED') return `${base} bg-ink text-panel`;
   if (n.status === 'IN_PROGRESS') return `${base} border-[1.5px] border-ink bg-panel text-ink`;
+  if (n.status === 'REMAINING' && planned) return `${base} border-[1.5px] border-dashed border-red bg-red-wash/50 text-ink hover:border-red`;
   if (n.status === 'REMAINING') return `${base} border border-line bg-panel text-ink hover:border-red`;
   return `${base} border border-dashed border-line text-muted`;
 }
 
-function NupathGrid({ entries, onCite }: { entries: NUpathStatusEntry[]; onCite: (id: string) => void }) {
+function NupathGrid({ entries, onCite, planned }: { entries: NUpathStatusEntry[]; onCite: (id: string) => void; planned: Map<string, PlanCourseRef[]> }) {
   const done = entries.filter((n) => n.status === 'SATISFIED').length;
   return (
     <section aria-labelledby="nupath-heading" className="border-t border-line px-6 py-5">
@@ -219,7 +244,8 @@ function NupathGrid({ entries, onCite }: { entries: NUpathStatusEntry[]; onCite:
       <ul className="mt-3 grid grid-cols-[repeat(auto-fill,minmax(5.25rem,1fr))] gap-1.5">
         {entries.map((n) => {
           const cite = n.source ? n.source.subRequirementId ?? n.source.requirementId : null;
-          const state = n.status === 'SATISFIED' ? 'complete' : n.status === 'IN_PROGRESS' ? 'in progress' : n.status === 'REMAINING' ? 'still needed' : 'not on audit';
+          const plannedBy = n.status === 'REMAINING' ? (planned.get(n.code) ?? []) : [];
+          const state = n.status === 'SATISFIED' ? 'complete' : n.status === 'IN_PROGRESS' ? 'in progress' : plannedBy.length ? `in your Husky Plan (${plannedBy.map((p) => `${p.course}, ${p.term}`).join('; ')})` : n.status === 'REMAINING' ? 'still needed' : 'not on audit';
           return (
             <li key={n.code} className="flex">
               <button
@@ -228,10 +254,11 @@ function NupathGrid({ entries, onCite }: { entries: NUpathStatusEntry[]; onCite:
                 onClick={() => cite && onCite(cite)}
                 title={`${n.name}: ${state}${n.satisfiedBy.length ? ` (${n.satisfiedBy.join(', ')})` : ''}`}
                 aria-label={`${n.code}, ${n.name}, ${state}`}
-                className={nupathTile(n)}
+                className={nupathTile(n, plannedBy.length > 0)}
               >
                 {n.status === 'IN_PROGRESS' && <span aria-hidden className="hatch absolute inset-x-0 top-0 h-1.5 rounded-t-[4px]" />}
-                {n.status === 'REMAINING' && <span aria-hidden className="absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-red" />}
+                {n.status === 'REMAINING' && !plannedBy.length && <span aria-hidden className="absolute right-1.5 top-1.5 h-1.5 w-1.5 rounded-full bg-red" />}
+                {plannedBy.length > 0 && <span className="absolute right-1.5 top-1 text-[9.5px] font-medium text-red-ink">Planned</span>}
                 <span className="block pt-0.5 text-sm font-semibold">{n.code}</span>
                 <span className={`mt-0.5 block text-[10.5px] leading-tight ${n.status === 'SATISFIED' ? 'opacity-75' : 'text-muted'}`}>{NUPATH_ATTRIBUTES[n.code].shortName.replace(/\//g, '/\u200b')}</span>
               </button>
@@ -243,6 +270,7 @@ function NupathGrid({ entries, onCite }: { entries: NUpathStatusEntry[]; onCite:
         <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-[2px] bg-ink" />Complete</span>
         <span className="flex items-center gap-1.5"><span className="hatch h-2.5 w-2.5 rounded-[2px] border border-ink" />In progress</span>
         <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-red" />Still needed</span>
+        <span className="flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-[2px] border border-dashed border-red" />In your Husky Plan</span>
       </p>
     </section>
   );
@@ -277,7 +305,17 @@ function CourseChip({ c }: { c: AuditCourse }) {
   );
 }
 
-function SubRow({ s, courses, highlighted }: { s: SubRequirement; courses: AuditCourse[]; highlighted: boolean }) {
+function PlannedChip({ p }: { p: PlanCourseRef }) {
+  return (
+    <span className="inline-flex items-center gap-1.5 rounded border border-dashed border-red/70 px-1.5 py-0.5 text-xs text-ink tabular" title="In your Husky Plan">
+      <span aria-hidden className="inline-block h-1.5 w-1.5 rounded-[1px] bg-red/40 ring-1 ring-red" />
+      {p.course}
+      <span className="text-muted">planned {p.term}</span>
+    </span>
+  );
+}
+
+function SubRow({ s, courses, highlighted, planned }: { s: SubRequirement; courses: AuditCourse[]; highlighted: boolean; planned: PlanCourseRef[] }) {
   const options = s.selectFrom.map(describePattern);
   return (
     <li id={`audit-${s.id}`} className={`-mx-2 rounded-md px-2 py-2 ${highlighted ? 'flash' : ''}`}>
@@ -289,10 +327,13 @@ function SubRow({ s, courses, highlighted }: { s: SubRequirement; courses: Audit
             {s.alternativeToPrevious && <span className="ml-1 text-xs text-muted">(or the part above)</span>}
           </p>
           {s.needs && s.status !== 'COMPLETE' && <p className="text-xs font-medium text-red-ink">Needs {s.needs.text}</p>}
-          {courses.length > 0 && (
+          {(courses.length > 0 || planned.length > 0) && (
             <div className="mt-1 flex flex-wrap gap-1">
               {courses.map((c) => (
                 <CourseChip key={c.key} c={c} />
+              ))}
+              {planned.map((p) => (
+                <PlannedChip key={`${p.term}-${p.crn}`} p={p} />
               ))}
             </div>
           )}
@@ -309,7 +350,13 @@ function SubRow({ s, courses, highlighted }: { s: SubRequirement; courses: Audit
   );
 }
 
-function RequirementList({ audit, highlightId }: { audit: ParsedDegreeAudit; highlightId: string | null }) {
+/** Planned courses that fill this block or any of its parts. */
+function plannedIn(b: RequirementBlock, planFills: Map<string, PlanCourseRef[]>): number {
+  const ids = [b.id, ...b.subRequirements.map((s) => s.id)];
+  return new Set(ids.flatMap((id) => (planFills.get(id) ?? []).map((p) => `${p.term}|${p.crn}`))).size;
+}
+
+function RequirementList({ audit, highlightId, planFills }: { audit: ParsedDegreeAudit; highlightId: string | null; planFills: Map<string, PlanCourseRef[]> }) {
   const byKey = useMemo(() => new Map(audit.courses.map((c) => [c.key, c])), [audit]);
   const blocks = audit.requirements.filter((b) => b.category !== 'TOTAL_HOURS');
   const open = blocks.filter((b) => b.status === 'NO' || b.status === 'IP');
@@ -350,6 +397,9 @@ function RequirementList({ audit, highlightId }: { audit: ParsedDegreeAudit; hig
                 <span className="min-w-0 flex-1">
                   <span className="block font-medium text-ink">{prettyTitle(b.title)}</span>
                   <span className={`block text-sm ${b.status === 'NO' ? 'text-red-ink' : 'text-muted'}`}>{blockSummary(b)}</span>
+                  {(b.status === 'NO' || b.status === 'IP') && plannedIn(b, planFills) > 0 && (
+                    <span className="block text-xs text-red-ink">{plannedIn(b, planFills)} planned in your Husky Plan</span>
+                  )}
                 </span>
                 <span className="mt-0.5 text-xs text-muted tabular">{b.id}</span>
               </button>
@@ -360,12 +410,13 @@ function RequirementList({ audit, highlightId }: { audit: ParsedDegreeAudit; hig
                   ))}
                   <ul>
                     {b.subRequirements.map((s) => (
-                      <SubRow key={s.id} s={s} courses={s.courseKeys.map((k) => byKey.get(k)).filter((c): c is AuditCourse => c !== undefined)} highlighted={highlightId === s.id} />
+                      <SubRow key={s.id} s={s} courses={s.courseKeys.map((k) => byKey.get(k)).filter((c): c is AuditCourse => c !== undefined)} highlighted={highlightId === s.id} planned={planFills.get(s.id) ?? []} />
                     ))}
                   </ul>
                   {b.subRequirements.length === 0 && (
                     <div className="mt-1 flex flex-wrap gap-1">
                       {b.courseKeys.map((k) => byKey.get(k)).filter((c): c is AuditCourse => c !== undefined).map((c) => <CourseChip key={c.key} c={c} />)}
+                      {(planFills.get(b.id) ?? []).map((p) => <PlannedChip key={`${p.term}-${p.crn}`} p={p} />)}
                     </div>
                   )}
                 </div>
@@ -391,6 +442,7 @@ function PlanningDetails({ context, onSave }: { context: StudentContext; onSave:
     setState('saving');
     try {
       await onSave({
+        ...context,
         planningTerm: planningTerm.trim() || null,
         coopTerms: coopTerms.split(/[,;]/).map((s) => s.trim()).filter(Boolean),
         targetGraduation: targetGraduation.trim() || null,

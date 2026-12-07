@@ -30,7 +30,9 @@ Optional: Google sign-in and saved chats need three keys in `.env.local` (see `s
 **Works now**
 - **Degree audit and planning:** upload a PDF, HTML or text audit; 8 reading checks; progress view; planning details; advisor tools with credit math in code, including `compare_audit_to_catalog` (must take, can take now, not yet eligible) and `npm run compare:audit`.
 - **Transfer credit checker (item 2):** chat tools that check courses against Northeastern's Transfer Equivalency Database and the transfer rules, `/api/transfer`, and a Transfer credit tool on the page.
-- **Tools menu:** on the left of the page, picks Degree audit or Transfer credit; Change of major and Class openings are listed as coming soon.
+- **Tools menu:** on the left of the page, picks Degree audit, Transfer credit or Class openings; Change of major is listed as coming soon.
+- **Class openings and schedule builder:** live seats and waitlists from Northeastern's class search (Banner), with SearchNEU for instructor names and as a backup. Builds clash-free schedules from the courses the audit still needs (filling NUpath gaps from Banner's live attribute search), shows a few options side by side on a weekly grid, and a `check_class_openings` chat tool.
+- **Husky Plan:** the schedule a student picks is saved with their planning details and shows on the Degree audit tab (semester hours, term ribbon, NUpath tiles and each requirement it fills); the chat sees it too.
 - **Chat:** answers from Ollama (qwen3:8b) cited to the audit (`[§R01]`); every course code, credit figure and citation is checked; 8 situations are flagged for a person.
 - **Website search with RAG:** 1,266 scraped Northeastern pages, the `search_university_pages` tool, and `[src]` links with a source list under each answer.
 - **Google sign-in and saved data:** audits and chats saved per email in an encrypted SQLite file; Past chats panel to reopen, continue or delete; the audit comes back on the next visit; Delete all my saved data.
@@ -41,7 +43,6 @@ Optional: Google sign-in and saved chats need three keys in `.env.local` (see `s
 |---|---|---|
 | Advisor email hand-off (item 5) | `src/features/chat/` | Email an advisor when the checker can't confirm an answer or a flag needs a person |
 | Change of major (item 4) | `src/features/change-major/` | What-if audit, `compare_programs` tool, Change-major tab |
-| Class openings | `src/features/class-openings/` | Live seats and waitlists from SearchNEU, `check_class_openings` tool |
 | Meaning search | `pipeline/website-search/` | `ollama pull nomic-embed-text`, then `npm run search:index` (keyword search works without it) |
 | Registrar pages | `pipeline/website-search/` | The December scrape saved only 5 Registrar pages; fix and rescrape |
 
@@ -59,7 +60,7 @@ Each piece of the app lives in its own folder under `src/features/`, so teammate
 | `src/features/auth/` | Sign-in and saved chats and audits (item 1) | Evan | Built |
 | `src/features/transfer-credit/` | Transfer credit checker (item 2) | michaeln1106-wq | Built |
 | `src/features/change-major/` | Change-of-major scenarios (item 4) | Unassigned | Planned |
-| `src/features/class-openings/` | Live open seats and waitlists from SearchNEU | Unassigned | Planned |
+| `src/features/class-openings/` | Live seats from Northeastern's class search, schedule builder, Husky Plan | Evan | Built |
 | `pipeline/website-search/` | Notebook that scrapes the website pages for item 7 | Evan | Built |
 
 Each folder has its own README with the plan for that piece. [docs/architecture.md](docs/architecture.md) shows how they fit together.

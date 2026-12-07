@@ -29,7 +29,7 @@ ask-an-advisor/
 │       ├── auth/               Built: Google sign-in, saved audits and chats (item 1)
 │       ├── transfer-credit/    Built: transfer credit checker (item 2)
 │       ├── change-major/       Planned: change-of-major scenarios (item 4)
-│       └── class-openings/     Planned: live open seats and waitlists from SearchNEU
+│       └── class-openings/     Live seats (Banner, SearchNEU backup), schedule builder, Husky Plan
 ├── pipeline/website-search/    Scraper notebook that collects pages for item 7
 ├── scripts/                    Command-line helpers (catalog import, parser check)
 ├── tests/                      Automated tests, one file per piece

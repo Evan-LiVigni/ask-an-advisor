@@ -214,3 +214,34 @@ body {
   border-color: var(--red);
   color: var(--red-ink);
 }
+
+/* Course colors on weekly schedules (class openings, Husky Plan). Tinted fill, solid left edge. */
+.tone-0 { --tone: #c8102e; }
+.tone-1 { --tone: #2f5aa8; }
+.tone-2 { --tone: #0f7a6c; }
+.tone-3 { --tone: #b45309; }
+.tone-4 { --tone: #7c3aed; }
+.tone-5 { --tone: #4d7c0f; }
+.tone-6 { --tone: #be185d; }
+.tone-7 { --tone: #475569; }
+@media (prefers-color-scheme: dark) {
+  .tone-0 { --tone: #ef4b63; }
+  .tone-1 { --tone: #6f9be8; }
+  .tone-2 { --tone: #3cc2ae; }
+  .tone-3 { --tone: #f59e0b; }
+  .tone-4 { --tone: #a78bfa; }
+  .tone-5 { --tone: #a3d14b; }
+  .tone-6 { --tone: #f472b6; }
+  .tone-7 { --tone: #94a3b8; }
+}
+.tone-block {
+  background: color-mix(in srgb, var(--tone) 15%, var(--panel));
+  border-left: 3px solid var(--tone);
+  color: var(--ink);
+}
+.tone-block.tone-dashed {
+  background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--tone) 15%, var(--panel)) 0 6px, var(--panel) 6px 9px);
+}
+.tone-dot {
+  background: var(--tone);
+}

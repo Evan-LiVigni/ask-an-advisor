@@ -27,6 +27,7 @@ import { AccountMenu } from '@/features/auth/components/AccountMenu';
 import { PastChats } from '@/features/auth/components/PastChats';
 import { SavedAudits } from '@/features/auth/components/SavedAudits';
 import { TransferTab } from '@/features/transfer-credit/components/TransferTab';
+import { ClassOpeningsTab } from '@/features/class-openings/components/ClassOpeningsTab';
 import { METHODS, MethodMenu, type MethodId } from '@/shell/MethodMenu';
 
 type Phase = 'loading' | 'upload' | 'dashboard';
@@ -156,6 +157,19 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
     const s = await saveStudentContext(next);
     if (s.context) setContext(s.context);
     setSuggestions(s.suggestions);
+  }, []);
+
+  /** From Class openings to the Husky Plan on the Degree audit tab. */
+  const handleShowPlan = useCallback(() => {
+    setMethod('audit');
+    setTab('progress');
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    requestAnimationFrame(() => document.getElementById('husky-plan')?.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' }));
+  }, []);
+
+  const handleShowClassOpenings = useCallback(() => {
+    setMethod('class-openings');
+    setTab('progress');
   }, []);
 
   // ---------- saved audits and chats ----------
@@ -313,9 +327,13 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
           </nav>
           <main
             className={`grid min-h-0 flex-1 grid-cols-[minmax(0,1fr)] ${tab === 'progress' ? 'grid-rows-[auto_minmax(0,1fr)]' : 'grid-rows-[minmax(0,1fr)]'} lg:grid-rows-[minmax(0,1fr)] ${
-              signedIn
-                ? 'lg:grid-cols-[11rem_minmax(340px,34%)_minmax(0,1fr)_minmax(220px,16rem)]'
-                : 'lg:grid-cols-[11rem_minmax(380px,40%)_minmax(0,1fr)]'
+              method === 'class-openings'
+                ? signedIn
+                  ? 'lg:grid-cols-[11rem_minmax(460px,48%)_minmax(0,1fr)_minmax(200px,14rem)]'
+                  : 'lg:grid-cols-[11rem_minmax(480px,54%)_minmax(0,1fr)]'
+                : signedIn
+                  ? 'lg:grid-cols-[11rem_minmax(340px,34%)_minmax(0,1fr)_minmax(220px,16rem)]'
+                  : 'lg:grid-cols-[11rem_minmax(380px,40%)_minmax(0,1fr)]'
             }`}
           >
             <div className={`min-h-0 min-w-0 lg:block ${tab === 'progress' ? 'block' : 'hidden'}`}>
@@ -324,6 +342,8 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
             <section aria-label={toolName} className={`min-h-0 overflow-y-auto bg-panel lg:block lg:border-r lg:border-line ${tab === 'progress' ? 'block' : 'hidden'}`}>
               {method === 'transfer' ? (
                 <TransferTab audit={audit} onCite={handleCite} onAuditExpired={handleExpired} />
+              ) : method === 'class-openings' ? (
+                <ClassOpeningsTab audit={audit} context={context} onSaveContext={handleSaveContext} onShowPlan={handleShowPlan} />
               ) : audit && context ? (
                 <AuditPanel
                   audit={audit}
@@ -334,6 +354,7 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
                   canAssist={assistAvailable && Boolean(lastFile)}
                   assistBusy={assistBusy}
                   onAssist={handleAssist}
+                  onShowClassOpenings={handleShowClassOpenings}
                 />
               ) : (
                 <div className="p-8">

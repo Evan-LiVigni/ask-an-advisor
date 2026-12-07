@@ -1,6 +1,7 @@
 /** Validation for the self-reported planning context. Safe in the browser and on the server. */
 import type { ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
 import { normalizeTermLabel, termForGraduation } from '@/shared/academic/terms';
+import { sanitizeHuskyPlan } from '@/shared/schedule/husky-plan';
 
 const term = (v: unknown): string | null => (typeof v === 'string' && v.trim() ? normalizeTermLabel(v.trim()).slice(0, 40) : null);
 
@@ -19,5 +20,6 @@ export function sanitizeStudentContext(input: unknown, audit: ParsedDegreeAudit 
     targetGraduation,
     internationalStudent: obj.internationalStudent === true,
     notes: typeof obj.notes === 'string' && obj.notes.trim() ? obj.notes.trim().slice(0, 500) : null,
+    huskyPlan: sanitizeHuskyPlan(obj.huskyPlan),
   };
 }
