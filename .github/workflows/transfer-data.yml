@@ -1,0 +1,76 @@
+# Keeps a saved copy of Northeastern's Transfer Equivalency Database in transfer-data/, so the
+# transfer credit tool answers instantly (and offline) for the schools students ask about most:
+# AP, IB, CUNY, Boston-area community colleges and Massachusetts state universities. Any other
+# school is still looked up live by the app the first time someone asks.
+#
+# Runs on the 3rd of every month, and on demand from the Actions tab ("Run workflow"), where you
+# can also name extra schools. It reads one page every 1.5 seconds (the site has a firewall), saves
+# whatever it read even if it is stopped early, and commits only transfer-data/. A stopped run
+# picks up where it left off next time. See scripts/import-transfer.ts.
+name: Transfer data
+
+on:
+  schedule:
+    - cron: '23 7 3 * *'
+  workflow_dispatch:
+    inputs:
+      schools:
+        description: 'Extra schools to save, separated by commas (optional), e.g. Bentley University, Babson College'
+        required: false
+        default: ''
+  # The first test run, when this workflow was added. It only fires for this branch.
+  push:
+    branches: ['transfer-credit/data-import']
+    paths: ['.github/workflows/transfer-data.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: transfer-data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Save the starter schools
+        # --max-age 25 re-reads anything saved more than 25 days ago, so each monthly run refreshes everything.
+        run: npm run import:transfer -- --starter --max-age 25
+
+      - name: Save extra schools
+        if: ${{ !cancelled() && inputs.schools != '' }}
+        env:
+          SCHOOLS: ${{ inputs.schools }}
+        run: |
+          names=()
+          IFS=',' read -ra parts <<< "$SCHOOLS"
+          for p in "${parts[@]}"; do
+            name="$(echo "$p" | xargs)"
+            [ -n "$name" ] && names+=("$name")
+          done
+          npm run import:transfer -- --max-age 25 "${names[@]}"
+
+      - name: Commit what was saved
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add transfer-data
+          if git diff --cached --quiet; then
+            echo "No changes to the saved transfer data."
+            exit 0
+          fi
+          git commit -m "Update saved transfer data ($(date -u +%Y-%m-%d))" -m "From Northeastern's Transfer Equivalency Database, by the Transfer data workflow."
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
