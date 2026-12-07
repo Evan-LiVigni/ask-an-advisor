@@ -69,7 +69,8 @@ export type EscalationId =
   | 'COOP'
   | 'INTERNATIONAL'
   | 'PETITION_EXCEPTION'
-  | 'GRADUATION_CLEARANCE';
+  | 'GRADUATION_CLEARANCE'
+  | 'CHANGE_OF_MAJOR';
 
 export interface EscalationFlag {
   id: EscalationId;
