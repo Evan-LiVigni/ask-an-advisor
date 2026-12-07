@@ -81,6 +81,7 @@ Departments saved in the last 120 days are skipped (`--max-age <days>` changes t
 | `TRANSFER_LIVE_LOOKUP` | on | `off` = saved copies only, never contact NEU's site |
 | `TRANSFER_MAX_AGE_DAYS` | 120 | Saved copies older than this are refreshed when the site is reachable |
 | `TRANSFER_DB_MIN_INTERVAL_MS` | 800 | Pause between live requests |
+| `TRANSFER_DB_TIMEOUT_MS` | 45000 | How long to wait for one page (the importer waits 90 s) |
 | `TRANSFER_DATA_DIR` / `TRANSFER_CACHE_DIR` | `transfer-data` / `.data/transfer-cache` | Where copies are saved |
 | `TRANSFER_DB_USER_AGENT`, `TRANSFER_DB_URL` | | Overrides, mainly for testing |
 

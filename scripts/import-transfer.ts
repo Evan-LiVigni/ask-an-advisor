@@ -9,7 +9,8 @@
  *   npm run import:transfer -- --all --yes                            every school (many hours; safe to stop and rerun)
  *
  * Options: --max-age <days> re-reads departments saved more than that many days ago (default 120);
- * --refresh re-reads everything; --delay <ms> sets the pause between requests (default 1500).
+ * --refresh re-reads everything; --delay <ms> sets the pause between requests (default 1500);
+ * --timeout <ms> sets how long to wait for one page (default 90000; big departments are slow).
  * Departments saved recently are skipped, so a stopped run picks up where it left off. The app also
  * looks schools up live while it runs; this just does it ahead of time. The "Transfer data" GitHub
  * workflow (.github/workflows/transfer-data.yml) runs --starter every month and commits the result.
@@ -34,7 +35,11 @@ function option(name: string): string | null {
 async function main(): Promise<void> {
   const delay = Number.parseInt(option('--delay') ?? '', 10);
   const maxAge = Number.parseInt(option('--max-age') ?? '', 10);
-  const client = createTransferDbClient({ minIntervalMs: Number.isFinite(delay) && delay >= 250 ? delay : 1500 });
+  const timeout = Number.parseInt(option('--timeout') ?? '', 10);
+  const client = createTransferDbClient({
+    minIntervalMs: Number.isFinite(delay) && delay >= 250 ? delay : 1500,
+    timeoutMs: Number.isFinite(timeout) && timeout >= 5000 ? timeout : 90_000,
+  });
   const opts: LookupOptions = {
     client,
     now: new Date(),
@@ -75,7 +80,7 @@ async function main(): Promise<void> {
     if (!members.length) console.error(`No group named "${group}". Groups: ${Object.keys(SCHOOL_GROUPS).join(', ')}`);
     members.forEach(add);
   }
-  const skipNext = new Set(['--group', '--delay', '--max-age']);
+  const skipNext = new Set(['--group', '--delay', '--max-age', '--timeout']);
   const names = process.argv.slice(2).filter((a, i, all) => !a.startsWith('--') && !skipNext.has(all[i - 1] ?? ''));
   for (const name of names) {
     const f = findSchool(name, list.institutions);

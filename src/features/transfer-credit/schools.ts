@@ -19,7 +19,6 @@ const SHORT_NAMES: Record<string, string> = {
   mit: 'massachusetts institute of technology',
   nyu: 'new york university',
   wpi: 'worcester polytechnic institute',
-  umass: 'university of massachusetts',
   'mass bay': 'mass bay community college',
   massbay: 'mass bay community college',
   baruch: 'cuny baruch college',
@@ -114,7 +113,19 @@ export const SCHOOL_GROUPS: Record<string, { label: string; names: RegExp[] }> =
   },
   'massachusetts-state-universities': {
     label: 'Massachusetts state universities',
-    names: [/^Bridgewater State University$/i, /^Fitchburg State University$/i, /^Framingham State University/i, /^Salem State University/i, /^Westfield State University/i, /^Worcester State University/i, /^Massachusetts College of Liberal Arts$/i, /^University of Massachusetts/i],
+    // Spelled as NEU's institution list spells them (checked against it on 2026-12-07).
+    names: [
+      /^UMASS - (Amherst|Boston|Dartmouth|Lowell)$/i,
+      /^Bridgewater State University$/i,
+      /^Fitchburg State University$/i,
+      /^Framingham State University/i,
+      /^Salem State University/i,
+      /^Westfield State/i,
+      /^Worcester State University/i,
+      /^Massachusetts College of Liberal Arts$/i,
+      /^Massachusetts College of Art/i,
+      /^Massachusetts Maritime Academy$/i,
+    ],
   },
 };
 

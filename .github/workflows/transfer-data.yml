@@ -46,7 +46,8 @@ jobs:
 
       - name: Save the starter schools
         # --max-age 25 re-reads anything saved more than 25 days ago, so each monthly run refreshes everything.
-        run: npm run import:transfer -- --starter --max-age 25
+        # --timeout 90000: big departments (IB) can take NEU's server well over 20 seconds to send.
+        run: npm run import:transfer -- --starter --max-age 25 --timeout 90000
 
       - name: Save extra schools
         if: ${{ !cancelled() && inputs.schools != '' }}
@@ -59,7 +60,7 @@ jobs:
             name="$(echo "$p" | xargs)"
             [ -n "$name" ] && names+=("$name")
           done
-          npm run import:transfer -- --max-age 25 "${names[@]}"
+          npm run import:transfer -- --max-age 25 --timeout 90000 "${names[@]}"
 
       - name: Commit what was saved
         if: ${{ !cancelled() }}
