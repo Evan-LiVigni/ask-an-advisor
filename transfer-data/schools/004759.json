@@ -1,0 +1,767 @@
+{
+ "version": 1,
+ "code": "004759",
+ "name": "CUNY York College, NY",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "ANTH",
+  "ASTR",
+  "BIO",
+  "BUS",
+  "CS",
+  "ECON",
+  "ENG",
+  "ENGL",
+  "MATH",
+  "ME",
+  "PHIL",
+  "POL",
+  "PSY",
+  "SOC"
+ ],
+ "courses": [
+  {
+   "code": "ANTH 1010",
+   "title": "Intro to Anthropology"
+  },
+  {
+   "code": "ASTR 102",
+   "title": "Introductory Astronomy: Stars"
+  },
+  {
+   "code": "BIO  120",
+   "title": "College Genetics"
+  },
+  {
+   "code": "BIO  235",
+   "title": "Anatomy and Physiology II"
+  },
+  {
+   "code": "BUS  201",
+   "title": "COLLEGE COMPUTER APPLICATIONS"
+  },
+  {
+   "code": "CS   172",
+   "title": "C++ Programming Part 1"
+  },
+  {
+   "code": "ECON 102",
+   "title": "Microeconomics"
+  },
+  {
+   "code": "ENG  125",
+   "title": "Composition I: Introduction t"
+  },
+  {
+   "code": "ENG  126",
+   "title": "ENG 126 -"
+  },
+  {
+   "code": "ENG  200",
+   "title": "Understanding Literature"
+  },
+  {
+   "code": "ENG  240",
+   "title": "English 240 SYLLABUS- PKEELEY"
+  },
+  {
+   "code": "ENGL 2500",
+   "title": "Introduction to Literary Stud"
+  },
+  {
+   "code": "MATH 111",
+   "title": "State & Probability"
+  },
+  {
+   "code": "MATH 120",
+   "title": "Precalculus"
+  },
+  {
+   "code": "MATH 121",
+   "title": "Calculus"
+  },
+  {
+   "code": "MATH 122",
+   "title": "Calculus II"
+  },
+  {
+   "code": "ME   1450",
+   "title": "Computer-Aided Drafting"
+  },
+  {
+   "code": "PHIL 1020",
+   "title": "Introduction to Philosophy"
+  },
+  {
+   "code": "POL  103",
+   "title": "Political Science"
+  },
+  {
+   "code": "PSY  102",
+   "title": "Introductory Psychology"
+  },
+  {
+   "code": "SOC  10500",
+   "title": "Introduction to Sociology"
+  }
+ ],
+ "departmentsRead": {
+  "ANTH": "2026-12-07",
+  "ASTR": "2026-12-07",
+  "BIO": "2026-12-07",
+  "BUS": "2026-12-07",
+  "CS": "2026-12-07",
+  "ECON": "2026-12-07",
+  "ENG": "2026-12-07",
+  "ENGL": "2026-12-07",
+  "MATH": "2026-12-07",
+  "ME": "2026-12-07",
+  "PHIL": "2026-12-07",
+  "POL": "2026-12-07",
+  "PSY": "2026-12-07",
+  "SOC": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "ANTH",
+   "transferCourses": [
+    "ANTH 1010"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ANTH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ANTH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ASTR",
+   "transferCourses": [
+    "ASTR 102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHYS 1111",
+     "title": "Astronomy",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1111 - Astronomy"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIO",
+   "transferCourses": [
+    "BIO 120"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 2301",
+     "title": "Genetics & Molecular Biology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL2301 - Genetics & Molecular Biology"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2026 to the present",
+    "from": "Spring 2026",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIO",
+   "transferCourses": [
+    "BIO 235"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1119",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1119 -"
+    },
+    {
+     "code": "BIOL 1120",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1120 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BUS",
+   "transferCourses": [
+    "BUS 201"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BUSN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "BUSN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CS",
+   "transferCourses": [
+    "CS 172"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 2990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 2990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON 102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1116",
+     "title": "Principles of Microeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1116 - Principles of Microeconomics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 125"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1110",
+     "title": "Introductory 1st-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1110 - Introductory 1st-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 125",
+    "ENG 126"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 126"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1110",
+     "title": "Introductory 1st-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1110 - Introductory 1st-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 200"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 240"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL 2500"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 1400",
+     "title": "Intro to Literary Studies",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGL1400 - Intro to Literary Studies"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Writing Intensive"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH 111"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2280",
+     "title": "Statistics and Software",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2280 - Statistics and Software"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH 120"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1120",
+     "title": "Precalculus",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1120 - Precalculus"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH 121"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1231",
+     "title": "Calculus for Business/Econ",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1231 - Calculus for Business/Econ"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH 122"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1342",
+     "title": "Calculus 2 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1342 - Calculus 2 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "ME",
+   "transferCourses": [
+    "ME 1450"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "PHIL",
+   "transferCourses": [
+    "PHIL 1020"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHIL 1101",
+     "title": "Introduction to Philosophy",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHIL1101 - Introduction to Philosophy"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [
+    "ER",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Ethical Reasoning",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "POL",
+   "transferCourses": [
+    "POL 103"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 1150",
+     "title": "American Government",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS1150 - American Government"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "SI"
+   ],
+   "nupathLabels": [
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "PSY",
+   "transferCourses": [
+    "PSY 102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 1101",
+     "title": "Foundations of Psychology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC1101 - Foundations of Psychology"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2019 to the present",
+    "from": "Fall 2019",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "ND",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "SOC",
+   "transferCourses": [
+    "SOC 10500"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SOCL 1101",
+     "title": "Introduction to Sociology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SOCL1101 - Introduction to Sociology"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Societies/Institutions"
+   ]
+  }
+ ]
+}

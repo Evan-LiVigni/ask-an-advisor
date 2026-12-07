@@ -59,7 +59,8 @@ export interface FindResult {
 }
 
 const MAX_NAMED = 5;
-const MAX_GROUP = 8;
+/** Groups are short hand-picked lists (CUNY has 19 schools); saved schools cost nothing to search, and live reads stay capped by LIVE_BUDGET. */
+const MAX_GROUP = 20;
 const LIVE_BUDGET = 16;
 
 interface Target {

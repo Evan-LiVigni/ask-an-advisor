@@ -349,7 +349,7 @@ test('reverse search: only named schools, capped, best match first, and asks for
 
     const group = await findTransferEquivalents({ group: 'cuny', neuCourse: 'ACCT 1201', limit: 1 }, { audit: null, catalog, lookup: liveOptions() });
     assert.equal(group.matches.length, 1);
-    assert.ok(group.searched.length <= 8);
+    assert.ok(group.searched.length <= 20);
 
     const req = await findTransferEquivalents({ schools: ['Example State University'], requirementId: 'R09.3' }, { audit: sampleAudit(), catalog, lookup: liveOptions() });
     assert.equal(req.matches[0].neu[0].course, 'FINA 4340');

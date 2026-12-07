@@ -1,0 +1,670 @@
+{
+ "version": 1,
+ "code": "010051",
+ "name": "La Guardia Community College (CUNY)",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "BTM",
+  "CSE",
+  "ELS",
+  "ENG",
+  "HUA",
+  "HUC",
+  "HUP",
+  "MAT",
+  "SCB",
+  "SCC",
+  "SSY"
+ ],
+ "courses": [
+  {
+   "code": "BTM 101",
+   "title": "Introduction to Business"
+  },
+  {
+   "code": "BTM 105",
+   "title": "Financial Planning"
+  },
+  {
+   "code": "CSE 110",
+   "title": "Literacy and Propaganda"
+  },
+  {
+   "code": "CSE 120",
+   "title": "Reading the Biography"
+  },
+  {
+   "code": "ELS 105",
+   "title": "Spanish For Heritage Students"
+  },
+  {
+   "code": "ENG 101",
+   "title": "Composition I: An Introductio"
+  },
+  {
+   "code": "ENG 102",
+   "title": "Writing Through Literature"
+  },
+  {
+   "code": "ENG 103",
+   "title": "The Research Paper"
+  },
+  {
+   "code": "HUA 103",
+   "title": "Beginning Drawing"
+  },
+  {
+   "code": "HUC 106",
+   "title": "Public Speaking"
+  },
+  {
+   "code": "HUC 108",
+   "title": "Professional Communication"
+  },
+  {
+   "code": "HUP 102",
+   "title": "Critical Thinking"
+  },
+  {
+   "code": "MAT 115",
+   "title": "College Algebra and Trigonome"
+  },
+  {
+   "code": "MAT 120",
+   "title": "Elementary Statistics I"
+  },
+  {
+   "code": "MAT 200",
+   "title": "Precalculus"
+  },
+  {
+   "code": "SCB 101",
+   "title": "Topics in Biological Sciences"
+  },
+  {
+   "code": "SCB 203",
+   "title": "Anatomy and Physiology I"
+  },
+  {
+   "code": "SCC 101",
+   "title": "Topics in Chemistry"
+  },
+  {
+   "code": "SSY 101",
+   "title": "General Psychology"
+  }
+ ],
+ "departmentsRead": {
+  "BTM": "2026-12-07",
+  "CSE": "2026-12-07",
+  "ELS": "2026-12-07",
+  "ENG": "2026-12-07",
+  "HUA": "2026-12-07",
+  "HUC": "2026-12-07",
+  "HUP": "2026-12-07",
+  "MAT": "2026-12-07",
+  "SCB": "2026-12-07",
+  "SCC": "2026-12-07",
+  "SSY": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "BTM",
+   "transferCourses": [
+    "BTM 101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BUSN 1101",
+     "title": "Introduction to Business",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BUSN1101 - Introduction to Business"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "BTM",
+   "transferCourses": [
+    "BTM 105"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FINA 1209",
+     "title": "Personal Finance",
+     "elective": false,
+     "noCredit": false,
+     "raw": "FINA1209 - Personal Finance"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CSE",
+   "transferCourses": [
+    "CSE 110"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CSE",
+   "transferCourses": [
+    "CSE 120"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 3070",
+     "title": "Literary Genres",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGL3070 - Literary Genres"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ELS",
+   "transferCourses": [
+    "ELS 105"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SPNS 3800",
+     "title": "Special Topics in Spanish",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SPNS3800 - Special Topics in Spanish"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1110",
+     "title": "Introductory 1st-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1110 - Introductory 1st-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 101",
+    "ENG 102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1110",
+     "title": "Introductory 1st-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1110 - Introductory 1st-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENG",
+   "transferCourses": [
+    "ENG 103"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGW1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HUA",
+   "transferCourses": [
+    "HUA 103"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARTF 1120",
+     "title": "Observational Drawing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ARTF1120 - Observational Drawing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "EI"
+   ],
+   "nupathLabels": [
+    "Creative Express/Innov"
+   ]
+  },
+  {
+   "department": "HUC",
+   "transferCourses": [
+    "HUC 106"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "COMM 1112",
+     "title": "Public Speaking",
+     "elective": false,
+     "noCredit": false,
+     "raw": "COMM1112 - Public Speaking"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "EI"
+   ],
+   "nupathLabels": [
+    "Creative Express/Innov"
+   ]
+  },
+  {
+   "department": "HUC",
+   "transferCourses": [
+    "HUC 108"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "COMM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "COMM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HUP",
+   "transferCourses": [
+    "HUP 102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "INSH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "INSH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 115"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1120",
+     "title": "Precalculus",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1120 - Precalculus"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 120"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2280",
+     "title": "Statistics and Software",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2280 - Statistics and Software"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "MAT",
+   "transferCourses": [
+    "MAT 200"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1120",
+     "title": "Precalculus",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1120 - Precalculus"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SCB",
+   "transferCourses": [
+    "SCB 101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1111",
+     "title": "General Biology 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1111 - General Biology 1"
+    },
+    {
+     "code": "BIOL 1112",
+     "title": "Lab for BIOL 1111",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1112 - Lab for BIOL 1111"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "SCB",
+   "transferCourses": [
+    "SCB 203"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 2217",
+     "title": "Integrated Anat & Physiol 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL2217 - Integrated Anat & Physiol 1"
+    },
+    {
+     "code": "BIOL 2218",
+     "title": "Lab for BIOL 2217",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL2218 - Lab for BIOL 2217"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "SCC",
+   "transferCourses": [
+    "SCC 101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHEM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "CHEM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "SSY",
+   "transferCourses": [
+    "SSY 101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 1101",
+     "title": "Foundations of Psychology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC1101 - Foundations of Psychology"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "ND",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World",
+    "Societies/Institutions"
+   ]
+  }
+ ]
+}

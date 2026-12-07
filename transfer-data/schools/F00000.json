@@ -1,0 +1,4228 @@
+{
+ "version": 1,
+ "code": "F00000",
+ "name": "International Baccalaureate (admitted FL2025 & SP2026)",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "FORLANG",
+  "IB"
+ ],
+ "courses": [
+  {
+   "code": "AFRICAN AMER ST",
+   "title": "AFRICAN AMER ST -"
+  },
+  {
+   "code": "AMHARICALITE",
+   "title": "AMHARIC A: Literature"
+  },
+  {
+   "code": "ARABIC AB",
+   "title": "ARABIC AB."
+  },
+  {
+   "code": "ARABIC B#",
+   "title": "ARABIC B# -"
+  },
+  {
+   "code": "ARABICALALI",
+   "title": "ARABIC A: Lang and Literature"
+  },
+  {
+   "code": "ARABICALITE",
+   "title": "ARABIC A: Literature"
+  },
+  {
+   "code": "ASTRONOMY",
+   "title": "ASTRONOMY -"
+  },
+  {
+   "code": "AZERBAIALIT",
+   "title": "Azerbai A: Literature"
+  },
+  {
+   "code": "BENGALIALITE",
+   "title": "BENGALI A: Literature"
+  },
+  {
+   "code": "BIOLOGY",
+   "title": "BIOLOGY -"
+  },
+  {
+   "code": "BURMESEALIT",
+   "title": "Burmese A: Literature"
+  },
+  {
+   "code": "BURMESEALITE",
+   "title": "Burmese A: Literature"
+  },
+  {
+   "code": "BUS.& MAN.",
+   "title": "BUS.& MAN. -"
+  },
+  {
+   "code": "BUS.&MAN.",
+   "title": "BUS.&MAN. -"
+  },
+  {
+   "code": "CHEMISTRY",
+   "title": "Chemistry"
+  },
+  {
+   "code": "CHINESE B#",
+   "title": "CHINESE B# -"
+  },
+  {
+   "code": "CHINESEALALI",
+   "title": "CHINESE A: Language and Liter"
+  },
+  {
+   "code": "CHINESEALITE",
+   "title": "CHINESE A: Literature"
+  },
+  {
+   "code": "CHINESEALITERAT",
+   "title": "CHINESE A: Literature"
+  },
+  {
+   "code": "COMPUTER SC.",
+   "title": "Computer Science"
+  },
+  {
+   "code": "CZECHALITE",
+   "title": "CZECH A: Literature"
+  },
+  {
+   "code": "DANCE",
+   "title": "Dance"
+  },
+  {
+   "code": "DANISHALITE",
+   "title": "DANISH A: Literature"
+  },
+  {
+   "code": "DESIGN TECH",
+   "title": "DESIGN TECH -"
+  },
+  {
+   "code": "DESIGN TECH.",
+   "title": "Design Technology"
+  },
+  {
+   "code": "DIGITAL.SOC.",
+   "title": "DIGITAL SOCIETY"
+  },
+  {
+   "code": "DUTCH B#",
+   "title": "Dutch B"
+  },
+  {
+   "code": "DUTCHALALI",
+   "title": "DUTCH A: Lang and Literature"
+  },
+  {
+   "code": "DUTCHALITE",
+   "title": "DUTCH A: Literature"
+  },
+  {
+   "code": "ECONOMICS",
+   "title": "Individuals and societies: Economics�higher level"
+  },
+  {
+   "code": "ENGLISH A#",
+   "title": "ENGLISH A# -"
+  },
+  {
+   "code": "ENGLISH A1#",
+   "title": "ENGLISH A1# -"
+  },
+  {
+   "code": "ENGLISH B",
+   "title": "ENGLISH B -"
+  },
+  {
+   "code": "ENGLISH#",
+   "title": "English- Language B, Higher L"
+  },
+  {
+   "code": "ENGLISHALANGLIT",
+   "title": "ENGLISH A:Lang and Literature"
+  },
+  {
+   "code": "ENGLISHALITERAT",
+   "title": "ENGLISH A: Literature"
+  },
+  {
+   "code": "ENV. AND SOC.",
+   "title": "Environmental Systems and Societies"
+  },
+  {
+   "code": "ENV.AND SOC.",
+   "title": "ENV.AND SOC. -"
+  },
+  {
+   "code": "ENVIRON.SYST.",
+   "title": "Environmental Systems & Socie"
+  },
+  {
+   "code": "FILIPINOALITE",
+   "title": "FILIPINO A: Literature"
+  },
+  {
+   "code": "FILM",
+   "title": "IB Film"
+  },
+  {
+   "code": "FINNISHALITE",
+   "title": "FINNISH A: Literature"
+  },
+  {
+   "code": "FRENCH AB",
+   "title": null
+  },
+  {
+   "code": "FRENCH B#",
+   "title": "FRENCH B# -"
+  },
+  {
+   "code": "FRENCHALALI",
+   "title": "FRENCH A: Lang and Literature"
+  },
+  {
+   "code": "FRENCHALITE",
+   "title": "FRENCH A: Literature"
+  },
+  {
+   "code": "FURTH.MATHS",
+   "title": "FURTH.MATHS -"
+  },
+  {
+   "code": "FURTHER MATH",
+   "title": "FURTHER MATH -"
+  },
+  {
+   "code": "GEOGRAPHY",
+   "title": "Geography"
+  },
+  {
+   "code": "GERMAN B#",
+   "title": "GERMAN B# -"
+  },
+  {
+   "code": "GERMANALALI",
+   "title": "GERMAN A: Lang and Literature"
+  },
+  {
+   "code": "GERMANALITE",
+   "title": "GERMAN A: Literature"
+  },
+  {
+   "code": "GLOBAL POLITICS",
+   "title": "Global Politics"
+  },
+  {
+   "code": "HINDI B#",
+   "title": "Hindi B Higher Level"
+  },
+  {
+   "code": "HINDIALITE",
+   "title": "HINDI A: Literature"
+  },
+  {
+   "code": "HIST.AFRICA/ME",
+   "title": "HIST.AFRICA/ME -"
+  },
+  {
+   "code": "HIST.AMERICAS",
+   "title": "IB History HL"
+  },
+  {
+   "code": "HIST.ASIA/OCE",
+   "title": "20th Century World History: A"
+  },
+  {
+   "code": "HIST.EUROPE#",
+   "title": "HIST.EUROPE# -"
+  },
+  {
+   "code": "HIST.EUROPE/ME",
+   "title": "IB History HL"
+  },
+  {
+   "code": "HISTORY EUROPE",
+   "title": "HISTORY EUROPE -"
+  },
+  {
+   "code": "HISTORY#",
+   "title": "HISTORY# -"
+  },
+  {
+   "code": "HISTORY/AS-ME",
+   "title": "History Asia/MiddleEast"
+  },
+  {
+   "code": "HUNGARIANALITE",
+   "title": "HUNGARIAN A: Literature"
+  },
+  {
+   "code": "INDONESIAN AB",
+   "title": "Indonesian AB"
+  },
+  {
+   "code": "INDONESIAN B#",
+   "title": "INDONESIAN B# -"
+  },
+  {
+   "code": "INDONESIANALITE",
+   "title": "INDONESIAN A: Literature"
+  },
+  {
+   "code": "INDONESIANLALI",
+   "title": "Indonesian Language & Literat"
+  },
+  {
+   "code": "INFO TECH GLOBA",
+   "title": "Information Technology in a G"
+  },
+  {
+   "code": "ITALIAN A1",
+   "title": null
+  },
+  {
+   "code": "ITALIAN AB",
+   "title": null
+  },
+  {
+   "code": "ITALIAN B#",
+   "title": "ITALIAN B# -"
+  },
+  {
+   "code": "ITALIANALALI",
+   "title": "ITALIAN A: Lang and Literatur"
+  },
+  {
+   "code": "ITALIANALITE",
+   "title": "ITALIAN A: Literature"
+  },
+  {
+   "code": "ITGS",
+   "title": "ITGS -"
+  },
+  {
+   "code": "JAPANESE B#",
+   "title": "JAPANESE B# -"
+  },
+  {
+   "code": "JAPANESEALALI",
+   "title": "JAPANESE A: Lang and Literatu"
+  },
+  {
+   "code": "JAPANESEALITE",
+   "title": "JAPANESE A: Literature"
+  },
+  {
+   "code": "KOREAN B",
+   "title": null
+  },
+  {
+   "code": "KOREANALALI",
+   "title": "KOREAN A: Lang and Literature"
+  },
+  {
+   "code": "KOREANALITE",
+   "title": "KOREAN A: Literature"
+  },
+  {
+   "code": "LATIN",
+   "title": "IB Latin / Foreign Language Course Description"
+  },
+  {
+   "code": "LATVIANALITE",
+   "title": "LATVIAN A: Literature"
+  },
+  {
+   "code": "LITEANDPERF",
+   "title": "LITERATURE AND PERFORMANCE"
+  },
+  {
+   "code": "MALAY AB",
+   "title": "MALAY AB -"
+  },
+  {
+   "code": "MALAY B",
+   "title": "Malay B"
+  },
+  {
+   "code": "MANDARIN AB",
+   "title": null
+  },
+  {
+   "code": "MANDARIN B#",
+   "title": "MANDARIN B"
+  },
+  {
+   "code": "MARINE SCIENCE",
+   "title": null
+  },
+  {
+   "code": "MATH#",
+   "title": "MATH# -"
+  },
+  {
+   "code": "MATH.STUDIES",
+   "title": null
+  },
+  {
+   "code": "MATH: ANALYSIS",
+   "title": "Mathematics: analysis and approaches"
+  },
+  {
+   "code": "MATH: APPLICATI",
+   "title": "MATH: APPLICATI -"
+  },
+  {
+   "code": "MATH: APPLICTI",
+   "title": "MATH: APPLICTI -"
+  },
+  {
+   "code": "MATHEMATICS",
+   "title": "Mathematics: Applications and Interpretations--Standard Level"
+  },
+  {
+   "code": "MOD.GREEKALALI",
+   "title": "MOD. GREEK A: Lang and Litera"
+  },
+  {
+   "code": "MOD.GREEKALITE",
+   "title": "MOD. GREEK A: Literature"
+  },
+  {
+   "code": "MUSIC CREATING",
+   "title": null
+  },
+  {
+   "code": "MUSIC GR.PERF",
+   "title": "MUSIC GR.PERF -"
+  },
+  {
+   "code": "MUSIC SO.PERF",
+   "title": "MUSIC SO.PERF -"
+  },
+  {
+   "code": "MUSIC##",
+   "title": "Music"
+  },
+  {
+   "code": "NATURE SCIENCE",
+   "title": "Nature of Science (Standard level)"
+  },
+  {
+   "code": "NORWEGIAN B",
+   "title": "Norwegian B, Higher Level"
+  },
+  {
+   "code": "NORWEGIANALALI",
+   "title": "NORWEGIAN A: Lang and Literat"
+  },
+  {
+   "code": "NORWEGIANALITE",
+   "title": "NORWEGIAN A: Literature"
+  },
+  {
+   "code": "PEACE&CON.ST.",
+   "title": "PEACE&CON.ST. -"
+  },
+  {
+   "code": "PERSIANALITE",
+   "title": "PERSIAN A: Literature"
+  },
+  {
+   "code": "PHILOSOPHY",
+   "title": "PHILOSOPHY -"
+  },
+  {
+   "code": "PHYSICS",
+   "title": "Sciences: Physics"
+  },
+  {
+   "code": "PILIPINO",
+   "title": "Pilipino A2 Higher Level"
+  },
+  {
+   "code": "PORTUGUESE B",
+   "title": "PORTUGUESE B -"
+  },
+  {
+   "code": "PORTUGUESEALALI",
+   "title": "PORTUGUESE A: Lang and Litera"
+  },
+  {
+   "code": "PORTUGUESEALITE",
+   "title": "PORTUGUESE A: Literature"
+  },
+  {
+   "code": "PSYCHOLOGY",
+   "title": "Individuals and societies: Psychology"
+  },
+  {
+   "code": "REF PROJECT",
+   "title": null
+  },
+  {
+   "code": "ROMANIAN A: LIT",
+   "title": "ROMANIAN A: Literature"
+  },
+  {
+   "code": "RUSSIAN B#",
+   "title": "RUSSIAN B# -"
+  },
+  {
+   "code": "RUSSIANALALI",
+   "title": "RUSSIAN A: Lang and Literatur"
+  },
+  {
+   "code": "RUSSIANALITE",
+   "title": "RUSSIAN A: Literature"
+  },
+  {
+   "code": "SOC.CUL.ANTH#",
+   "title": "SOC.CUL.ANTH# -"
+  },
+  {
+   "code": "SOC.CUL.ANTH.",
+   "title": "SOC.CUL.ANTH. -"
+  },
+  {
+   "code": "SOCIAL ANTHROPO",
+   "title": "SOCIAL ANTHROPO -"
+  },
+  {
+   "code": "SPANISH AB",
+   "title": null
+  },
+  {
+   "code": "SPANISH B#",
+   "title": "SPANISH B# -"
+  },
+  {
+   "code": "SPANISHALALI",
+   "title": "SPANISH A: Lang and Literatur"
+  },
+  {
+   "code": "SPANISHALANGLIT",
+   "title": "SPANISH A: Lang and Literatur"
+  },
+  {
+   "code": "SPANISHALITE",
+   "title": "SPANISH A: Literature"
+  },
+  {
+   "code": "SPANISHALITERAT",
+   "title": "SPANISH A: Literature"
+  },
+  {
+   "code": "SPORTS EX SCI",
+   "title": "Sports, Exercise and Health Science"
+  },
+  {
+   "code": "SWAHILI AB#",
+   "title": "SWAHILI AB# -"
+  },
+  {
+   "code": "SWEDISH B",
+   "title": "SWEDISH B -"
+  },
+  {
+   "code": "SWEDISHALALI",
+   "title": "SWEDISH A: Lang and Literatur"
+  },
+  {
+   "code": "SWEDISHALITE",
+   "title": "SWEDISH A: Literature"
+  },
+  {
+   "code": "TAMIL B",
+   "title": "TAMIL B -"
+  },
+  {
+   "code": "TEXT.PERF",
+   "title": "IB Text and Performance SL"
+  },
+  {
+   "code": "THAIALALI",
+   "title": "THAI A: Lang and Literature"
+  },
+  {
+   "code": "THAIALITE",
+   "title": "THAI A: Literature"
+  },
+  {
+   "code": "THEATRE ARTS",
+   "title": "THEATRE ARTS -"
+  },
+  {
+   "code": "THEATRE#",
+   "title": "THEATRE# -"
+  },
+  {
+   "code": "TURKEYIN20CENT",
+   "title": "TURKEY IN THE 20TH CENTURY"
+  },
+  {
+   "code": "TURKISHALALI",
+   "title": "TURKISH A: Lang and Literatur"
+  },
+  {
+   "code": "TURKISHALITE",
+   "title": "TURKISH A: Literature"
+  },
+  {
+   "code": "VIETNAMESEALANG",
+   "title": "Vietnamese A: Language & Lite"
+  },
+  {
+   "code": "VIETNAMESEALITE",
+   "title": "VIETNAMESE A: Literature"
+  },
+  {
+   "code": "VISUAL ARTS",
+   "title": "Visual Arts"
+  },
+  {
+   "code": "WORLD RELIGION",
+   "title": null
+  }
+ ],
+ "departmentsRead": {
+  "FORLANG": "2026-12-07",
+  "IB": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "AMHARICALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "ARABIC AB"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "ARABIC B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARAB 1101",
+     "title": "Elementary Arabic 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ARAB1101 - Elementary Arabic 1"
+    },
+    {
+     "code": "ARAB 1102",
+     "title": "Elementary Arabic 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ARAB1102 - Elementary Arabic 2"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "ARABICALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARAB 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ARAB1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "ARABICALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARAB 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ARAB1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "AZERBAIALIT"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "BENGALIALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "BURMESEALIT",
+    "BURMESEALITE"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "CHINESE B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHNS 1101",
+     "title": "Elementary Chinese 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHNS1101 - Elementary Chinese 1"
+    },
+    {
+     "code": "CHNS 1102",
+     "title": "Elementary Chinese 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHNS1102 - Elementary Chinese 2"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "CHINESEALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHNS 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "CHNS1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "CHINESEALITE",
+    "CHINESEALITERAT"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "CHNS 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "CHNS1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "CZECHALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "DANISHALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "DUTCH B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "LANG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "LANG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "DUTCHALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "DUTCHALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "FILIPINOALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "FINNISHALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "FRENCH AB"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "FRENCH B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FRNH 1101",
+     "title": "Elementary French 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "FRNH1101 - Elementary French 1"
+    },
+    {
+     "code": "FRNH 1102",
+     "title": "Elementary French 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "FRNH1102 - Elementary French 2"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "FRENCHALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FRNH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FRNH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "FRENCHALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FRNH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FRNH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "GERMAN B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "GRMN 1101",
+     "title": "Elementary German 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "GRMN1101 - Elementary German 1"
+    },
+    {
+     "code": "GRMN 1102",
+     "title": "Elementary German 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "GRMN1102 - Elementary German 2"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "GERMANALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "GRMN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "GRMN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "GERMANALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "GRMN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "GRMN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "HINDI B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "HINDIALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "HUNGARIANALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "INDONESIAN AB"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "INDONESIAN B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "INDONESIANALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "INDONESIANLALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "ITALIAN AB"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "ITALIAN B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ITLN 1101",
+     "title": "Elementary Italian 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ITLN1101 - Elementary Italian 1"
+    },
+    {
+     "code": "ITLN 1102",
+     "title": "Elementary Italian 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ITLN1102 - Elementary Italian 2"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "ITALIANALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ITLN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ITLN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "ITALIANALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ITLN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ITLN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "JAPANESE B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "JPNS 1101",
+     "title": "Elementary Japanese 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "JPNS1101 - Elementary Japanese 1"
+    },
+    {
+     "code": "JPNS 1102",
+     "title": "Elementary Japanese 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "JPNS1102 - Elementary Japanese 2"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "JAPANESEALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "JPNS 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "JPNS1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "JAPANESEALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "JPNS 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "JPNS1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "KOREAN B"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "KOREANALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "KOREANALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "LATIN"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Summer2 2013 to the present",
+    "from": "Summer2 2013",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "LATVIANALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "MALAY AB"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "MALAY B"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "MANDARIN AB"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "MANDARIN B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHNS 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "CHNS1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "MOD.GREEKALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "MOD.GREEKALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "NORWEGIAN B"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "NORWEGIANALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "NORWEGIANALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "PERSIANALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "PILIPINO"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "PORTUGUESE B"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PORT 1102",
+     "title": "Elementary Portuguese 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PORT1102 - Elementary Portuguese 2"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "PORTUGUESEALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PORT 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "PORT1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "PORTUGUESEALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PORT 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "PORT1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "ROMANIAN A: LIT"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "RUSSIAN B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "RSSN 1101",
+     "title": "Elementary Russian 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "RSSN1101 - Elementary Russian 1"
+    },
+    {
+     "code": "RSSN 1102",
+     "title": "Elementary Russian 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "RSSN1102 - Elementary Russian 2"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "RUSSIANALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "RSSN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "RSSN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "RUSSIANALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "RSSN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "RSSN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "SPANISH AB"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "SPANISH B#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SPNS 1101",
+     "title": "Elementary Spanish 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SPNS1101 - Elementary Spanish 1"
+    },
+    {
+     "code": "SPNS 1102",
+     "title": "Elementary Spanish 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SPNS1102 - Elementary Spanish 2"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "SPANISHALALI",
+    "SPANISHALANGLIT"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "SPNS 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "SPNS1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "SPANISHALITE",
+    "SPANISHALITERAT"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "SPNS 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "SPNS1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "SWAHILI AB#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "SWEDISH B"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": "Summer2 2013 to the present",
+    "from": "Summer2 2013",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "SWEDISHALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "SWEDISHALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "TAMIL B"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "THAIALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "THAIALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "TURKISHALALI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "TURKISHALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "VIETNAMESEALANG"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "FORLANG",
+   "transferCourses": [
+    "VIETNAMESEALITE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "AFRICAN AMER ST"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "AFAM 1101",
+     "title": "Intro African American Studies",
+     "elective": false,
+     "noCredit": false,
+     "raw": "AFAM1101 - Intro African American Studies"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ASTRONOMY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "BIOLOGY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1111",
+     "title": "General Biology 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1111 - General Biology 1"
+    },
+    {
+     "code": "BIOL 1112",
+     "title": "Lab for BIOL 1111",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1112 - Lab for BIOL 1111"
+    },
+    {
+     "code": "BIOL 1113",
+     "title": "General Biology 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1113 - General Biology 2"
+    },
+    {
+     "code": "BIOL 1114",
+     "title": "Lab for BIOL 1113",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1114 - Lab for BIOL 1113"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "BUS.& MAN.",
+    "BUS.&MAN."
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "BUSN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "BUSN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "CHEMISTRY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHEM 1161",
+     "title": "General Chemistry",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHEM1161 - General Chemistry"
+    },
+    {
+     "code": "CHEM 1162",
+     "title": "Lab for CHEM 1161",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHEM1162 - Lab for CHEM 1161"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "COMPUTER SC."
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 1990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 1990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "DANCE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "DESIGN TECH",
+    "DESIGN TECH."
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "ARTG 1250",
+     "title": "Design Process Context/Systems",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ARTG1250 - Design Process Context/Systems"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "EI"
+   ],
+   "nupathLabels": [
+    "Creative Express/Innov"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "DIGITAL.SOC."
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ECONOMICS"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1115",
+     "title": "Principles of Macroeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1115 - Principles of Macroeconomics"
+    },
+    {
+     "code": "ECON 1116",
+     "title": "Principles of Microeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1116 - Principles of Microeconomics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ENGLISH A#",
+    "ENGLISH A1#",
+    "ENGLISHALITERAT"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ENGLISH B"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ENGLISH#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ENGLISHALANGLIT"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ENV. AND SOC.",
+    "ENV.AND SOC.",
+    "ENVIRON.SYST."
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "ENVR 1101",
+     "title": "Environmental Science",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENVR1101 - Environmental Science"
+    },
+    {
+     "code": "ENVR 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENVR1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2023 to the present",
+    "from": "Spring 2023",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ENV. AND SOC.",
+    "ENV.AND SOC."
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "FILM"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MSCR 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MSCR1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "FURTH.MATHS",
+    "FURTHER MATH"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "MATH 2280",
+     "title": "Statistics and Software",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2280 - Statistics and Software"
+    },
+    {
+     "code": "MATH 2310",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2310 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1",
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "GEOGRAPHY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "GLOBAL POLITICS"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 1160",
+     "title": "International Relations",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS1160 - International Relations"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "SI"
+   ],
+   "nupathLabels": [
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "HIST.AFRICA/ME"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "HIST1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "HIST.AMERICAS"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1130",
+     "title": "History of the United States",
+     "elective": false,
+     "noCredit": false,
+     "raw": "HIST1130 - History of the United States"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD",
+    "IC"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Interpreting Culture"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "HIST.ASIA/OCE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1150",
+     "title": "East Asian Studies",
+     "elective": false,
+     "noCredit": false,
+     "raw": "HIST1150 - East Asian Studies"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Humanities 1"
+   ],
+   "nupath": [
+    "DD",
+    "IC"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Interpreting Culture"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "HIST.EUROPE#",
+    "HISTORY EUROPE"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "HIST 1170",
+     "title": "Europe: Empires/Revolutns/Wars",
+     "elective": false,
+     "noCredit": false,
+     "raw": "HIST1170 - Europe: Empires/Revolutns/Wars"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "HIST.EUROPE/ME"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1290",
+     "title": "Modern Middle East",
+     "elective": false,
+     "noCredit": false,
+     "raw": "HIST1290 - Modern Middle East"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "HISTORY#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1110",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "HIST1110 -"
+    },
+    {
+     "code": "HIST 1214",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "HIST1214 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "HISTORY/AS-ME"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1185",
+     "title": "Intro Middle Eastern History",
+     "elective": false,
+     "noCredit": false,
+     "raw": "HIST1185 - Intro Middle Eastern History"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Social Sciences 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "INFO TECH GLOBA"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ITALIAN A1"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ITLN 2101",
+     "title": "Intermediate Italian 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ITLN2101 - Intermediate Italian 1"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ITALIAN AB"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ITLN 1102",
+     "title": "Elementary Italian 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ITLN1102 - Elementary Italian 2"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "ITGS"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "LITEANDPERF"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "MARINE SCIENCE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "MATH#",
+    "MATHEMATICS"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    },
+    {
+     "code": "MATH 1342",
+     "title": "Calculus 2 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1342 - Calculus 2 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "MATH.STUDIES"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "MATH: ANALYSIS"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    },
+    {
+     "code": "MATH 1342",
+     "title": "Calculus 2 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1342 - Calculus 2 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "MATH: APPLICATI",
+    "MATH: APPLICTI"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    },
+    {
+     "code": "MATH 1342",
+     "title": "Calculus 2 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1342 - Calculus 2 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "MUSIC CREATING"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "MUSIC GR.PERF"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "MUSIC SO.PERF"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "MUSIC##"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MUSC 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MUSC1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "NATURE SCIENCE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "PEACE&CON.ST."
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "PHILOSOPHY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHIL 1101",
+     "title": "Introduction to Philosophy",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHIL1101 - Introduction to Philosophy"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Humanities 1"
+   ],
+   "nupath": [
+    "ER",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Ethical Reasoning",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "PHYSICS"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "PHYS-RECIT -",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS-RECIT -"
+    },
+    {
+     "code": null,
+     "title": "PHYS-RECIT2 -",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS-RECIT2 -"
+    },
+    {
+     "code": "PHYS 1161",
+     "title": "Physics 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1161 - Physics 1"
+    },
+    {
+     "code": "PHYS 1162",
+     "title": "Lab for PHYS 1161",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1162 - Lab for PHYS 1161"
+    },
+    {
+     "code": "PHYS 1165",
+     "title": "Physics 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1165 - Physics 2"
+    },
+    {
+     "code": "PHYS 1166",
+     "title": "Lab for PHYS 1165",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1166 - Lab for PHYS 1165"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "PSYCHOLOGY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 1101",
+     "title": "Foundations of Psychology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC1101 - Foundations of Psychology"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "ND",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "REF PROJECT"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "SOC.CUL.ANTH#",
+    "SOC.CUL.ANTH.",
+    "SOCIAL ANTHROPO"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "ANTH 1101",
+     "title": "Peoples and Cultures",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ANTH1101 - Peoples and Cultures"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "IC"
+   ],
+   "nupathLabels": [
+    "Interpreting Culture"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "SPORTS EX SCI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "TEXT.PERF"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "THEATRE ARTS",
+    "THEATRE#"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "THTR 1101",
+     "title": "Introduction to Theatre",
+     "elective": false,
+     "noCredit": false,
+     "raw": "THTR1101 - Introduction to Theatre"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Arts 1"
+   ],
+   "nupath": [
+    "EI",
+    "IC"
+   ],
+   "nupathLabels": [
+    "Creative Express/Innov",
+    "Interpreting Culture"
+   ]
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "TURKEYIN20CENT"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "VISUAL ARTS"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARTF 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ARTF1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Arts 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "IB",
+   "transferCourses": [
+    "WORLD RELIGION"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  }
+ ]
+}

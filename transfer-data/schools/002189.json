@@ -1,0 +1,826 @@
+{
+ "version": 1,
+ "code": "002189",
+ "name": "Westfield State College",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "ACCT",
+  "ASTR",
+  "BIOL",
+  "ECON",
+  "ENGL",
+  "ENVS",
+  "GPS",
+  "HIST",
+  "HNRS",
+  "MATH",
+  "MGMT",
+  "MRKT",
+  "MUSC",
+  "POLS"
+ ],
+ "courses": [
+  {
+   "code": "ACCT 0104",
+   "title": "Principles of Accounting I"
+  },
+  {
+   "code": "ASTR 0101",
+   "title": "Astronomy"
+  },
+  {
+   "code": "BIOL 0102",
+   "title": "Environmental Biology"
+  },
+  {
+   "code": "BIOL 0104",
+   "title": "Human Biology"
+  },
+  {
+   "code": "BIOL 0106",
+   "title": "Biology Today"
+  },
+  {
+   "code": "ECON*0101",
+   "title": "Principles of Macroeconomics"
+  },
+  {
+   "code": "ENGL*0105",
+   "title": "Composition I Seminar (Honors"
+  },
+  {
+   "code": "ENGL*0221",
+   "title": "Introduction to American Lite"
+  },
+  {
+   "code": "ENVS*0101",
+   "title": "Principles of Environmental S"
+  },
+  {
+   "code": "GPS  0101",
+   "title": "World Regional Geography"
+  },
+  {
+   "code": "GPS  0203",
+   "title": "Geography of Hunger and Pover"
+  },
+  {
+   "code": "HIST 0263",
+   "title": "US Women"
+  },
+  {
+   "code": "HIST*0131",
+   "title": "United States History and Gov"
+  },
+  {
+   "code": "HNRS 0101",
+   "title": "Honors Discovery Seminar"
+  },
+  {
+   "code": "MATH 0115",
+   "title": "Mathematics for Business and"
+  },
+  {
+   "code": "MATH*0105",
+   "title": "Calculus I"
+  },
+  {
+   "code": "MATH*0108",
+   "title": "Elementary Statistics"
+  },
+  {
+   "code": "MGMT 0101",
+   "title": "Introduction to Business"
+  },
+  {
+   "code": "MGMT 0241",
+   "title": "Business Law"
+  },
+  {
+   "code": "MGMT*0107",
+   "title": "Software Applications in Mgmt"
+  },
+  {
+   "code": "MGMT*0227",
+   "title": "Business Management"
+  },
+  {
+   "code": "MRKT 0231",
+   "title": "Marketing Management"
+  },
+  {
+   "code": "MUSC*0101",
+   "title": "Music Appreciation"
+  },
+  {
+   "code": "POLS 0101",
+   "title": "Honors American National Gove"
+  }
+ ],
+ "departmentsRead": {
+  "ACCT": "2026-12-07",
+  "ASTR": "2026-12-07",
+  "BIOL": "2026-12-07",
+  "ECON": "2026-12-07",
+  "ENGL": "2026-12-07",
+  "ENVS": "2026-12-07",
+  "GPS": "2026-12-07",
+  "HIST": "2026-12-07",
+  "HNRS": "2026-12-07",
+  "MATH": "2026-12-07",
+  "MGMT": "2026-12-07",
+  "MRKT": "2026-12-07",
+  "MUSC": "2026-12-07",
+  "POLS": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "ACCT",
+   "transferCourses": [
+    "ACCT 0104"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ACCT 1201",
+     "title": "Financl Accounting & Reporting",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ACCT1201 - Financl Accounting & Reporting"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2016 to the present",
+    "from": "Summer Full 2016",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ASTR",
+   "transferCourses": [
+    "ASTR 0101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHYS 1111",
+     "title": "Astronomy",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1111 - Astronomy"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL 0102"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1101",
+     "title": "Environmental Science",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENVR1101 - Environmental Science"
+    }
+   ],
+   "effective": {
+    "raw": "Spring 2025 to the present",
+    "from": "Spring 2025",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL 0104"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1147",
+     "title": "The Human Organism",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1147 - The Human Organism"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "BIOL",
+   "transferCourses": [
+    "BIOL 0106"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1111",
+     "title": "General Biology 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1111 - General Biology 1"
+    },
+    {
+     "code": "BIOL 1112",
+     "title": "Lab for BIOL 1111",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1112 - Lab for BIOL 1111"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2017 to the present",
+    "from": "Fall 2017",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "ECON",
+   "transferCourses": [
+    "ECON*0101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1115",
+     "title": "Principles of Macroeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1115 - Principles of Macroeconomics"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL*0105"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": "Fall 2019 to the present",
+    "from": "Fall 2019",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "ENGL",
+   "transferCourses": [
+    "ENGL*0221"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "ENVS",
+   "transferCourses": [
+    "ENVS*0101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1101",
+     "title": "Environmental Science",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENVR1101 - Environmental Science"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "GPS",
+   "transferCourses": [
+    "GPS 0101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENVR1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "GPS",
+   "transferCourses": [
+    "GPS 0203"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVS 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENVS1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HIST",
+   "transferCourses": [
+    "HIST 0263"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "HIST1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2016 to the present",
+    "from": "Summer Full 2016",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "HIST",
+   "transferCourses": [
+    "HIST*0131"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1130",
+     "title": "History of the United States",
+     "elective": false,
+     "noCredit": false,
+     "raw": "HIST1130 - History of the United States"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD",
+    "IC"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Interpreting Culture"
+   ]
+  },
+  {
+   "department": "HNRS",
+   "transferCourses": [
+    "HNRS 0101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH 0115"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1130",
+     "title": "College Math for Business/Econ",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1130 - College Math for Business/Econ"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH*0105"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "MATH",
+   "transferCourses": [
+    "MATH*0108"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2280",
+     "title": "Statistics and Software",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2280 - Statistics and Software"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "MGMT",
+   "transferCourses": [
+    "MGMT 0101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BUSN 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "BUSN1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MGMT",
+   "transferCourses": [
+    "MGMT 0241"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ACCT 3304",
+     "title": "Bus Law & Professional Ethics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ACCT3304 - Bus Law & Professional Ethics"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MGMT",
+   "transferCourses": [
+    "MGMT*0107"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MISM 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MISM1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MGMT",
+   "transferCourses": [
+    "MGMT*0227"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MGMT 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "MGMT2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MRKT",
+   "transferCourses": [
+    "MRKT 0231"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MKTG 2201",
+     "title": "Introduction to Marketing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MKTG2201 - Introduction to Marketing"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2016 to the present",
+    "from": "Summer Full 2016",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "MUSC",
+   "transferCourses": [
+    "MUSC*0101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MUSC 1100",
+     "title": "Topics in Western Music",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MUSC1100 - Topics in Western Music"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "IC"
+   ],
+   "nupathLabels": [
+    "Interpreting Culture"
+   ]
+  },
+  {
+   "department": "POLS",
+   "transferCourses": [
+    "POLS 0101"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 1150",
+     "title": "American Government",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS1150 - American Government"
+    }
+   ],
+   "effective": {
+    "raw": "Full Summer 2015 to the present",
+    "from": "Summer Full 2015",
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "SI"
+   ],
+   "nupathLabels": [
+    "Societies/Institutions"
+   ]
+  }
+ ]
+}

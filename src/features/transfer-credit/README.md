@@ -68,7 +68,11 @@ npm run import:transfer -- --list                          # institution list on
 npm run import:transfer -- --all --yes                     # everything: many hours; stop and rerun to resume
 ```
 
-Departments saved in the last 120 days are skipped (`--refresh` re-reads them), so a stopped run picks up where it left off.
+Departments saved in the last 120 days are skipped (`--max-age <days>` changes that, `--refresh` re-reads everything), so a stopped run picks up where it left off.
+
+### Saved copy on GitHub (the "Transfer data" workflow)
+
+`.github/workflows/transfer-data.yml` runs `--starter` on GitHub's servers on the 3rd of every month and commits `transfer-data/`, so nobody has to run the importer by hand. To run it now, or to add schools (for example ones near your home): GitHub → **Actions** → **Transfer data** → **Run workflow**, and list extra schools separated by commas. It saves whatever it read even when the site stops it early, and the next run continues from there. If a run fails with "firewall turned this request away", the site is blocking GitHub's servers: run `npm run import:transfer -- --starter` on a laptop and commit `transfer-data/` instead.
 
 ## Settings (`.env.local`, all optional)
 
@@ -77,6 +81,7 @@ Departments saved in the last 120 days are skipped (`--refresh` re-reads them), 
 | `TRANSFER_LIVE_LOOKUP` | on | `off` = saved copies only, never contact NEU's site |
 | `TRANSFER_MAX_AGE_DAYS` | 120 | Saved copies older than this are refreshed when the site is reachable |
 | `TRANSFER_DB_MIN_INTERVAL_MS` | 800 | Pause between live requests |
+| `TRANSFER_DB_TIMEOUT_MS` | 45000 | How long to wait for one page (the importer waits 90 s) |
 | `TRANSFER_DATA_DIR` / `TRANSFER_CACHE_DIR` | `transfer-data` / `.data/transfer-cache` | Where copies are saved |
 | `TRANSFER_DB_USER_AGENT`, `TRANSFER_DB_URL` | | Overrides, mainly for testing |
 

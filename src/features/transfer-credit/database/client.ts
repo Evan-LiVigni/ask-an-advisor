@@ -53,7 +53,8 @@ export function createTransferDbClient(options: TransferDbClientOptions = {}): T
   const url = options.url ?? (process.env.TRANSFER_DB_URL?.trim() || TRANSFER_DB_URL);
   const fetchImpl = options.fetchImpl ?? fetch;
   const minInterval = options.minIntervalMs ?? intFromEnv(process.env.TRANSFER_DB_MIN_INTERVAL_MS, 800);
-  const timeoutMs = options.timeoutMs ?? 20_000;
+  // Big departments (IB lists every language and literature exam) can take NEU's server over 20 s.
+  const timeoutMs = options.timeoutMs ?? intFromEnv(process.env.TRANSFER_DB_TIMEOUT_MS, 45_000);
   const userAgent =
     options.userAgent ?? (process.env.TRANSFER_DB_USER_AGENT?.trim() || 'Mozilla/5.0 (compatible; AskAnAdvisor/1.0; Northeastern student prototype; transfer credit lookup)');
   const cookies = new Map<string, string>();
@@ -85,7 +86,7 @@ export function createTransferDbClient(options: TransferDbClientOptions = {}): T
       });
     } catch (error) {
       if (signal?.aborted) throw new TransferDbError('STOPPED', 'Stopped.');
-      if (timeout.aborted) throw new TransferDbError('TIMEOUT', "Northeastern's transfer database didn't answer within 20 seconds.");
+      if (timeout.aborted) throw new TransferDbError('TIMEOUT', `Northeastern's transfer database didn't answer within ${Math.round(timeoutMs / 1000)} seconds.`);
       const detail = error instanceof Error ? error.message : String(error);
       throw new TransferDbError('OFFLINE', `Couldn't reach Northeastern's transfer database (${detail}). Check the internet connection on this computer.`);
     }

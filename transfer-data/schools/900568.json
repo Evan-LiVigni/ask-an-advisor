@@ -1,0 +1,1684 @@
+{
+ "version": 1,
+ "code": "900568",
+ "name": "Advanced Placement (admitted FL2026 & SP2027)",
+ "source": "https://ugadmissions.northeastern.edu/transfercredit/TransferCreditEvaluatedStudent2.asp",
+ "listedOn": "2026-12-07",
+ "departments": [
+  "AAA",
+  "AP",
+  "CALC"
+ ],
+ "courses": [
+  {
+   "code": "AFRICAN AMER ST",
+   "title": "AFRICAN AMER ST -"
+  },
+  {
+   "code": "ART 2D DESIGN",
+   "title": "AP 2D Design"
+  },
+  {
+   "code": "ART 3D DESIGN",
+   "title": "AP Art 3D Design"
+  },
+  {
+   "code": "ART HISTORY",
+   "title": "AP Art History"
+  },
+  {
+   "code": "ART-DRAWING",
+   "title": "ART-DRAWING -"
+  },
+  {
+   "code": "AURAL SUBSCR",
+   "title": "Music Theory: Aural Subscore"
+  },
+  {
+   "code": "BIOLOGY",
+   "title": "AP Biology Exam"
+  },
+  {
+   "code": "CALCAB SUBGRADE",
+   "title": "CALCAB SUBGRADE -"
+  },
+  {
+   "code": "CALCAB SUBSCORE",
+   "title": "Calculus BC: AB Subscore"
+  },
+  {
+   "code": "CALCULUS AB",
+   "title": "Calculus AB AP Exam"
+  },
+  {
+   "code": "CALCULUS BC",
+   "title": "AP Calculus BC Exam"
+  },
+  {
+   "code": "CAPSTONE RES#",
+   "title": "CAPSTONE RES# -"
+  },
+  {
+   "code": "CAPSTONE SEM#",
+   "title": "CAPSTONE SEM# -"
+  },
+  {
+   "code": "CHEMISTRY",
+   "title": "AP Chemistry"
+  },
+  {
+   "code": "CHINESE LANG",
+   "title": "AP Chinese Language and Culture"
+  },
+  {
+   "code": "COMP SCI A#",
+   "title": "COMP SCI A# -"
+  },
+  {
+   "code": "COMP SCI PRINCI",
+   "title": "Computer Science Principles"
+  },
+  {
+   "code": "COMP SCIENCE A#",
+   "title": "COMP SCIENCE A# -"
+  },
+  {
+   "code": "ECON-MAC",
+   "title": "AP Macroeconomics Course Description"
+  },
+  {
+   "code": "ECON-MIC",
+   "title": "AP Microeconomics Course Description"
+  },
+  {
+   "code": "ENG LANG/COMP",
+   "title": "AP English Language and Composition Course Description"
+  },
+  {
+   "code": "ENG LIT/COMP",
+   "title": "AP English Literature and Composition Course Description"
+  },
+  {
+   "code": "ENV. SCIENCE",
+   "title": "ENV. SCIENCE -"
+  },
+  {
+   "code": "EUROPEAN HIST",
+   "title": "AP European History Course and Exam Description"
+  },
+  {
+   "code": "FRENCH LANG",
+   "title": "AP French Language and Culture Exam"
+  },
+  {
+   "code": "GERMAN LANG",
+   "title": "German Language and Culture"
+  },
+  {
+   "code": "GOVT&POL COMP",
+   "title": "Comparative Government and Politics"
+  },
+  {
+   "code": "GOVT&POL US",
+   "title": "AP U.S. Government and Politics Exam"
+  },
+  {
+   "code": "HUMAN GEOGRAPHY",
+   "title": "Human Geography"
+  },
+  {
+   "code": "ITALIAN LANG",
+   "title": "Italian Language and Culture"
+  },
+  {
+   "code": "JAPANESE LANG",
+   "title": "Japanese Language and Culture"
+  },
+  {
+   "code": "LATIN#",
+   "title": "LATIN# -"
+  },
+  {
+   "code": "MUSIC THEORY",
+   "title": "Music Theory"
+  },
+  {
+   "code": "NONAURAL SUBSCR",
+   "title": "Music Theory: Nonaural Subscore"
+  },
+  {
+   "code": "PHYSICS 1",
+   "title": "Physics 1: Algebra-Based"
+  },
+  {
+   "code": "PHYSICS 2",
+   "title": "Physics 2: Algebra-Based"
+  },
+  {
+   "code": "PHYSICS C-E&M",
+   "title": "Physics C: Electricity and Magnetism"
+  },
+  {
+   "code": "PHYSICS C-MECH",
+   "title": "Physics C: Mechanics"
+  },
+  {
+   "code": "PRECALCULUS",
+   "title": "Precalculus"
+  },
+  {
+   "code": "PSYCHOLOGY",
+   "title": "AP Psychology Course Description"
+  },
+  {
+   "code": "RESEARCH",
+   "title": "RESEARCH -"
+  },
+  {
+   "code": "SEMINAR",
+   "title": "SEMINAR -"
+  },
+  {
+   "code": "SPANISH LANG",
+   "title": "Spanish Language and Culture"
+  },
+  {
+   "code": "SPANISH LIT",
+   "title": "AP Spanish Literature and Culture"
+  },
+  {
+   "code": "STATISTICS",
+   "title": "AP Statistics Course Description"
+  },
+  {
+   "code": "US HISTORY",
+   "title": "AP United States History Exam"
+  },
+  {
+   "code": "WORLD HIST: MOD",
+   "title": "World History: Modern"
+  },
+  {
+   "code": "WORLD HISTORY",
+   "title": "AP World History Exam"
+  }
+ ],
+ "departmentsRead": {
+  "AAA": "2026-12-07",
+  "AP": "2026-12-07",
+  "CALC": "2026-12-07"
+ },
+ "rows": [
+  {
+   "department": "AP",
+   "transferCourses": [
+    "AFRICAN AMER ST"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "AFAM 1101",
+     "title": "Intro African American Studies",
+     "elective": false,
+     "noCredit": false,
+     "raw": "AFAM1101 - Intro African American Studies"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ART 2D DESIGN"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARTF 1220",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "ARTF1220 -"
+    },
+    {
+     "code": "ARTF 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ARTF1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ART 3D DESIGN"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARTF 1230",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "ARTF1230 -"
+    },
+    {
+     "code": "ARTF 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ARTF1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ART HISTORY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARTH 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ARTH1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ART-DRAWING"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ARTF 1200",
+     "title": null,
+     "elective": false,
+     "noCredit": false,
+     "raw": "ARTF1200 -"
+    },
+    {
+     "code": "ARTF 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ARTF1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "AURAL SUBSCR"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO AP CREDIT",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO AP CREDIT -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "BIOLOGY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "BIOL 1111",
+     "title": "General Biology 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1111 - General Biology 1"
+    },
+    {
+     "code": "BIOL 1112",
+     "title": "Lab for BIOL 1111",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1112 - Lab for BIOL 1111"
+    },
+    {
+     "code": "BIOL 1113",
+     "title": "General Biology 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1113 - General Biology 2"
+    },
+    {
+     "code": "BIOL 1114",
+     "title": "Lab for BIOL 1113",
+     "elective": false,
+     "noCredit": false,
+     "raw": "BIOL1114 - Lab for BIOL 1113"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "CAPSTONE RES#",
+    "RESEARCH"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "CAPSTONE SEM#",
+    "SEMINAR"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO TRANSFER",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO TRANSFER -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "CHEMISTRY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHEM 1161",
+     "title": "General Chemistry",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHEM1161 - General Chemistry"
+    },
+    {
+     "code": "CHEM 1162",
+     "title": "Lab for CHEM 1161",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHEM1162 - Lab for CHEM 1161"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "ND"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "CHINESE LANG"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CHNS 2101",
+     "title": "Intermediate Chinese 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "CHNS2101 - Intermediate Chinese 1"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "COMP SCI A#",
+    "COMP SCIENCE A#"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "CS 1990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 1990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "COMP SCI PRINCI"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "CS 1990",
+     "title": null,
+     "elective": true,
+     "noCredit": false,
+     "raw": "CS 1990 -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ECON-MAC"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1115",
+     "title": "Principles of Macroeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1115 - Principles of Macroeconomics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ECON-MIC"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ECON 1116",
+     "title": "Principles of Microeconomics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ECON1116 - Principles of Microeconomics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "AD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ENG LANG/COMP"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ENG LANG/COMP",
+    "ENG LIT/COMP"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL1990 - Elective"
+    },
+    {
+     "code": "ENGW 1111",
+     "title": "First-Year Writing",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENGW1111 - First-Year Writing"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "First year writing"
+   ],
+   "nupath": [
+    "WF"
+   ],
+   "nupathLabels": [
+    "1st Yr Writing"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ENG LIT/COMP"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENGL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "ENGL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ENV. SCIENCE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ENVR 1101",
+     "title": "Environmental Science",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ENVR1101 - Environmental Science"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "EUROPEAN HIST"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1170",
+     "title": "Europe: Empires/Revolutns/Wars",
+     "elective": false,
+     "noCredit": false,
+     "raw": "HIST1170 - Europe: Empires/Revolutns/Wars"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "FRENCH LANG"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FRNH 2101",
+     "title": "Intermediate French 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "FRNH2101 - Intermediate French 1"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "GERMAN LANG"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "GRMN 2101",
+     "title": "Intermediate German 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "GRMN2101 - Intermediate German 1"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "GOVT&POL COMP"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 1155",
+     "title": "Comparative Politics",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS1155 - Comparative Politics"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Comparative Cultures",
+    "Social Sciences 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "GOVT&POL US"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "POLS 1150",
+     "title": "American Government",
+     "elective": false,
+     "noCredit": false,
+     "raw": "POLS1150 - American Government"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "SI"
+   ],
+   "nupathLabels": [
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "HUMAN GEOGRAPHY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SOCL 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "SOCL1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "ITALIAN LANG"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "ITLN 2101",
+     "title": "Intermediate Italian 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "ITLN2101 - Intermediate Italian 1"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "JAPANESE LANG"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "JPNS 2101",
+     "title": "Intermediate Japanese 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "JPNS2101 - Intermediate Japanese 1"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "LATIN#"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "FLNG 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "FLNG1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "MUSIC THEORY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MUSC 1201",
+     "title": "Music Theory 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MUSC1201 - Music Theory 1"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Arts 1"
+   ],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "NONAURAL SUBSCR"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": null,
+     "title": "NO AP CREDIT",
+     "elective": false,
+     "noCredit": true,
+     "raw": "NO AP CREDIT -"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "PHYSICS 1"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHYS 1145",
+     "title": "Physics for Life Sciences 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1145 - Physics for Life Sciences 1"
+    },
+    {
+     "code": "PHYS 1146",
+     "title": "Lab for PHYS 1145",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1146 - Lab for PHYS 1145"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "PHYSICS 2"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHYS 1147",
+     "title": "Physics for Life Sciences 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1147 - Physics for Life Sciences 2"
+    },
+    {
+     "code": "PHYS 1148",
+     "title": "Lab for PHYS 1147",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1148 - Lab for PHYS 1147"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "PHYSICS C-E&M"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHYS 1155",
+     "title": "Physics for Engineering 2",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1155 - Physics for Engineering 2"
+    },
+    {
+     "code": "PHYS 1156",
+     "title": "Lab for PHYS 1155",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1156 - Lab for PHYS 1155"
+    },
+    {
+     "code": "PHYS 1157",
+     "title": "Interact Learn for PHYS 1155",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1157 - Interact Learn for PHYS 1155"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "PHYSICS C-MECH"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PHYS 1151",
+     "title": "Physics for Engineering 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1151 - Physics for Engineering 1"
+    },
+    {
+     "code": "PHYS 1152",
+     "title": "Lab for PHYS 1151",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1152 - Lab for PHYS 1151"
+    },
+    {
+     "code": "PHYS 1153",
+     "title": "Interact Learn for PHYS 1151",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PHYS1153 - Interact Learn for PHYS 1151"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Science/Technology 1"
+   ],
+   "nupath": [
+    "AD",
+    "ND"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data",
+    "Natural/Designed World"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "PRECALCULUS"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1120",
+     "title": "Precalculus",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1120 - Precalculus"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "PSYCHOLOGY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "PSYC 1101",
+     "title": "Foundations of Psychology",
+     "elective": false,
+     "noCredit": false,
+     "raw": "PSYC1101 - Foundations of Psychology"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "ND",
+    "SI"
+   ],
+   "nupathLabels": [
+    "Natural/Designed World",
+    "Societies/Institutions"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "SPANISH LANG",
+    "SPANISH LIT"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SPNS 2101",
+     "title": "Intermediate Spanish 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SPNS2101 - Intermediate Spanish 1"
+    },
+    {
+     "code": "SPNS 2990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "SPNS2990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "SPANISH LANG"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SPNS 2101",
+     "title": "Intermediate Spanish 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SPNS2101 - Intermediate Spanish 1"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "SPANISH LIT"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "SPNS 2101",
+     "title": "Intermediate Spanish 1",
+     "elective": false,
+     "noCredit": false,
+     "raw": "SPNS2101 - Intermediate Spanish 1"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "STATISTICS"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 2280",
+     "title": "Statistics and Software",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH2280 - Statistics and Software"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 2"
+   ],
+   "nupath": [
+    "AD"
+   ],
+   "nupathLabels": [
+    "Analyzing/Using Data"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "US HISTORY"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "HIST 1130",
+     "title": "History of the United States",
+     "elective": false,
+     "noCredit": false,
+     "raw": "HIST1130 - History of the United States"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Social Sciences 1"
+   ],
+   "nupath": [
+    "DD",
+    "IC"
+   ],
+   "nupathLabels": [
+    "Difference/Diversity",
+    "Interpreting Culture"
+   ]
+  },
+  {
+   "department": "AP",
+   "transferCourses": [
+    "WORLD HIST: MOD",
+    "WORLD HISTORY"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "HIST 1990",
+     "title": "Elective",
+     "elective": true,
+     "noCredit": false,
+     "raw": "HIST1990 - Elective"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [],
+   "nupath": [],
+   "nupathLabels": []
+  },
+  {
+   "department": "CALC",
+   "transferCourses": [
+    "CALCULUS AB",
+    "CALCAB SUBGRADE",
+    "CALCAB SUBSCORE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "CALC",
+   "transferCourses": [
+    "CALCAB SUBGRADE",
+    "CALCAB SUBSCORE",
+    "CALCULUS AB"
+   ],
+   "transferMode": "ANY",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "CALC",
+   "transferCourses": [
+    "CALCULUS BC",
+    "CALCAB SUBGRADE",
+    "CALCAB SUBSCORE",
+    "CALCULUS AB"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    },
+    {
+     "code": "MATH 1342",
+     "title": "Calculus 2 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1342 - Calculus 2 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "CALC",
+   "transferCourses": [
+    "CALCULUS AB",
+    "CALCULUS BC",
+    "CALCAB SUBGRADE",
+    "CALCAB SUBSCORE"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    },
+    {
+     "code": "MATH 1342",
+     "title": "Calculus 2 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1342 - Calculus 2 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  },
+  {
+   "department": "CALC",
+   "transferCourses": [
+    "CALCULUS BC"
+   ],
+   "transferMode": "ALL",
+   "neu": [
+    {
+     "code": "MATH 1341",
+     "title": "Calculus 1 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1341 - Calculus 1 for Sci/Engr"
+    },
+    {
+     "code": "MATH 1342",
+     "title": "Calculus 2 for Sci/Engr",
+     "elective": false,
+     "noCredit": false,
+     "raw": "MATH1342 - Calculus 2 for Sci/Engr"
+    }
+   ],
+   "effective": {
+    "raw": ".",
+    "from": null,
+    "to": null,
+    "current": true
+   },
+   "nuCore": [
+    "Math 1"
+   ],
+   "nupath": [
+    "FQ"
+   ],
+   "nupathLabels": [
+    "Formal/Quant Reasoning"
+   ]
+  }
+ ]
+}

@@ -8,9 +8,15 @@
  *   npm run import:transfer -- --list                                 the institution list only
  *   npm run import:transfer -- --all --yes                            every school (many hours; safe to stop and rerun)
  *
- * Options: --refresh re-reads departments saved in the last 120 days; --delay <ms> sets the pause
- * between requests (default 1500). Departments already saved are skipped, so a stopped run picks up
- * where it left off. The app also looks schools up live while it runs; this just does it ahead of time.
+ * Options: --max-age <days> re-reads departments saved more than that many days ago (default 120);
+ * --refresh re-reads everything; --delay <ms> sets the pause between requests (default 1500);
+ * --timeout <ms> sets how long to wait for one page (default 90000; big departments are slow).
+ * Departments saved recently are skipped, so a stopped run picks up where it left off. The app also
+ * looks schools up live while it runs; this just does it ahead of time. The "Transfer data" GitHub
+ * workflow (.github/workflows/transfer-data.yml) runs --starter every month and commits the result.
+ *
+ * Exit codes: 0 done, 1 nothing could be read (no institution list), 2 some schools stopped early
+ * (what was read is still saved).
  */
 import { createTransferDbClient } from '../src/features/transfer-credit/database/client';
 import { downloadSchool, getInstitutions, type LookupOptions } from '../src/features/transfer-credit/database/lookup';
@@ -28,11 +34,16 @@ function option(name: string): string | null {
 
 async function main(): Promise<void> {
   const delay = Number.parseInt(option('--delay') ?? '', 10);
-  const client = createTransferDbClient({ minIntervalMs: Number.isFinite(delay) && delay >= 250 ? delay : 1500 });
+  const maxAge = Number.parseInt(option('--max-age') ?? '', 10);
+  const timeout = Number.parseInt(option('--timeout') ?? '', 10);
+  const client = createTransferDbClient({
+    minIntervalMs: Number.isFinite(delay) && delay >= 250 ? delay : 1500,
+    timeoutMs: Number.isFinite(timeout) && timeout >= 5000 ? timeout : 90_000,
+  });
   const opts: LookupOptions = {
     client,
     now: new Date(),
-    maxAgeDays: flag('--refresh') ? 0 : 120,
+    maxAgeDays: flag('--refresh') ? 0 : Number.isFinite(maxAge) && maxAge >= 0 ? maxAge : 120,
     saveTo: 'data',
     budget: { remaining: Number.POSITIVE_INFINITY },
   };
@@ -69,7 +80,7 @@ async function main(): Promise<void> {
     if (!members.length) console.error(`No group named "${group}". Groups: ${Object.keys(SCHOOL_GROUPS).join(', ')}`);
     members.forEach(add);
   }
-  const skipNext = new Set(['--group', '--delay']);
+  const skipNext = new Set(['--group', '--delay', '--max-age', '--timeout']);
   const names = process.argv.slice(2).filter((a, i, all) => !a.startsWith('--') && !skipNext.has(all[i - 1] ?? ''));
   for (const name of names) {
     const f = findSchool(name, list.institutions);
@@ -82,12 +93,14 @@ async function main(): Promise<void> {
   }
 
   let failures = 0;
+  // A terminal gets a live progress line; logs (GitHub Actions) get one line per school.
+  const live = Boolean(process.stdout.isTTY);
   for (const [n, institution] of wanted.entries()) {
     const label = `[${n + 1}/${wanted.length}] ${institution.name}`;
     const res = await downloadSchool(institution, opts, (p) => {
-      if (p.department) process.stdout.write(`\r${label}: department ${p.done + 1} of ${p.total} (${p.department})        `);
+      if (live && p.department) process.stdout.write(`\r${label}: department ${p.done + 1} of ${p.total} (${p.department})        `);
     });
-    process.stdout.write('\r');
+    if (live) process.stdout.write('\r');
     if (res.problem) {
       failures += 1;
       console.log(`${label}: stopped, ${res.problem.message} (${res.read} departments read, ${res.remaining} left; rerun to continue)`);
@@ -100,6 +113,7 @@ async function main(): Promise<void> {
     console.log(`${label}: ${res.record.departments.length} departments, ${res.record.rows.length} equivalencies (${res.read} read now, ${res.alreadySaved} already saved).`);
   }
   console.log(`Done. ${client.requestCount} requests. Files are in transfer-data/; commit them to share with the team.${failures ? ` ${failures} school(s) stopped early.` : ''}`);
+  if (failures) process.exitCode = 2;
 }
 
 void main();
