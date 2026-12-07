@@ -405,8 +405,9 @@ function RequirementList({ audit, highlightId, planFills }: { audit: ParsedDegre
               </button>
               {isOpen && (b.subRequirements.length > 0 || b.courseKeys.length > 0) && (
                 <div className="pb-2 pl-[52px] pr-6">
-                  {b.notes.filter((n) => !/^Minimum GPA/.test(n)).map((n) => (
-                    <p key={n} className="text-xs text-muted">{prettyTitle(n)}</p>
+                  {b.notes.filter((n) => !/^Minimum GPA/.test(n)).map((n, i) => (
+                    // Real audits repeat notes ("Complete the following (1) course:"), so the index keeps keys unique.
+                    <p key={`${i}-${n}`} className="text-xs text-muted">{prettyTitle(n)}</p>
                   ))}
                   <ul>
                     {b.subRequirements.map((s) => (

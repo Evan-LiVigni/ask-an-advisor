@@ -281,6 +281,28 @@ test('audit impact: duplicates, open requirements, open NUpath, and transfer roo
   }
 });
 
+test('audit impact: unread NUpath is not called open, and a duplicate lists no NUpath', async () => {
+  const box = sandbox();
+  try {
+    const audit = sampleAudit();
+    audit.nupath = audit.nupath.map((n) => ({ ...n, status: 'NOT_FOUND' as const }));
+    const unread = await check({ school: 'AP', courses: [{ course: 'African American Studies', score: 4 }] }, liveOptions(), audit);
+    const impact = unread.results[0].impact!;
+    assert.deepEqual(impact.nupath.fills_open, []);
+    assert.ok(impact.notes.some((n) => /NUpath section wasn't read/.test(n)), impact.notes.join(' | '));
+
+    const dup = await check({ school: 'Bunker Hill', courses: [{ course: 'ECO201', grade: 'A', term: 'Summer 1 2026' }] }, liveOptions(), sampleAudit());
+    assert.deepEqual(dup.results[0].impact!.nupath.fills_open, []);
+
+    const low = sampleAudit();
+    low.parseReport = { ...low.parseReport, confidence: 'LOW' };
+    const lowRead = await check({ school: 'Example State University', courses: [{ course: 'FIN 410', grade: 'B' }] }, liveOptions(), low);
+    assert.ok(lowRead.results[0].impact!.notes.some((n) => /only partly read/.test(n)));
+  } finally {
+    box.cleanup();
+  }
+});
+
 // ---------- saved copies and the live site ----------
 test('lookup: saves what it reads, answers offline from the saved copy, and refreshes stale copies', async () => {
   const box = sandbox();
