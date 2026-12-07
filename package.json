@@ -14,6 +14,7 @@
     "test": "tsx --test tests/*.test.ts",
     "verify:parser": "tsx scripts/verify-parser.ts",
     "import:catalog": "tsx scripts/import-catalog.ts",
+    "import:transfer": "tsx scripts/import-transfer.ts",
     "search:index": "tsx scripts/build-search-index.ts",
     "search:try": "tsx scripts/build-search-index.ts --query",
     "check": "npm run typecheck && npm test"
