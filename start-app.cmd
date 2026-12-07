@@ -1,7 +1,8 @@
 @echo off
 rem Ask an Advisor: double-click this file (Windows) to start the app at http://localhost:3000.
 rem
-rem It checks Node.js, gets the latest code (or downloads the project if this file sits on its own),
+rem It checks Node.js, gets the latest code (or unzips ask-an-advisor...zip sitting next to it, or
+rem downloads the project if this file sits on its own),
 rem installs packages, creates .env.local, starts Ollama and offers to download the AI model, then
 rem starts the app and opens it in your browser. Leave the window open while you use the app; press
 rem Ctrl+C in it (or close it) to stop.
@@ -29,10 +30,23 @@ if errorlevel 1 (
   goto :fail
 )
 
-rem 2. The project folder: this folder, a folder named ask-an-advisor next to this file, or a fresh download
+rem 2. The project folder: this folder; a folder named ask-an-advisor... next to this file (also one
+rem    level deeper, the way Windows "Extract All" nests it); a downloaded ask-an-advisor...zip next to
+rem    this file, which gets unzipped; or a fresh download from GitHub
 set "APP_DIR="
 if exist "package.json" if exist "src\shell\AdvisorApp.tsx" set "APP_DIR=%CD%"
-if not defined APP_DIR if exist "ask-an-advisor\package.json" set "APP_DIR=%CD%\ask-an-advisor"
+if not defined APP_DIR call :find_project
+if not defined APP_DIR (
+  set "ZIP="
+  for %%z in ("ask-an-advisor*.zip") do if not defined ZIP set "ZIP=%%~fz"
+  if defined ZIP (
+    echo.
+    echo Unzipping !ZIP!...
+    tar -xf "!ZIP!" -C "%CD%"
+    if errorlevel 1 powershell -NoProfile -Command "Expand-Archive -LiteralPath '!ZIP!' -DestinationPath '%CD%' -Force"
+    call :find_project
+  )
+)
 if not defined APP_DIR (
   where git >nul 2>nul
   if errorlevel 1 (
@@ -145,6 +159,14 @@ echo Starting Ask an Advisor at %URL%
 echo Leave this window open while you use the app. Press Ctrl+C here to stop it.
 start "" /b powershell -NoProfile -WindowStyle Hidden -Command "for($i=0;$i -lt 120;$i++){Start-Sleep 2; try{Invoke-WebRequest -UseBasicParsing -TimeoutSec 2 '%URL%' | Out-Null; Start-Process '%URL%'; break}catch{ if($_.Exception.Response){ Start-Process '%URL%'; break } }}"
 call npm run dev -- --port %PORT%
+exit /b 0
+
+:find_project
+rem Sets APP_DIR to the first ask-an-advisor... folder (or one nested inside it) that holds the app.
+for /d %%d in ("ask-an-advisor*") do (
+  if not defined APP_DIR if exist "%%~fd\src\shell\AdvisorApp.tsx" set "APP_DIR=%%~fd"
+  if not defined APP_DIR for /d %%e in ("%%~fd\ask-an-advisor*") do if not defined APP_DIR if exist "%%~fe\src\shell\AdvisorApp.tsx" set "APP_DIR=%%~fe"
+)
 exit /b 0
 
 :fail

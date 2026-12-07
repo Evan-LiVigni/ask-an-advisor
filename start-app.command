@@ -2,7 +2,8 @@
 # Ask an Advisor: double-click this file (Mac) to start the app at http://localhost:3000.
 # On Linux, run: bash start-app.command
 #
-# It checks Node.js, gets the latest code (or downloads the project if this file sits on its own),
+# It checks Node.js, gets the latest code (or unzips ask-an-advisor...zip sitting next to it, or
+# downloads the project if this file sits on its own),
 # installs packages, creates .env.local, starts Ollama and offers to download the AI model, then
 # starts the app and opens it in your browser. Leave the window open while you use the app; press
 # Ctrl+C in it (or close it) to stop.
@@ -37,15 +38,28 @@ if [ "$(node -e 'const [a,b]=process.versions.node.split(".").map(Number);consol
   fail "Node.js $(node --version) is too old; the app needs 22.13 or newer. Install the LTS version from nodejs.org, then try again."
 fi
 
-# 2. The project folder: this folder, a folder named ask-an-advisor next to this file, or a fresh download
+# 2. The project folder: this folder; a folder named ask-an-advisor... next to this file (or one level
+#    deeper); a downloaded ask-an-advisor...zip next to this file, which gets unzipped; or a fresh
+#    download from GitHub
+find_project() {
+  for d in ask-an-advisor*/ ask-an-advisor*/ask-an-advisor*/; do
+    if [ -f "${d}src/shell/AdvisorApp.tsx" ]; then APP_DIR="$PWD/${d%/}"; return 0; fi
+  done
+  return 1
+}
+APP_DIR=""
 if [ -f package.json ] && [ -f src/shell/AdvisorApp.tsx ]; then
   APP_DIR="$PWD"
-elif [ -f ask-an-advisor/package.json ]; then
-  APP_DIR="$PWD/ask-an-advisor"
+elif find_project; then
+  :
+elif ZIP="$(ls -t ask-an-advisor*.zip 2>/dev/null | head -1)" && [ -n "$ZIP" ]; then
+  bold "Unzipping $ZIP..."
+  unzip -q -o "$ZIP" || fail "Couldn't unzip $ZIP. Double-click it to unzip it yourself, then run this file again."
+  find_project || fail "Unzipped $ZIP but couldn't find the app inside it."
 else
   command -v git >/dev/null 2>&1 || fail "Git isn't installed. On a Mac, open Terminal, type: git --version  and accept the install, then double-click this file again."
   bold "Downloading the project from GitHub into $PWD/ask-an-advisor (sign in if it asks)..."
-  git clone "$REPO_URL" ask-an-advisor || fail "Couldn't download the project. Easiest fix: install GitHub Desktop, use File > Clone repository > Evan-LiVigni/ask-an-advisor, then double-click start-app.command inside that folder."
+  git clone "$REPO_URL" ask-an-advisor || fail "Couldn't download the project. Easiest fix: download the ZIP from the repo's GitHub page (Code > Download ZIP), put it next to this file, and run this file again."
   APP_DIR="$PWD/ask-an-advisor"
 fi
 cd "$APP_DIR" || fail "Couldn't open $APP_DIR."
