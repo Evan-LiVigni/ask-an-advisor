@@ -55,6 +55,7 @@ const OUTCOME_TEXT: Record<CandidateView['outcome'], string> = {
   OTHER_CAMPUS: 'Other campus',
   NOT_OFFERED: 'Not offered',
   NOT_NEEDED: 'Not needed',
+  NOT_ELIGIBLE: "Can't register yet",
 };
 
 export function ClassOpeningsTab({ audit, context, onSaveContext, onShowPlan }: Props) {
@@ -533,7 +534,7 @@ function Results(props: {
                   </p>
                   <p className="text-xs text-muted">{c.why}</p>
                   <p className="text-xs text-muted">
-                    <span className={c.outcome === 'SCHEDULED' ? 'font-medium text-ink' : c.outcome === 'FULL' || c.outcome === 'NO_FIT' ? 'text-red-ink' : ''}>{OUTCOME_TEXT[c.outcome]}</span>
+                    <span className={c.outcome === 'SCHEDULED' ? 'font-medium text-ink' : c.outcome === 'FULL' || c.outcome === 'NO_FIT' || c.outcome === 'NOT_ELIGIBLE' ? 'text-red-ink' : ''}>{OUTCOME_TEXT[c.outcome]}</span>
                     {c.outcome !== 'SCHEDULED' ? ` · ${c.detail}` : ''}
                   </p>
                 </div>

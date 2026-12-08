@@ -60,6 +60,8 @@ export interface PromptInput {
   catalogEdition: string;
   today: Date;
   flags: EscalationFlag[];
+  /** What tools can use this turn (toolTurnNotes), such as a loaded what-if audit. */
+  toolNotes?: string[];
 }
 
 export function buildSystemPrompt(input: PromptInput): { stable: string; turn: string } {
@@ -76,6 +78,7 @@ export function buildSystemPrompt(input: PromptInput): { stable: string; turn: s
     .join('\n\n');
   const iso = input.today.toISOString().slice(0, 10);
   const flags = input.flags.length ? input.flags.map((f) => `- ${f.title}: ${f.reason} Contact: ${f.contact}`).join('\n') : 'None detected.';
-  const turn = `<today>${iso} (current term: ${termForDate(input.today).label})</today>\n<escalations_this_turn>\n${flags}\n</escalations_this_turn>`;
+  const notes = input.toolNotes?.length ? `\n<available_this_turn>\n${input.toolNotes.map((n) => `- ${n}`).join('\n')}\n</available_this_turn>` : '';
+  const turn = `<today>${iso} (current term: ${termForDate(input.today).label})</today>\n<escalations_this_turn>\n${flags}\n</escalations_this_turn>${notes}`;
   return { stable, turn };
 }

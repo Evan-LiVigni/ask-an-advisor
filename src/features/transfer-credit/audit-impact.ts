@@ -54,18 +54,23 @@ export function auditImpact(input: ImpactInput): AuditImpact {
   const already = audit.courses
     .filter((c) => neuCodes.includes(c.courseCode) && (c.countsTowardEarned || c.countsTowardInProgress))
     .map((c) => ({ course: c.courseCode, status: c.status, grade: c.grade, term: c.term?.label ?? null, applied_to: c.appliedTo }));
+  const haveCodes = new Set(already.map((a) => a.course));
+  const newCodes = neuCodes.filter((code) => !haveCodes.has(code));
   if (already.length) {
+    const have = already.map((a) => `${a.course} (${a.status === 'TRANSFER' ? 'transfer credit' : a.status === 'IN_PROGRESS' ? 'in progress' : `grade ${a.grade ?? '—'}`})`).join(', ');
     notes.push(
-      `You already have ${already.map((a) => `${a.course} (${a.status === 'TRANSFER' ? 'transfer credit' : a.status === 'IN_PROGRESS' ? 'in progress' : `grade ${a.grade ?? '—'}`})`).join(', ')}, so a second equivalent wouldn't count toward that requirement again; at most it would add elective hours, and the Registrar may not award duplicate credit.`,
+      newCodes.length
+        ? `You already have ${have}, so that part wouldn't count again and the Registrar may not award it twice. ${newCodes.join(' and ')} would be new credit.`
+        : `You already have ${have}, so a second equivalent wouldn't count toward that requirement again; at most it would add elective hours, and the Registrar may not award duplicate credit.`,
     );
   }
 
   const transferOk = input.nupath.filter((code) => NUPATH_ATTRIBUTES[code]?.transferEligible !== false);
   const notByTransfer = input.nupath.filter((code) => NUPATH_ATTRIBUTES[code]?.transferEligible === false);
   const could: AuditImpact['could_fill'] = [];
-  if (!already.length) {
+  if (newCodes.length) {
     for (const item of collectOpenItems(audit.requirements)) {
-      const hit = neuCodes.some((code) => {
+      const hit = newCodes.some((code) => {
         if (item.notFrom.some((p) => patternMatches(p, code, transferOk) === true)) return false;
         return item.selectFrom.some((p) => patternMatches(p, code, transferOk) === true);
       });

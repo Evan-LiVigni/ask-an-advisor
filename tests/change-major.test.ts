@@ -1,10 +1,12 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { comparePrograms, comparisonToolView, MIN_RECORD_MATCH } from '../src/features/change-major/compare';
+import { graduationView } from '../src/features/change-major/tools';
 import { SAMPLE_WHAT_IF_TEXT } from '../src/features/change-major/sample-what-if';
 import { clearWhatIf, getWhatIf, setWhatIf } from '../src/features/change-major/what-if-store';
 import { parseAuditText } from '../src/features/degree-audit/parser';
-import { runToolSync, toolsForMode } from '../src/features/chat/tool-registry';
+import { autoToolCalls, runToolSync, toolsForMode, toolTurnNotes } from '../src/features/chat/tool-registry';
+import { buildSystemPrompt } from '../src/features/chat/prompt';
 import { lookupNuPolicy } from '../src/shared/policy/nu-curriculum';
 import { scanMessageForEscalations } from '../src/shared/escalations';
 import { EMPTY_STUDENT_CONTEXT } from '../src/shared/types/audit';
@@ -107,9 +109,16 @@ test('compare_programs: no what-if yet returns the steps; with one it returns th
   assert.equal(out.ok, true);
   assert.equal(r.what_if_loaded, true);
   assert.equal(r.impact.extra_sh, 4);
-  assert.equal(r.courses_that_become_general_electives.total, 19);
-  assert.ok(r.courses_that_become_general_electives.more > 0, 'long lists are trimmed for the model');
+  assert.equal(r.courses_that_lose_major_credit.total, 15, 'the same count the Change of major tab shows');
+  assert.equal(r.courses_already_general_electives_or_nupath_only.total, 4);
+  assert.ok(r.courses_that_lose_major_credit.more > 0, 'long lists are trimmed for the model');
   assert.equal(out.summary, 'Business Administration, BSBA (Boston) → Economics, BS: about 4 SH more');
+  assert.deepEqual(r.graduation, { expected_now: 'May 2028', if_it_takes_the_extra_semesters: 'December 2028', could_stay_the_same_if: r.graduation.could_stay_the_same_if }, 'dates come from the tool, not the model');
+  assert.equal(r.in_one_line, 'About 4 SH more (1 more course). Graduation moves from May 2028 to about December 2028 if it takes an extra semester, or stays May 2028 if the extra course fits into terms already planned.');
+  assert.equal(graduationView({ month: 12, year: 2027 }, 1)?.if_it_takes_the_extra_semesters, 'May 2028');
+  assert.equal(graduationView({ month: 5, year: 2028 }, 2)?.if_it_takes_the_extra_semesters, 'May 2029');
+  assert.deepEqual(graduationView({ month: 5, year: 2028 }, 0), { expected_now: 'May 2028', if_you_switch: 'May 2028' });
+  assert.equal(graduationView(null, 1), null);
   assert.equal(out.escalations[0].id, 'CHANGE_OF_MAJOR');
 
   // Course codes the advisor quotes from the comparison pass answer verification.
@@ -119,8 +128,18 @@ test('compare_programs: no what-if yet returns the steps; with one it returns th
   assert.deepEqual(check.courseCodes.unverified, []);
   assert.deepEqual(check.creditFigures.unverified, []);
 
+  // The chat is told the what-if audit is there, so it compares instead of asking for an upload.
+  const notes = toolTurnNotes('PERSONALIZED', ctx);
+  assert.ok(notes.some((n) => /what-if audit loaded for Economics, BS/.test(n) && /compare_programs/.test(n)), notes.join(' | '));
+  const prompt = buildSystemPrompt({ mode: 'PERSONALIZED', auditContext: null, studentContext: EMPTY_STUDENT_CONTEXT, catalogEdition: 'test', today: new Date('2026-12-07T12:00:00Z'), flags: [], toolNotes: notes });
+  assert.match(prompt.turn, /<available_this_turn>[\s\S]*compare_programs/);
+  assert.deepEqual(autoToolCalls('PERSONALIZED', 'When would I graduate if I switched to Economics?', ctx), [{ name: 'compare_programs', input: {} }]);
+  assert.deepEqual(autoToolCalls('PERSONALIZED', 'What does econometrics cover? I mean economics in general', ctx).map((c) => c.name), ['compare_programs']);
+  assert.deepEqual(autoToolCalls('PERSONALIZED', 'How many credits do I have left?', ctx), [], 'unrelated questions are left to the model');
+
   clearWhatIf(ctx.audit!);
   assert.equal(getWhatIf(ctx.audit!), null);
+  assert.deepEqual(toolTurnNotes('PERSONALIZED', ctx).filter((n) => /what-if/.test(n)), [], 'no note once it is removed');
 });
 
 test('compare_programs: the what-if audit belongs to one current audit only', () => {

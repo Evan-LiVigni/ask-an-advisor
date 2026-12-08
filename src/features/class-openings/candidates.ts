@@ -88,6 +88,12 @@ const CATEGORY_WEIGHT: Record<RequirementCategory, number> = {
   INFORMATIONAL: 0,
 };
 
+/**
+ * NUpath attributes that must come from the student's own major (a capstone, writing-intensive in the
+ * major). The audit lists which courses qualify; a course from another program never counts.
+ */
+export const IN_MAJOR_NUPATH: ReadonlySet<NUpathCode> = new Set<NUpathCode>(['CE', 'WI']);
+
 const NUPATH_RE = /\b(ND|EI|IC|FQ|SI|AD|DD|ER|WF|WD|WI|EX|CE)\b/;
 
 function nupathOfRequirement(label: string, category: RequirementCategory): NUpathCode | null {
@@ -228,14 +234,18 @@ export function buildCandidates(audit: ParsedDegreeAudit | null, catalog: Course
   const chosen = sorted.filter((c) => keep.has(c.course)).slice(0, limit);
 
   const slotList = [...slots.values()];
-  const nupathGaps = slotList.filter((s) => s.nupath && chosen.filter((c) => c.countsToward.some((r) => r.id === s.id)).length < s.needed * 4);
+  const nupathGaps = slotList.filter(
+    (s) => s.nupath && !IN_MAJOR_NUPATH.has(s.nupath) && chosen.filter((c) => c.countsToward.some((r) => r.id === s.id)).length < s.needed * 4,
+  );
   return { candidates: chosen, slots: slotList, nupathGaps, notes, excluded: new Set([...excluded, ...exclude]) };
 }
 
 /**
  * Adds courses from Banner's live NUpath search for requirements the catalog couldn't fill.
- * Graduate courses (5000+) and anything taken or planned are skipped. A course found for one NUpath
- * also counts toward any other open NUpath requirement its section carries.
+ * Graduate courses (5000+), anything taken or planned, and other programs' capstones (sections with
+ * the CE attribute, which are limited to their own majors) are skipped. A course found for one NUpath
+ * also counts toward any other open NUpath requirement its section carries, except the in-major
+ * ones (CE, WI), which only the audit's own courses can fill.
  */
 export function addNupathCandidates(
   pool: CandidatePool,
@@ -262,9 +272,13 @@ export function addNupathCandidates(
 
   for (const [course, list] of byCourse) {
     const nupath = [...new Set(list.flatMap((s) => s.nupath))];
-    const fills = nupath.map((code) => slotsByCode.get(code)).filter((s): s is RequirementSlot => Boolean(s));
-    if (!fills.length) continue;
     const known = existing.get(course);
+    const fills = nupath
+      .filter((code) => known || !IN_MAJOR_NUPATH.has(code))
+      .map((code) => slotsByCode.get(code))
+      .filter((s): s is RequirementSlot => Boolean(s));
+    if (!fills.length) continue;
+    if (!known && nupath.includes('CE')) continue;
     if (known) {
       for (const slot of fills) if (!known.countsToward.some((r) => r.id === slot.id)) known.countsToward.push({ id: slot.id, requirement: slot.requirement });
       known.nupath = [...new Set([...known.nupath, ...nupath])];

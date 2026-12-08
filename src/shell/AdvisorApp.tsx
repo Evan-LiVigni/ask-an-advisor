@@ -340,7 +340,7 @@ export function AdvisorApp({ account = null }: { account?: AccountView }) {
             <div className={`min-h-0 min-w-0 lg:block ${tab === 'progress' ? 'block' : 'hidden'}`}>
               <MethodMenu active={method} onPick={setMethod} />
             </div>
-            <section aria-label={toolName} className={`min-h-0 overflow-y-auto bg-panel lg:block lg:border-r lg:border-line ${tab === 'progress' ? 'block' : 'hidden'}`}>
+            <section aria-label={toolName} className={`relative min-h-0 overflow-y-auto bg-panel lg:block lg:border-r lg:border-line ${tab === 'progress' ? 'block' : 'hidden'}`}>
               {method === 'transfer' ? (
                 <TransferTab audit={audit} onCite={handleCite} onAuditExpired={handleExpired} />
               ) : method === 'change-major' ? (

@@ -364,12 +364,13 @@ export function comparisonToolView(c: ProgramComparison, limit = 14): Record<str
     sh_still_counting: c.totals.shStillCounting,
     sh_losing_program_credit: c.totals.shLosingProgramCredit,
     courses_that_still_count: list(c.courses.stillCount, (m) => ({ course: courseLine(m), fills: m.whatIfRoles.map((r) => r.name) })),
-    courses_that_become_general_electives: list(c.courses.becomeElectives, (m) => ({
+    // Split the same way the Change of major tab does, so the chat and the page give the same counts.
+    courses_that_lose_major_credit: list(c.courses.becomeElectives.filter((m) => m.losesProgramCredit), (m) => ({
       course: courseLine(m),
       counted_for_now: m.currentRoles.map((r) => r.name),
       ...(m.nupath.length ? { still_covers_nupath: m.nupath } : {}),
     })),
-    courses_not_applied: list(c.courses.notApplied, (m) => courseLine(m)),
+    courses_already_general_electives_or_nupath_only: list([...c.courses.becomeElectives.filter((m) => !m.losesProgramCredit), ...c.courses.notApplied], (m) => courseLine(m)),
     still_needed_in_new_program: list(c.newProgramOpen, (r) => ({
       requirement: r.name,
       needs: r.needs,

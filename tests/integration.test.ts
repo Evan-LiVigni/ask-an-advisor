@@ -19,17 +19,20 @@ import { parseAuditText } from '../src/features/degree-audit/parser';
 import { compareAuditToCatalog } from '../src/features/degree-audit/catalog-comparison';
 import { buildScheduleResponse, readPrefs, type ScheduleOptionView, type ScheduleResponse } from '../src/features/class-openings/api';
 import { buildCandidates, planRecords } from '../src/features/class-openings/candidates';
-import type { ClassOpeningsService } from '../src/features/class-openings/service';
+import { SERVICE_VERSION, type ClassOpeningsService } from '../src/features/class-openings/service';
 import { seatStatus, type LiveSection } from '../src/features/class-openings/types';
 import { toolsForMode, runTool } from '../src/features/chat/tool-registry';
 import { verifyAnswer } from '../src/features/chat/grounding';
+import { citationLabels, linkCitations } from '../src/features/chat/citations';
 import { buildSystemPrompt } from '../src/features/chat/prompt';
 import { runAdvisorTurn } from '../src/features/chat/engine';
+import { setWhatIf } from '../src/features/change-major/what-if-store';
+import { SAMPLE_WHAT_IF_TEXT } from '../src/features/change-major/sample-what-if';
 import { activePlan, carryPlanForward, planFillsByRequirement, planNupath, withPlannedTerm } from '../src/shared/schedule/husky-plan';
 import { sanitizeStudentContext } from '../src/shared/student-context';
 import { buildTimeline } from '../src/shared/timeline';
 import type { AnthropicLike, LlmMessage, LlmStream } from '../src/shared/llm/llm';
-import type { StreamEvent } from '../src/shared/types/chat';
+import type { StreamEvent, WebSource } from '../src/shared/types/chat';
 import type { NUpathCode, StudentContext } from '../src/shared/types/audit';
 import type { PlannedTerm, Weekday } from '../src/shared/types/plan';
 
@@ -271,10 +274,21 @@ test('Chat: check_class_openings is available without an audit and runs through 
   assert.ok(toolsForMode('PERSONALIZED').some((t) => t.name === 'check_class_openings'));
   const g = globalThis as Record<string, unknown>;
   const previous = g.__askAnAdvisorClassOpenings;
-  g.__askAnAdvisorClassOpenings = fakeService();
+  g.__askAnAdvisorClassOpenings = { version: SERVICE_VERSION, service: fakeService() };
   try {
-    const out = await runTool('check_class_openings', { courses: ['fina4390', 'MKTG 2301', 'ACCT 9999'], term: 'Fall 2027' }, { ...sampleCtx(), audit: null });
+    const webSources: WebSource[] = [];
+    const out = await runTool('check_class_openings', { courses: ['fina4390', 'MKTG 2301', 'ACCT 9999'], term: 'Fall 2027' }, { ...sampleCtx(), audit: null, webSources });
     assert.equal(out.ok, true);
+    assert.equal(webSources.length, 1, 'the class search is a citable source');
+    assert.equal(webSources[0].site, 'nubanner.neu.edu');
+    assert.equal((out as { result: { src: number } }).result.src, 1);
+    const cited = verifyAnswer('FINA 4390 has 2 of 40 seats open [src:1].', { audit: null, catalog, webSources, toolResults: [out], userText: '' });
+    assert.deepEqual(cited.sources, { count: 1, invalid: [] });
+    const bare = verifyAnswer('Fintech Electives still need two courses [R09.3].', { audit: sampleAudit(), catalog, webSources, toolResults: [], userText: '' });
+    assert.deepEqual(bare.citations, { count: 1, invalid: [] }, 'a bare [R09.3] counts as an audit citation');
+    const labels = citationLabels(sampleAudit());
+    assert.match(linkCitations('Fintech Electives [R09.3]; see [§R05].', labels), /^Fintech Electives \[§ [^\]]+\]\(#cite-R09\.3\); see \[§ [^\]]+\]\(#cite-R05\)\.$/);
+    assert.equal(linkCitations('[R09.3](https://example.com)', labels), '[R09.3](https://example.com)', 'markdown link text is left alone');
     const result = (out as { result: { courses: Array<{ course: string; offered: boolean; open_sections: number; full_sections: number; sections: Array<{ seats: string }> }>; checked_at: string } }).result;
     assert.equal(result.checked_at, '2026-12-07T18:00:00.000Z');
     const [fina, mktg, acct] = result.courses;
@@ -332,7 +346,7 @@ function fakeStream(text: string, final: LlmMessage): LlmStream {
 test('Chat: a full advisor turn checks live seats and its answer passes verification', async () => {
   const g = globalThis as Record<string, unknown>;
   const previous = g.__askAnAdvisorClassOpenings;
-  g.__askAnAdvisorClassOpenings = fakeService();
+  g.__askAnAdvisorClassOpenings = { version: SERVICE_VERSION, service: fakeService() };
   const reply = 'FINA 4390 has an open section (CRN 90004, 2 of 40 seats) as of the last check.\n\n### Next steps\n- Register in Student Hub.';
   const rounds = [
     fakeStream('', { stop_reason: 'tool_use', content: [{ type: 'tool_use', id: 'toolu_1', name: 'check_class_openings', input: { courses: ['FINA 4390'], term: 'Fall 2027' } }] } as LlmMessage),
@@ -360,5 +374,33 @@ test('Chat: a full advisor turn checks live seats and its answer passes verifica
   assert.equal(end.ok, true);
   const verification = events.find((e) => e.type === 'verification') as Extract<StreamEvent, { type: 'verification' }>;
   assert.deepEqual(verification.result.courseCodes.unverified, []);
+  assert.deepEqual(verification.result.creditFigures.unverified, []);
+});
+
+test('Chat: with a what-if audit loaded, a question about switching runs the comparison before the model answers', async () => {
+  const audit = sampleAudit();
+  setWhatIf(audit, { audit: parseAuditText(SAMPLE_WHAT_IF_TEXT, { isSample: true }), fileName: 'what-if.pdf', attachedAt: 0 });
+  const reply = 'Switching to Economics, BS adds about 4 SH, so graduation could move from May 2028 to December 2028.';
+  const sent: Array<Record<string, unknown>> = [];
+  const client: AnthropicLike = {
+    messages: {
+      stream: (body: Record<string, unknown>) => {
+        sent.push(structuredClone(body));
+        return fakeStream(reply, { stop_reason: 'end_turn', content: [{ type: 'text', text: reply }] } as LlmMessage);
+      },
+    },
+  };
+  const events: StreamEvent[] = [];
+  for await (const e of runAdvisorTurn({ turns: [{ role: 'user', content: 'When would I graduate if I switched to Economics?' }], audit, context: noCoop(), catalog, client, model: 'test', maxTokens: 4000, effort: null, now: NOW })) events.push(e);
+
+  const order = events.map((e) => e.type);
+  assert.ok(order.indexOf('tool_end') >= 0 && order.indexOf('tool_end') < order.indexOf('text'), order.join(','));
+  const end = events.find((e) => e.type === 'tool_end') as Extract<StreamEvent, { type: 'tool_end' }>;
+  assert.equal(end.name, 'compare_programs');
+  const messages = sent[0].messages as Array<{ role: string; content: unknown }>;
+  assert.equal(messages.length, 3, 'question, the comparison call, its result');
+  assert.match(JSON.stringify(messages[2].content), /December 2028/);
+  assert.match(JSON.stringify(sent[0].system), /what-if audit loaded for Economics, BS/);
+  const verification = events.find((e) => e.type === 'verification') as Extract<StreamEvent, { type: 'verification' }>;
   assert.deepEqual(verification.result.creditFigures.unverified, []);
 });

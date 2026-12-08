@@ -40,6 +40,38 @@ export const TOOL_LABELS: Record<string, string> = Object.fromEntries(ALL_TOOLS.
 const failed = (error: unknown) => toolFailure(`Tool failed: ${error instanceof Error ? error.message : String(error)}`);
 const inputOf = (raw: unknown) => (raw && typeof raw === 'object' ? (raw as Record<string, unknown>) : {});
 
+/** Each tool's note for this turn (see AdvisorTool.turnNote), for the tools this mode offers. */
+export function toolTurnNotes(mode: AdvisorMode, ctx: ToolContext): string[] {
+  const offered = new Set(toolsForMode(mode).map((t) => t.name));
+  const notes: string[] = [];
+  for (const tool of ALL_TOOLS) {
+    if (!tool.turnNote || !offered.has(tool.definition.name)) continue;
+    try {
+      const note = tool.turnNote(ctx);
+      if (note) notes.push(note);
+    } catch {
+      // a note is a hint; a failing one is skipped
+    }
+  }
+  return notes;
+}
+
+/** Tools that should run before the model answers this question (see AdvisorTool.autoRun). */
+export function autoToolCalls(mode: AdvisorMode, question: string, ctx: ToolContext): Array<{ name: string; input: Record<string, unknown> }> {
+  const offered = new Set(toolsForMode(mode).map((t) => t.name));
+  const calls: Array<{ name: string; input: Record<string, unknown> }> = [];
+  for (const tool of ALL_TOOLS) {
+    if (!tool.autoRun || !offered.has(tool.definition.name)) continue;
+    try {
+      const input = tool.autoRun(question, ctx);
+      if (input) calls.push({ name: tool.definition.name, input });
+    } catch {
+      // the model can still call it
+    }
+  }
+  return calls;
+}
+
 /** Runs any tool. The chat engine uses this. */
 export async function runTool(name: string, rawInput: unknown, ctx: ToolContext): Promise<ToolOutcome> {
   const tool = BY_NAME.get(name);

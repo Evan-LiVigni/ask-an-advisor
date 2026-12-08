@@ -9,6 +9,7 @@ import { plannedCredits, termCredits } from '@/shared/schedule/husky-plan';
 import { toneClass, WeekGrid } from '@/shared/components/WeekGrid';
 import type { ParsedDegreeAudit } from '@/shared/types/audit';
 import type { PlannedTerm } from '@/shared/types/plan';
+import { CREDIT_RULES } from '@/shared/policy/nu-curriculum';
 
 interface Props {
   audit: ParsedDegreeAudit;
@@ -18,15 +19,18 @@ interface Props {
   onRemoveTerm: (term: string) => void;
   onShowClassOpenings: () => void;
   busy: boolean;
+  /** Co-op terms from the planning details ("Spring 2027"). */
+  coopTerms?: readonly string[];
 }
 
 const sectionHeading = 'font-display text-lg font-semibold text-ink';
+const CO_OP_MAX_SH = CREDIT_RULES.coopCourseLimitSh;
 const pickedOn = (iso: string) => {
   const d = new Date(iso);
   return Number.isNaN(d.getTime()) || d.getTime() === 0 ? null : d.toLocaleDateString([], { month: 'short', day: 'numeric' });
 };
 
-export function HuskyPlanSection({ audit, plan, onCite, onRemoveTerm, onShowClassOpenings, busy }: Props) {
+export function HuskyPlanSection({ audit, plan, onCite, onRemoveTerm, onShowClassOpenings, busy, coopTerms = [] }: Props) {
   const { required, earned, inProgress } = audit.credits;
   const planSh = plannedCredits(plan);
   const after = earned + inProgress + planSh;
@@ -72,6 +76,11 @@ export function HuskyPlanSection({ audit, plan, onCite, onRemoveTerm, onShowClas
                       </button>
                     </span>
                   </div>
+                  {coopTerms.includes(t.term) && termCredits(t) > CO_OP_MAX_SH && (
+                    <p className="mt-1 text-xs text-red-ink">
+                      {t.term} is a co-op term in your planning details. More than {CO_OP_MAX_SH} SH alongside full-time co-op needs a petition approved before the term starts.
+                    </p>
+                  )}
                   <div className="mt-2">
                     <WeekGrid compact blocks={t.sections.map((s, i) => ({ key: s.crn, label: s.course, tone: i, meetings: s.meetings, dashed: s.waitlisted, detail: s.title ?? undefined }))} caption={`${t.term} weekly schedule`} />
                   </div>

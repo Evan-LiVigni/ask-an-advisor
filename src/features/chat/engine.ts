@@ -12,7 +12,7 @@ import { buildAdvisorContext } from '@/features/chat/context';
 import { auditEscalations, mergeFlags, scanMessageForEscalations } from '@/shared/escalations';
 import { verifyAnswer } from '@/features/chat/grounding';
 import { buildSystemPrompt } from '@/features/chat/prompt';
-import { runTool, TOOL_LABELS, toolsForMode } from '@/features/chat/tool-registry';
+import { autoToolCalls, runTool, TOOL_LABELS, toolsForMode, toolTurnNotes } from '@/features/chat/tool-registry';
 
 export const MAX_TOOL_ROUNDS = 8;
 const MAX_TURNS = 24;
@@ -77,6 +77,8 @@ export async function* runAdvisorTurn(input: AdvisorTurnInput): AsyncGenerator<S
   const emitted = new Set(flags.map((f) => f.id));
   if (flags.length) yield { type: 'escalation', flags };
 
+  const webSources: WebSource[] = [];
+  const toolCtx = { audit: input.audit, context: input.context, catalog: input.catalog, now, webSources, signal: input.signal };
   const system = buildSystemPrompt({
     mode,
     auditContext: input.audit ? buildAdvisorContext(input.audit) : null,
@@ -84,14 +86,41 @@ export async function* runAdvisorTurn(input: AdvisorTurnInput): AsyncGenerator<S
     catalogEdition: input.catalog.edition,
     today: now,
     flags,
+    toolNotes: toolTurnNotes(mode, toolCtx),
   });
   const tools = toolsForMode(mode);
   const messages: ApiMessage[] = turns.map((t) => ({ role: t.role, content: t.content }));
-  const webSources: WebSource[] = [];
-  const toolCtx = { audit: input.audit, context: input.context, catalog: input.catalog, now, webSources, signal: input.signal };
   const toolResults: unknown[] = [];
   let answer = '';
   let stopReason: string | null = null;
+
+  /** Runs the tool calls of one assistant turn and returns the tool_result blocks for the next message. */
+  async function* runCalls(calls: Array<{ id: string; name: string; input: unknown }>): AsyncGenerator<StreamEvent, Array<Record<string, unknown>>> {
+    const results: Array<Record<string, unknown>> = [];
+    for (const { id, name, input: toolInput } of calls) {
+      yield { type: 'tool_start', id, name, label: TOOL_LABELS[name as keyof typeof TOOL_LABELS] ?? name };
+      const known = webSources.length;
+      const outcome = await runTool(name, toolInput, toolCtx);
+      toolResults.push(outcome.result);
+      yield { type: 'tool_end', id, name, ok: outcome.ok, summary: outcome.summary };
+      if (webSources.length > known) yield { type: 'sources', sources: webSources.slice(known) };
+      const fresh = outcome.escalations.filter((f) => !emitted.has(f.id));
+      if (fresh.length) {
+        for (const f of fresh) emitted.add(f.id);
+        yield { type: 'escalation', flags: fresh };
+      }
+      results.push({ type: 'tool_result', tool_use_id: id, content: JSON.stringify(outcome.result), ...(outcome.ok ? {} : { is_error: true }) });
+    }
+    return results;
+  }
+
+  // Tools the question plainly needs run first, as if the model had called them.
+  const auto = autoToolCalls(mode, question, toolCtx).map((c, i) => ({ id: `auto_${i + 1}`, name: c.name, input: c.input }));
+  if (auto.length) {
+    const results = yield* runCalls(auto);
+    messages.push({ role: 'assistant', content: auto.map((c) => ({ type: 'tool_use', id: c.id, name: c.name, input: c.input })) });
+    messages.push({ role: 'user', content: results });
+  }
 
   for (let round = 0; round < MAX_TOOL_ROUNDS; round += 1) {
     const body: Record<string, unknown> = {
@@ -125,24 +154,8 @@ export async function* runAdvisorTurn(input: AdvisorTurnInput): AsyncGenerator<S
     messages.push({ role: 'assistant', content: message.content });
     if (message.stop_reason !== 'tool_use') break;
 
-    const results: Array<Record<string, unknown>> = [];
-    for (const block of message.content) {
-      if (block.type !== 'tool_use') continue;
-      const id = String(block.id ?? '');
-      const name = String(block.name ?? '');
-      yield { type: 'tool_start', id, name, label: TOOL_LABELS[name as keyof typeof TOOL_LABELS] ?? name };
-      const known = webSources.length;
-      const outcome = await runTool(name, block.input, toolCtx);
-      toolResults.push(outcome.result);
-      yield { type: 'tool_end', id, name, ok: outcome.ok, summary: outcome.summary };
-      if (webSources.length > known) yield { type: 'sources', sources: webSources.slice(known) };
-      const fresh = outcome.escalations.filter((f) => !emitted.has(f.id));
-      if (fresh.length) {
-        for (const f of fresh) emitted.add(f.id);
-        yield { type: 'escalation', flags: fresh };
-      }
-      results.push({ type: 'tool_result', tool_use_id: id, content: JSON.stringify(outcome.result), ...(outcome.ok ? {} : { is_error: true }) });
-    }
+    const calls = message.content.filter((b) => b.type === 'tool_use').map((b) => ({ id: String(b.id ?? ''), name: String(b.name ?? ''), input: b.input }));
+    const results = yield* runCalls(calls);
     messages.push({ role: 'user', content: results });
     if (round === MAX_TOOL_ROUNDS - 1) {
       const note = '\n\n_I reached the limit on calculations for one answer. Ask a narrower question and I’ll pick up from there._';

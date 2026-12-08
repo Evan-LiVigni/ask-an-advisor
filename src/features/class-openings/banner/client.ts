@@ -48,6 +48,10 @@ export interface BannerClient {
   terms(signal?: AbortSignal): Promise<unknown[]>;
   /** One class search; `params` are Banner's txt_* filters. Follows pages up to `maxRows`. */
   search(term: string, params: Record<string, string>, opts?: { signal?: AbortSignal; maxRows?: number }): Promise<BannerSearchResult>;
+  /** Subjects for a term (code and name), for reading prerequisite tables that print subject names. */
+  subjects(term: string, signal?: AbortSignal): Promise<unknown[]>;
+  /** One section's prerequisite and restriction popups, as HTML. */
+  sectionDetails(term: string, crn: string, signal?: AbortSignal): Promise<{ prerequisites: string; restrictions: string }>;
   readonly requestCount: number;
 }
 
@@ -89,7 +93,7 @@ export function createBannerClient(options: BannerClientOptions = {}): BannerCli
   const pools = new Map<string, Session[]>();
   let count = 0;
 
-  async function request(session: Session | null, path: string, init: { method?: string; body?: string; signal?: AbortSignal }): Promise<unknown> {
+  async function request(session: Session | null, path: string, init: { method?: string; body?: string; signal?: AbortSignal; text?: boolean }): Promise<unknown> {
     if (init.signal?.aborted) throw new BannerError('STOPPED', 'Stopped.');
     if (session) {
       const wait = session.lastSent + minInterval - now();
@@ -123,6 +127,7 @@ export function createBannerClient(options: BannerClientOptions = {}): BannerCli
     if (res.status >= 300 && res.status < 400) throw new BannerError('UNEXPECTED', "Northeastern's class search redirected to a sign-in page.");
     if (!res.ok) throw new BannerError('HTTP_ERROR', `Northeastern's class search answered with HTTP ${res.status}.`);
     const text = await res.text();
+    if (init.text) return text;
     if (!text.trim()) return null;
     try {
       return JSON.parse(text) as unknown;
@@ -189,6 +194,20 @@ export function createBannerClient(options: BannerClientOptions = {}): BannerCli
     return pool.reduce((a, b) => (b.pending < a.pending ? b : a));
   }
 
+  /** Runs one job on a session's queue, so a session never sends two requests at once. */
+  function onSession<T>(term: string, job: (session: Session) => Promise<T>): Promise<T> {
+    const session = pickSession(term);
+    session.pending += 1;
+    // The count drops before the caller sees the result, so a follow-up job reuses this idle session.
+    const run = session.queue
+      .then(() => job(session))
+      .finally(() => {
+        session.pending -= 1;
+      });
+    session.queue = run.catch(() => undefined);
+    return run;
+  }
+
   return {
     get requestCount() {
       return count;
@@ -199,16 +218,21 @@ export function createBannerClient(options: BannerClientOptions = {}): BannerCli
       return body;
     },
     search(term, params, opts = {}) {
-      const session = pickSession(term);
-      session.pending += 1;
-      // The count drops before the caller sees the result, so a follow-up search reuses this idle session.
-      const run = session.queue
-        .then(() => runSearch(session, term, params, opts.maxRows ?? 2000, opts.signal))
-        .finally(() => {
-          session.pending -= 1;
-        });
-      session.queue = run.catch(() => undefined);
-      return run;
+      return onSession(term, (session) => runSearch(session, term, params, opts.maxRows ?? 2000, opts.signal));
+    },
+    async subjects(term, signal) {
+      const body = await request(null, `/classSearch/get_subject?${new URLSearchParams({ searchTerm: '', term, offset: '1', max: '500' })}`, { signal });
+      if (!Array.isArray(body)) throw new BannerError('UNEXPECTED', "Northeastern's class search didn't list any subjects.");
+      return body;
+    },
+    sectionDetails(term, crn, signal) {
+      return onSession(term, async (session) => {
+        await prepare(session, term, signal);
+        const body = new URLSearchParams({ term, courseReferenceNumber: crn }).toString();
+        const prerequisites = (await request(session, '/searchResults/getSectionPrerequisites', { method: 'POST', body, signal, text: true })) as string;
+        const restrictions = (await request(session, '/searchResults/getRestrictions', { method: 'POST', body, signal, text: true })) as string;
+        return { prerequisites, restrictions };
+      });
     },
   };
 }

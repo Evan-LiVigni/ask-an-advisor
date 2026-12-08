@@ -8,12 +8,15 @@ import { parseTerm, termForDate } from '@/shared/academic/terms';
 import type { AuditTerm, NUpathCode } from '@/shared/types/audit';
 import { BannerError, createBannerClient, type BannerClient } from '@/features/class-openings/banner/client';
 import { BANNER_ATTRIBUTE_BY_NUPATH, BANNER_CAMPUS_CODE, parseBannerSection, parseBannerTerms } from '@/features/class-openings/banner/parse';
+import { parseBannerPrerequisites, parseBannerRestrictions, parseBannerSubjects, type SectionDetails } from '@/features/class-openings/banner/section-details';
 import { fetchSearchNeuCourse } from '@/features/class-openings/searchneu';
 import type { ClassTerm, CourseOfferings, LiveLookup, LiveSection, LiveSource } from '@/features/class-openings/types';
 
 export const LIVE_CACHE_MS = 3 * 60_000;
 const TERMS_CACHE_MS = 60 * 60_000;
 const INSTRUCTOR_CACHE_MS = 6 * 60 * 60_000;
+/** Prerequisites and restrictions rarely change during registration. */
+const DETAILS_CACHE_MS = 60 * 60_000;
 /** Courses per Banner request. Banner's time grows with the number of sections returned. */
 const COMBO_CHUNK = 12;
 const MAX_COURSES_PER_LOOKUP = 48;
@@ -37,6 +40,11 @@ export interface ClassOpeningsService {
   sectionsWithNupath(term: string, code: NUpathCode, campus: string | null, signal?: AbortSignal): Promise<LiveSection[]>;
   /** Fills in instructor names from SearchNEU. Best effort; leaves names empty on any problem. */
   addInstructors(term: string, sections: LiveSection[], signal?: AbortSignal): Promise<void>;
+  /**
+   * Banner's prerequisites and restrictions for some sections (at most 16 per call), by CRN. Best
+   * effort: a section Banner didn't answer for is missing from the result.
+   */
+  sectionDetails?(term: string, crns: string[], signal?: AbortSignal): Promise<Map<string, SectionDetails>>;
 }
 
 /** Banner term code for a term: Fall 2026 → 202710, Spring 2027 → 202730, Summer 1 2027 → 202740. */
@@ -90,6 +98,8 @@ export function createClassOpeningsService(options: ClassOpeningsServiceOptions 
   const courseCache = new Map<string, Cached<CourseOfferings>>();
   const attributeCache = new Map<string, Cached<LiveSection[]>>();
   const instructorCache = new Map<string, { names: Map<string, string>; at: number }>();
+  const subjectCache = new Map<string, { value: Map<string, string>; at: number }>();
+  const detailsCache = new Map<string, { value: SectionDetails; at: number }>();
   let termsCache: { value: ClassTerm[]; at: number } | null = null;
 
   const fresh = <T>(c: Cached<T> | undefined): c is Cached<T> => Boolean(c && now() - c.at < LIVE_CACHE_MS);
@@ -166,6 +176,39 @@ export function createClassOpeningsService(options: ClassOpeningsServiceOptions 
       return value;
     },
 
+    async sectionDetails(term, crns, signal) {
+      const out = new Map<string, SectionDetails>();
+      const stopAfter = AbortSignal.timeout(10_000);
+      const combined = signal ? AbortSignal.any([signal, stopAfter]) : stopAfter;
+      let subjects = subjectCache.get(term);
+      if (!subjects || now() - subjects.at > TERMS_CACHE_MS) {
+        try {
+          subjects = { value: parseBannerSubjects(await banner.subjects(term, combined)), at: now() };
+          subjectCache.set(term, subjects);
+        } catch {
+          return out;
+        }
+      }
+      const subjectMap = subjects.value;
+      await inBatches([...new Set(crns)].slice(0, 16), 4, async (crn) => {
+        const k = `${term}|${crn}`;
+        const hit = detailsCache.get(k);
+        if (hit && now() - hit.at < DETAILS_CACHE_MS) {
+          out.set(crn, hit.value);
+          return;
+        }
+        try {
+          const raw = await banner.sectionDetails(term, crn, combined);
+          const value: SectionDetails = { prerequisites: parseBannerPrerequisites(raw.prerequisites, subjectMap), restrictions: parseBannerRestrictions(raw.restrictions) };
+          detailsCache.set(k, { value, at: now() });
+          out.set(crn, value);
+        } catch {
+          // best effort: the course keeps its "check prerequisites" note
+        }
+      });
+      return out;
+    },
+
     async addInstructors(term, sections, signal) {
       const courses = [...new Set(sections.filter((s) => !s.instructor).map((s) => s.course))].slice(0, 12);
       const stopAfter = AbortSignal.timeout(6000);
@@ -189,10 +232,12 @@ export function createClassOpeningsService(options: ClassOpeningsServiceOptions 
 }
 
 const GLOBAL_KEY = '__askAnAdvisorClassOpenings';
+/** Bump when the service gains methods, so a running dev server swaps in the new one on hot reload. */
+export const SERVICE_VERSION = 2;
 
 /** One shared service per server process (kept across hot reloads in development). */
 export function classOpeningsService(): ClassOpeningsService {
-  const g = globalThis as typeof globalThis & { [GLOBAL_KEY]?: ClassOpeningsService };
-  g[GLOBAL_KEY] ??= createClassOpeningsService();
-  return g[GLOBAL_KEY];
+  const g = globalThis as typeof globalThis & { [GLOBAL_KEY]?: { version: number; service: ClassOpeningsService } };
+  if (g[GLOBAL_KEY]?.version !== SERVICE_VERSION) g[GLOBAL_KEY] = { version: SERVICE_VERSION, service: createClassOpeningsService() };
+  return g[GLOBAL_KEY].service;
 }

@@ -22,6 +22,12 @@ import type { CourseResult } from '@/features/transfer-credit/service';
 import type { Institution } from '@/features/transfer-credit/types';
 import { checkTransfer, fetchSchool, findEquivalents, saveSchool, searchSchools, type CheckResult, type FindResult, type SchoolDetails } from '@/features/transfer-credit/components/transfer-api';
 
+/** "Effective Fall 2021 to the present", or a plain note when the database prints no dates. */
+const effectiveText = (effective: string, capital = false): string => {
+  const text = effective === 'no dates listed' ? 'no effective dates listed' : `effective ${effective}`;
+  return capital ? text[0].toUpperCase() + text.slice(1) : text;
+};
+
 interface Props {
   audit: ParsedDegreeAudit | null;
   onCite: (id: string) => void;
@@ -506,7 +512,7 @@ function ResultCard({ r, onCite, onPickCourse }: { r: CourseResult; onCite: (id:
               ))}
             </span>
           )}
-          <span className="block text-xs text-muted">Effective {r.equivalent.effective}</span>
+          <span className="block text-xs text-muted">{effectiveText(r.equivalent.effective, true)}</span>
         </p>
       )}
       {r.course_candidates && (
@@ -710,7 +716,7 @@ function ReverseSearch({ audit }: { audit: ParsedDegreeAudit | null }) {
                 <span className="font-semibold">{m.school}</span>: {m.transfer_side} → {m.neu.map((n) => n.course).join(' and ')}
               </p>
               <p className="text-xs text-muted">
-                {m.match === 'DIRECT' ? 'Direct equivalent' : m.match === 'ELECTIVE' ? 'Elective credit' : 'Carries the NUpath attribute'} · effective {m.effective}
+                {m.match === 'DIRECT' ? 'Direct equivalent' : m.match === 'ELECTIVE' ? 'Elective credit' : 'Carries the NUpath attribute'} · {effectiveText(m.effective)}
                 {m.nupath.length ? ` · NUpath ${m.nupath.join(', ')}` : ''}
               </p>
             </div>

@@ -57,7 +57,7 @@ export function AuditPanel({ audit, context, highlightId, onCite, onSaveContext,
       )}
       <CreditGrid audit={audit} onCite={onCite} planned={plannedCredits(plan)} />
       <TermRibbon terms={timeline} />
-      <HuskyPlanSection audit={audit} plan={plan} onCite={onCite} onRemoveTerm={removeTerm} onShowClassOpenings={onShowClassOpenings} busy={planBusy} />
+      <HuskyPlanSection audit={audit} plan={plan} onCite={onCite} onRemoveTerm={removeTerm} onShowClassOpenings={onShowClassOpenings} busy={planBusy} coopTerms={context.coopTerms} />
       <NupathGrid entries={audit.nupath} onCite={onCite} planned={plannedNupath} />
       <RequirementList audit={audit} highlightId={highlightId} planFills={planFills} />
       <PlanningDetails context={context} onSave={onSaveContext} />
@@ -147,7 +147,7 @@ function CreditGrid({ audit, onCite, planned }: { audit: ParsedDegreeAudit; onCi
         <Legend swatch="bg-ink" label="Earned" value={earned} />
         <Legend swatch="hatch border border-ink" label="In progress" value={inProgress} />
         {planned > 0 && <Legend swatch="bg-red/30" label="Husky Plan" value={planned} />}
-        <Legend swatch="border border-line bg-panel" label="Still needed" value={remainingAfterInProgress} emphasize />
+        <Legend swatch="border border-line bg-panel" label={planned > 0 ? 'Still to plan' : 'Still needed'} value={planned > 0 ? Math.max(0, remainingAfterInProgress - planned) : remainingAfterInProgress} emphasize />
       </dl>
     </section>
   );

@@ -48,6 +48,11 @@ export const transferCreditTools: AdvisorTool[] = [
 
 Tools are plain functions over the audit and data files: they never call the AI model. Two features can't use the same tool name; the app refuses to start if they do.
 
+Two optional extras, for state the model might not know about (see `src/features/change-major/tools/index.ts`):
+
+- `turnNote(ctx)` returns one line for this turn's prompt, such as "a what-if audit is loaded", or null.
+- `autoRun(question, ctx)` returns the tool's input when the question plainly needs it, so the chat runs it before the model answers (small local models sometimes skip the call and guess), or null to leave it to the model.
+
 ## Adding a tab
 
 The page will have tabs on the left (degree audit, change of major, transfer credit), the chat in the middle and past chats on the right. Build your tab as one component in your feature's `components/` folder, such as `src/features/transfer-credit/components/TransferTab.tsx`, and tell Evan the component name. He wires it into `src/shell/`.
