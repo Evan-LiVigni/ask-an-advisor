@@ -8,12 +8,13 @@
  *   audits    each degree audit they uploaded (encrypted), newest first
  *   chats     each conversation: title (encrypted) and when it was last used
  *   messages  every question and answer in a chat (encrypted)
+ *   what_if_audits  the what-if audit uploaded in Change of major, one per saved audit (encrypted)
  */
 import { mkdirSync } from 'node:fs';
 import path from 'node:path';
 import type { DatabaseSync } from 'node:sqlite';
 
-const SCHEMA_VERSION = 1;
+const SCHEMA_VERSION = 2;
 
 const SCHEMA = `
 CREATE TABLE IF NOT EXISTS users (
@@ -51,6 +52,15 @@ CREATE TABLE IF NOT EXISTS messages (
   created_at   TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS messages_by_chat ON messages(chat_id, id);
+CREATE TABLE IF NOT EXISTS what_if_audits (
+  id           TEXT PRIMARY KEY,
+  user_email   TEXT NOT NULL REFERENCES users(email) ON DELETE CASCADE,
+  audit_id     TEXT NOT NULL REFERENCES audits(id) ON DELETE CASCADE,
+  what_if_sealed TEXT NOT NULL,
+  uploaded_at  TEXT NOT NULL,
+  UNIQUE (user_email, audit_id)
+);
+CREATE INDEX IF NOT EXISTS what_ifs_by_user ON what_if_audits(user_email, uploaded_at DESC);
 `;
 
 export function databaseFile(): string {
@@ -65,23 +75,32 @@ function openDatabase(file: string): DatabaseSync {
   if (file !== ':memory:') mkdirSync(path.dirname(file), { recursive: true });
   const db = new sqlite.DatabaseSync(file);
   db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 3000;');
+  migrate(db);
+  return db;
+}
+
+/** Adds any new tables. Every statement is CREATE ... IF NOT EXISTS, so it is safe to run again. */
+function migrate(db: DatabaseSync): void {
   const { user_version: version } = db.prepare('PRAGMA user_version').get() as { user_version: number };
   if (version < SCHEMA_VERSION) {
     db.exec(SCHEMA);
     db.exec(`PRAGMA user_version = ${SCHEMA_VERSION}`);
   }
-  return db;
 }
 
 const KEY = '__askAnAdvisorDb';
 
 /** The shared connection; reopened if DATABASE_FILE changes (tests use a throwaway file). */
 export function db(): DatabaseSync {
-  const g = globalThis as unknown as Record<string, { file: string; db: DatabaseSync } | undefined>;
+  const g = globalThis as unknown as Record<string, { file: string; db: DatabaseSync; version?: number } | undefined>;
   const file = databaseFile();
   if (!g[KEY] || g[KEY]!.file !== file) {
     g[KEY]?.db.close();
-    g[KEY] = { file, db: openDatabase(file) };
+    g[KEY] = { file, db: openDatabase(file), version: SCHEMA_VERSION };
+  } else if (g[KEY]!.version !== SCHEMA_VERSION) {
+    // A connection opened by older code before a hot reload: bring its tables up to date.
+    migrate(g[KEY]!.db);
+    g[KEY]!.version = SCHEMA_VERSION;
   }
   return g[KEY]!.db;
 }

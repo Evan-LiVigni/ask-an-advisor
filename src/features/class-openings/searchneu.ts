@@ -25,6 +25,8 @@ export interface SearchNeuOptions {
 }
 
 const obj = (v: unknown): Record<string, unknown> => (v && typeof v === 'object' ? (v as Record<string, unknown>) : {});
+/** SearchNEU writes "NA" or "TBA" when no instructor is assigned yet. */
+const realName = (v: string | null): string | null => (v && !/^(n\/?a|tba|staff)$/i.test(v) ? v : null);
 const str = (v: unknown): string | null => (typeof v === 'string' && v.trim() ? v.trim() : typeof v === 'number' ? String(v) : null);
 const int = (v: unknown): number => (typeof v === 'number' && Number.isFinite(v) ? v : Number.parseInt(String(v ?? ''), 10) || 0);
 
@@ -102,7 +104,7 @@ export function parseSearchNeuCourse(course: unknown, sections: unknown, term: s
       waitOpen,
       status: seatStatus(seatsOpen, waitOpen),
       meetings: meetings.length ? meetings : [{ days: [], start: null, end: null, where: null }],
-      instructor: str(s.faculty),
+      instructor: realName(str(s.faculty)),
       nupath,
     }];
   });

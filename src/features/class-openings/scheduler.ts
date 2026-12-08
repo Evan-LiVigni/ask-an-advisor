@@ -67,7 +67,8 @@ export interface ScheduleOption {
   warnings: string[];
 }
 
-export type CourseOutcome = 'SCHEDULED' | 'NOT_OFFERED' | 'OTHER_CAMPUS' | 'FULL' | 'NO_FIT' | 'NOT_CHOSEN' | 'NOT_NEEDED';
+/** NOT_ELIGIBLE: Banner says the student can't register (prerequisites or a major restriction). */
+export type CourseOutcome = 'SCHEDULED' | 'NOT_OFFERED' | 'OTHER_CAMPUS' | 'FULL' | 'NO_FIT' | 'NOT_CHOSEN' | 'NOT_NEEDED' | 'NOT_ELIGIBLE';
 
 export interface CourseReport {
   course: string;
@@ -129,10 +130,11 @@ function filterSections(input: ScheduleInput, prefs: SchedulePrefs): { usable: L
   const seats = here.filter((s) => s.status === 'OPEN' || (prefs.allowWaitlist && s.status === 'WAITLIST'));
   if (!seats.length) {
     const wait = here.some((s) => s.status === 'WAITLIST');
-    return {
-      usable: [],
-      report: { outcome: 'FULL', detail: wait && !prefs.allowWaitlist ? `All ${here.length} section${here.length === 1 ? ' is' : 's are'} full; some waitlists have room.` : `All ${here.length} section${here.length === 1 ? ' is' : 's are'} full.`, usable: 0, total },
-    };
+    const elsewhere = [...new Set(all.filter((s) => !here.includes(s) && s.status === 'OPEN').map((s) => (onlineSection(s) ? 'online' : (s.campus ?? 'another campus'))))].slice(0, 2);
+    let detail = here.length === 1 ? 'The one section is full' : `All ${here.length} sections are full`;
+    if (wait && !prefs.allowWaitlist) detail += '; some waitlists have room';
+    detail += elsewhere.length ? `. Open seats ${elsewhere.map((w) => (w === 'online' ? 'online' : `in ${w}`)).join(' and ')}.` : '.';
+    return { usable: [], report: { outcome: 'FULL', detail, usable: 0, total } };
   }
   const fits = seats.filter((s) =>
     s.meetings.every(

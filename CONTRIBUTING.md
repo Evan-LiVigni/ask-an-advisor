@@ -11,7 +11,7 @@ The app is split so each person builds in their own folder. If everyone stays in
 | Sign-in and saved chats (item 1) | `src/features/auth/` | `src/app/api/auth/`, `src/app/api/chats/` | Evan |
 | Page layout | `src/shell/` | | Evan |
 | Transfer credit checker (item 2) | `src/features/transfer-credit/` | `src/app/api/transfer/` | michaeln1106-wq |
-| Change of major (item 4) | `src/features/change-major/` | `src/app/api/major/` | Unassigned |
+| Change of major (item 4) | `src/features/change-major/` | `src/app/api/major/` | WilliamHuang512 |
 | Class openings (Banner + SearchNEU) | `src/features/class-openings/` | `src/app/api/class-openings/` | Evan |
 | Degree audit and planning (built) | `src/features/degree-audit/` | `src/app/api/parse-audit/` | Unassigned |
 
@@ -47,6 +47,11 @@ export const transferCreditTools: AdvisorTool[] = [
 ```
 
 Tools are plain functions over the audit and data files: they never call the AI model. Two features can't use the same tool name; the app refuses to start if they do.
+
+Two optional extras, for state the model might not know about (see `src/features/change-major/tools/index.ts`):
+
+- `turnNote(ctx)` returns one line for this turn's prompt, such as "a what-if audit is loaded", or null.
+- `autoRun(question, ctx)` returns the tool's input when the question plainly needs it, so the chat runs it before the model answers (small local models sometimes skip the call and guess), or null to leave it to the model.
 
 ## Adding a tab
 

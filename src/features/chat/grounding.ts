@@ -6,7 +6,7 @@
  */
 import type { ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
 import type { AnswerVerification, WebSource } from '@/shared/types/chat';
-import { citedSourceNumbers } from '@/features/chat/citations';
+import { AUDIT_CITE_RE, citedSourceNumbers } from '@/features/chat/citations';
 import { findCourseCodes } from '@/shared/academic/courses';
 import { exactCodes } from '@/shared/academic/patterns';
 import type { CourseCatalog } from '@/shared/catalog/catalog';
@@ -14,7 +14,6 @@ import { CREDIT_RULES } from '@/shared/policy/nu-curriculum';
 import { activePlan, plannedCredits, termCredits } from '@/shared/schedule/husky-plan';
 
 const FIGURE_RE = /(\d{1,3}(?:\.\d{1,2})?)\s*(?:SH\b|S\.H\.|semester[- ]hours?\b|credit[- ]hours?\b|credits?\b)/gi;
-const CITE_RE = /\[§\s*([A-Za-z0-9.]+)\]/g;
 
 const normalizeNumber = (raw: string): string => {
   const n = Number.parseFloat(raw);
@@ -72,7 +71,7 @@ export function verifyAnswer(answer: string, sources: VerificationSources): Answ
   const figures = [...answer.matchAll(FIGURE_RE)].map((m) => m[1]);
 
   const validIds = new Set<string>(audit ? audit.requirements.flatMap((b) => [b.id, ...b.subRequirements.map((s) => s.id)]) : []);
-  const cites = [...answer.matchAll(CITE_RE)].map((m) => m[1]);
+  const cites = [...answer.matchAll(AUDIT_CITE_RE)].map((m) => m[1] ?? m[2]);
   const pageCites = citedSourceNumbers(answer);
   const returned = new Set((sources.webSources ?? []).map((s) => s.n));
 

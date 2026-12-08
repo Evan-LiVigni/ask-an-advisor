@@ -6,7 +6,10 @@ import { parseTerm } from '@/shared/academic/terms';
 import type { CourseCatalog } from '@/shared/catalog/catalog';
 import type { ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
 import type { RequirementFill, Weekday } from '@/shared/types/plan';
-import { addNupathCandidates, buildCandidates, type Candidate, type CandidateSource } from '@/features/class-openings/candidates';
+import { auditPrereqRecords } from '@/features/degree-audit/tools/records';
+import { addNupathCandidates, buildCandidates, planRecords, type Candidate, type CandidateSource } from '@/features/class-openings/candidates';
+import type { SectionDetails } from '@/features/class-openings/banner/section-details';
+import { judgeSection, missingText } from '@/features/class-openings/eligibility';
 import { BANNER_CAMPUS_CODE } from '@/features/class-openings/banner/parse';
 import { buildSchedules, type CourseOutcome, type SchedulePrefs, type ScheduleStats } from '@/features/class-openings/scheduler';
 import type { ClassOpeningsService } from '@/features/class-openings/service';
@@ -148,20 +151,28 @@ export async function buildScheduleResponse(
     ...pool.candidates.map((candidate) => ({ candidate, sections: live?.courses.find((o) => o.course === candidate.course)?.sections ?? [] })),
     ...added.map((candidate) => ({ candidate, sections: nupathSections.filter((s) => s.course === candidate.course) })),
   ];
-  const result = buildSchedules(inputs, pool.slots, req.prefs);
+  const blocked = new Map<string, string>();
+  const result = await buildCheckedSchedules(inputs, pool.slots, req, deps, termLabel, blocked);
   await deps.service.addInstructors(req.term, result.options.flatMap((o) => o.courses.map((c) => c.section)), deps.signal);
 
   const reports = new Map(result.courses.map((r) => [r.course, r]));
-  if (coopTerm) base.warnings.push(`You listed ${termLabel} as a co-op term. Taking more than 4 SH while on full-time co-op needs a petition approved before the term starts.`);
+  for (const [course, reason] of blocked) reports.set(course, { course, outcome: 'NOT_ELIGIBLE', detail: reason, usable: 0, total: inputs.find((i) => i.candidate.course === course)?.sections.length ?? 0 });
+  if (coopTerm) {
+    base.warnings.push(
+      req.prefs.targetCredits > 4
+        ? `You listed ${termLabel} as a co-op term. Taking more than 4 SH while on full-time co-op needs a petition approved before the term starts; set Load to 4 SH for a single course.`
+        : `You listed ${termLabel} as a co-op term. One 4 SH course is allowed alongside full-time co-op; more needs an approved petition.`,
+    );
+  }
   return {
     ...base,
     checkedAt: live?.checkedAt ?? new Date().toISOString(),
     source: live?.source ?? 'BANNER',
     problem: live?.problem ?? null,
     candidates: inputs
-      .map(({ candidate: c }) => {
+      .map(({ candidate: c, sections }) => {
         const r = reports.get(c.course);
-        return { course: c.course, title: c.title, credits: c.credits, why: c.why, countsToward: c.countsToward, source: c.source, outcome: r?.outcome ?? 'NOT_OFFERED', detail: r?.detail ?? 'Not offered this term.', usable: r?.usable ?? 0, total: r?.total ?? 0 };
+        return { course: c.course, title: c.title ?? (sections.find((x) => x.title)?.title || null), credits: c.credits, why: c.why, countsToward: c.countsToward, source: c.source, outcome: r?.outcome ?? 'NOT_OFFERED', detail: r?.detail ?? 'Not offered this term.', usable: r?.usable ?? 0, total: r?.total ?? 0 };
       })
       .sort((a, b) => outcomeRank(a.outcome) - outcomeRank(b.outcome)),
     options: result.options.map((o) => ({
@@ -186,5 +197,81 @@ export async function buildScheduleResponse(
   };
 }
 
-const OUTCOME_ORDER: CourseOutcome[] = ['SCHEDULED', 'NOT_CHOSEN', 'NO_FIT', 'FULL', 'OTHER_CAMPUS', 'NOT_OFFERED', 'NOT_NEEDED'];
+const OUTCOME_ORDER: CourseOutcome[] = ['SCHEDULED', 'NOT_CHOSEN', 'NO_FIT', 'FULL', 'NOT_ELIGIBLE', 'OTHER_CAMPUS', 'NOT_OFFERED', 'NOT_NEEDED'];
+
+type ScheduleInputs = Array<{ candidate: Candidate; sections: LiveSection[] }>;
+
+/**
+ * Builds the options, then asks Banner about any chosen course the catalog couldn't check. A course
+ * whose prerequisites aren't met, or a section limited to other majors (for courses found by NUpath
+ * search), is dropped and the options are rebuilt, up to three times. Courses the student added stay
+ * in, with a warning. `blocked` collects the dropped courses and why.
+ */
+async function buildCheckedSchedules(
+  inputs: ScheduleInputs,
+  slots: Parameters<typeof buildSchedules>[1],
+  req: ScheduleRequest,
+  deps: { audit: ParsedDegreeAudit | null; context: StudentContext | null; service: ClassOpeningsService; signal?: AbortSignal },
+  termLabel: string,
+  blocked: Map<string, string>,
+): Promise<ReturnType<typeof buildSchedules>> {
+  let working = inputs;
+  let result = buildSchedules(working, slots, req.prefs);
+  const ask = deps.service.sectionDetails?.bind(deps.service);
+  if (!ask || !deps.audit) return result;
+  const records = [...auditPrereqRecords(deps.audit), ...planRecords(deps.context?.huskyPlan, termLabel)];
+  const target = parseTerm(termLabel)?.sortKey ?? null;
+  const programs = deps.audit.header.majors.length ? deps.audit.header.majors : [deps.audit.header.degree ?? ''];
+  const seen = new Set<string>();
+  const badSections = new Set<string>();
+  const extraWarnings: string[] = [];
+
+  for (let round = 0; round < 3; round += 1) {
+    const toCheck = new Map<string, Candidate>();
+    for (const o of result.options) {
+      for (const c of o.courses) {
+        const cand = c.candidate;
+        if (seen.has(c.section.crn) || (!cand.checkPrerequisites && cand.source !== 'NUPATH_SEARCH')) continue;
+        toCheck.set(c.section.crn, cand);
+      }
+    }
+    if (!toCheck.size) break;
+    const details = await ask(req.term, [...toCheck.keys()], deps.signal).catch(() => new Map<string, SectionDetails>());
+    let changed = false;
+    for (const [crn, cand] of toCheck) {
+      seen.add(crn);
+      const d = details.get(crn);
+      if (!d) continue;
+      const verdict = judgeSection(d, records, target, programs);
+      if (verdict.prerequisites === 'NOT_SATISFIED') {
+        if (cand.source === 'ADDED') {
+          extraWarnings.push(`${cand.course}: ${missingText(verdict.missing)} You added it, so it stays in; check with your advisor.`);
+          cand.checkPrerequisites = false;
+        } else {
+          blocked.set(cand.course, missingText(verdict.missing));
+          changed = true;
+        }
+        continue;
+      }
+      if (verdict.restricted && cand.source === 'NUPATH_SEARCH') {
+        badSections.add(crn);
+        changed = true;
+        continue;
+      }
+      if (verdict.prerequisites !== 'NEEDS_MANUAL_CHECK' && cand.checkPrerequisites) {
+        cand.checkPrerequisites = false;
+        if (cand.eligibility !== 'ADDED') cand.eligibility = verdict.prerequisites === 'SATISFIED' || verdict.prerequisites === 'NONE' ? 'ELIGIBLE_NOW' : 'ELIGIBLE_AFTER_IN_PROGRESS';
+        cand.why = cand.why.replace(' Check its prerequisites before registering.', verdict.prerequisites === 'NONE' ? ' No prerequisites.' : " Prerequisites checked in Northeastern's class search.");
+      }
+    }
+    if (!changed) break;
+    working = inputs
+      .filter((i) => !blocked.has(i.candidate.course))
+      .map((i) => ({ candidate: i.candidate, sections: i.sections.filter((s) => !badSections.has(s.crn)) }));
+    for (const i of working) if (i.candidate.source === 'NUPATH_SEARCH' && i.sections.length === 0 && !blocked.has(i.candidate.course)) blocked.set(i.candidate.course, 'Open only to certain majors.');
+    result = buildSchedules(working.filter((i) => !blocked.has(i.candidate.course)), slots, req.prefs);
+  }
+  if (extraWarnings.length) result = { ...result, warnings: [...result.warnings, ...extraWarnings] };
+  return result;
+}
 const outcomeRank = (o: CourseOutcome) => OUTCOME_ORDER.indexOf(o);

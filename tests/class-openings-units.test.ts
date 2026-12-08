@@ -265,6 +265,12 @@ function brokenBanner(): BannerClient {
     search: async () => {
       throw new BannerError('OFFLINE', 'down');
     },
+    subjects: async () => {
+      throw new BannerError('OFFLINE', 'down');
+    },
+    sectionDetails: async () => {
+      throw new BannerError('OFFLINE', 'down');
+    },
   };
 }
 
@@ -286,6 +292,8 @@ test('Service: with both down, the last numbers are used and labeled', async () 
     requestCount: 0,
     terms: () => working.terms(),
     search: (...args) => (down ? brokenBanner().search(...args) : working.search(...args)),
+    subjects: (...args) => working.subjects(...args),
+    sectionDetails: (...args) => working.sectionDetails(...args),
   };
   const service = createClassOpeningsService({ banner, searchNeuFetch: failingSearchNeu, now: () => clock });
   await service.lookup('202730', ['FINA 3301']);

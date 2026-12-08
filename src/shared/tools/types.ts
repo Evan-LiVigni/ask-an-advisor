@@ -33,6 +33,16 @@ export interface AdvisorTool {
    * that needs a service (the website search asks Ollama to embed the question) returns a Promise.
    */
   run(input: Record<string, unknown>, ctx: ToolContext): ToolOutcome | Promise<ToolOutcome>;
+  /**
+   * Optional: one line for this turn's prompt about what the tool can use right now (for example
+   * "a what-if audit is loaded"), so the model knows to call it. Return null when there's nothing to say.
+   */
+  turnNote?(ctx: ToolContext): string | null;
+  /**
+   * Optional: the input to run this tool with before the model answers, when the question plainly
+   * needs it (a small local model can skip the call and guess). Return null to leave it to the model.
+   */
+  autoRun?(question: string, ctx: ToolContext): Record<string, unknown> | null;
 }
 
 export const toolFailure = (message: string): ToolOutcome => ({ ok: false, result: { error: message }, summary: message, escalations: [] });

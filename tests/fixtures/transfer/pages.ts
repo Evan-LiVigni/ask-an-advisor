@@ -125,6 +125,7 @@ export const SCHOOLS: Record<string, SchoolFixture> = {
       ['AURAL SUBSCR', 'Music Theory: Aural Subscore'],
       ['BIOLOGY', 'AP Biology Exam'],
       ['CALCULUS AB', 'Calculus AB AP Exam'],
+      ['CALCULUS BC', 'AP Calculus BC Exam'],
       ['ECON-MIC', 'AP Microeconomics Course Description'],
       ['WORLD HIST: MOD', 'AP World History: Modern'],
       ['WORLD HISTORY', 'AP World History'],
@@ -145,7 +146,14 @@ export const SCHOOLS: Record<string, SchoolFixture> = {
         row([`<I>Any 1 of the following:</I><BR>${tr('900568', 'WORLD HIST: MOD')}<BR>${tr('900568', 'WORLD HISTORY')}`, '<B>HIST1990 - Elective</B>', '.', '', '']),
       ].join(''),
       // test row
-      CALC: row([tr('900568', 'CALCULUS AB'), nu('MATH1241', 'Calculus 1'), '.', '', '<B> NUpath Formal/Quant Reasoning</B>']),
+      // CALCULUS AB is a test row. The BC rows are copied from the live AP table, which lists the same
+      // four-exam combination twice in a different order.
+      CALC: [
+        row([tr('900568', 'CALCULUS AB'), nu('MATH1241', 'Calculus 1'), '.', '', '<B> NUpath Formal/Quant Reasoning</B>']),
+        row([`${tr('900568', 'CALCULUS BC')}<I> and </I>${tr('900568', 'CALCAB SUBGRADE')}<I> and </I>${tr('900568', 'CALCAB SUBSCORE')}<I> and </I>${tr('900568', 'CALCULUS AB')}`, `${nu('MATH1341', 'Calculus 1 for Sci/Engr')}<BR><I> and </I><BR>${nu('MATH1342', 'Calculus 2 for Sci/Engr')}`, '.', '', '<B> NUpath Formal/Quant Reasoning</B>']),
+        row([`${tr('900568', 'CALCULUS AB')}<I> and </I>${tr('900568', 'CALCULUS BC')}<I> and </I>${tr('900568', 'CALCAB SUBGRADE')}<I> and </I>${tr('900568', 'CALCAB SUBSCORE')}`, `${nu('MATH1341', 'Calculus 1 for Sci/Engr')}<BR><I> and </I><BR>${nu('MATH1342', 'Calculus 2 for Sci/Engr')}`, '.', '', '<B> NUpath Formal/Quant Reasoning</B>']),
+        row([tr('900568', 'CALCULUS BC'), `${nu('MATH1341', 'Calculus 1 for Sci/Engr')}<BR><I> and </I><BR>${nu('MATH1342', 'Calculus 2 for Sci/Engr')}`, '.', '', '<B> NUpath Formal/Quant Reasoning</B>']),
+      ].join(''),
     },
   },
   // International Baccalaureate: the departments are the live ones (FORLANG, IB); the row is a test row.

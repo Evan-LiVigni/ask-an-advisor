@@ -3,7 +3,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { catalog, sampleAudit, sampleCtx } from './helpers';
-import { parseBannerSection, parseBannerTerms } from '../src/features/class-openings/banner/parse';
+import { decodeEntities, parseBannerSection, parseBannerTerms } from '../src/features/class-openings/banner/parse';
+import { parseBannerPrerequisites, parseBannerRestrictions, parseBannerSubjects, type SectionDetails } from '../src/features/class-openings/banner/section-details';
+import { judgeSection } from '../src/features/class-openings/eligibility';
+import { auditPrereqRecords } from '../src/features/degree-audit/tools/records';
 import { createBannerClient, BannerError } from '../src/features/class-openings/banner/client';
 import { parseSearchNeuCourse } from '../src/features/class-openings/searchneu';
 import { bannerTermCode, createClassOpeningsService, defaultTerm } from '../src/features/class-openings/service';
@@ -325,6 +328,37 @@ test('Live NUpath search fills requirements the catalog cannot', () => {
   assert.equal(added[0].checkPrerequisites, true);
 });
 
+test('Live NUpath search skips other majors\' capstones and never fills CE or WI', () => {
+  const audit = sampleAudit();
+  const pool = buildCandidates(audit, catalog, { termLabel: 'Spring 2027' });
+  assert.ok(pool.slots.some((s) => s.nupath === 'CE') || pool.slots.some((s) => s.nupath === 'WI'), 'the sample audit has an open in-major NUpath');
+  assert.ok(!pool.nupathGaps.some((g) => g.nupath === 'CE' || g.nupath === 'WI'), 'no live search for in-major attributes');
+  const sections = [
+    sec('BIOE 4792', [3, 5], '1145', '1325', { nupath: ['CE', 'EI', 'WI'] }),
+    sec('GAME 3800', [1, 4], '1335', '1515', { nupath: ['EI', 'WI'] }),
+  ];
+  const added = addNupathCandidates(pool, sections, audit, catalog, 'Spring 2027');
+  assert.ok(!added.some((c) => c.course === 'BIOE 4792'), 'a bioengineering capstone is not suggested to a business student');
+  const game = added.find((c) => c.course === 'GAME 3800');
+  assert.ok(game, 'still useful for EI');
+  const ids = new Set(pool.slots.filter((s) => s.nupath === 'WI' || s.nupath === 'CE').map((s) => s.id));
+  assert.ok(!game!.countsToward.some((r) => ids.has(r.id)), 'WI from another program does not count');
+});
+
+test('Section text: HTML entities, placeholder instructors, and why a course is full', () => {
+  assert.equal(decodeEntities('Senior Design Project&mdash;Structural &amp; Lab&#39;s'), 'Senior Design Project\u2014Structural & Lab\'s');
+  const raw = structuredClone(fixture('searchneu-fina3301.json')) as { course: unknown; sections: Array<Record<string, unknown>> };
+  for (const x of raw.sections) x.faculty = 'NA';
+  const offering = parseSearchNeuCourse(raw.course, raw.sections, '202730');
+  assert.ok(offering.sections.every((x) => x.instructor === null), 'SearchNEU writes NA when no one is assigned');
+
+  const full = (campus: string, open = 0) => sec('STRT 4501', [2, 5], '0950', '1130', { seatsOpen: open, campus });
+  const result = buildSchedules([{ candidate: cand('STRT 4501', ['A'], 50), sections: [full('Boston'), full('Boston'), full('New York, NY', 16)] }], SLOTS, PREFS);
+  assert.equal(result.courses[0].detail, 'All 2 sections are full. Open seats in New York, NY.');
+  const one = buildSchedules([{ candidate: cand('STRT 4501', ['A'], 50), sections: [full('Boston')] }], SLOTS, PREFS);
+  assert.equal(one.courses[0].detail, 'The one section is full.');
+});
+
 test('Schedule response: sample audit, fake live data, distinct options', async () => {
   const live = new Map<string, LiveSection[]>([
     ['STRT 4501', [sec('STRT 4501', [2, 5], '1335', '1515'), sec('STRT 4501', [1, 4], '0950', '1130')]],
@@ -348,6 +382,105 @@ test('Schedule response: sample audit, fake live data, distinct options', async 
   assert.ok(best.courses.every((c) => c.section.crn && c.section.meetings.length));
   assert.ok(res.candidates.some((c) => c.course === 'PHIL 1145' && c.source === 'NUPATH_SEARCH'));
   assert.ok(res.candidates.some((c) => c.outcome === 'NOT_OFFERED'));
+});
+
+/* ---------------------------------------------------------------- Banner prerequisites and restrictions */
+
+// Trimmed from Banner's live popups (Spring 2027, CRNs 40989, 32510 and 31252).
+const td = (cells: string[]) => `<tr>${cells.map((c) => `<td>${c}</td>`).join(' ')}</tr>`;
+const prereqHtml = (rows: string[][]) => `<section aria-labelledby="preReqs"> <h3>Catalog Prerequisites</h3> <table class="basePreqTable"> <thead> <tr> <th>And/Or</th> <th></th> <th>Test</th> <th>Score</th> <th>Subject</th> <th>Course Number</th> <th>Level</th> <th>Grade</th> <th></th> </tr> </thead> <tbody> ${rows.map(td).join(' ')} </tbody> </table> </section>`;
+const ARCH_1120_PREREQS = prereqHtml([['', '', '', '', 'Architecture', '1110', 'Undergraduate', 'D-', '']]);
+const FINA_4460_PREREQS = prereqHtml([
+  ['', '(', '', '', '', '', '', '', ''],
+  ['', '(', '', '', 'Finance &amp; Insurance', '3301', 'Undergraduate', 'D-', ''],
+  ['Or', '', '', '', 'Finance &amp; Insurance', '3303', 'Undergraduate', 'D-', ')'],
+  ['And', '(', '', '', 'Data Science', '2000', 'Undergraduate', 'D-', ''],
+  ['Or', '', '', '', 'Computer Science', '2000', 'Undergraduate', 'D-', ')'],
+  ['', '', '', '', '', '', '', '', ')'],
+  ['Or', '(', '', '', 'Finance &amp; Insurance', '4335', 'Undergraduate', 'D-', ''],
+  ['Or', '', '', '', 'Finance &amp; Insurance', '4380', 'Undergraduate', 'D-', ')'],
+]);
+const NO_PREREQS = '<section aria-labelledby="preReqs"> <h3>Catalog Prerequisites</h3> No prerequisite information available. </section>';
+const restrictionHtml = (groups: Array<[string, string[]]>) =>
+  `<section aria-labelledby="restrictions"> <div class="infoicon"><span class="status-bold">Not all restrictions are applicable.</span></div> <br/> ${groups
+    .map(([head, values]) => `<span class="status-bold">${head}</span><br/> ${values.map((v) => `<span class="detail-popup-indentation">${v}</span><br/>`).join(' ')} <br/>`)
+    .join(' ')}</section>`;
+const UG_ONLY = restrictionHtml([['Must be enrolled in one of the following Levels:', ['Undergraduate (UG)']]]);
+const BIOE_ONLY = restrictionHtml([
+  ['Must be enrolled in one of the following Levels:', ['Undergraduate (UG)']],
+  ['Must be enrolled in one of the following Majors:', ['Bioengineering (BION)', 'Bioengineering/Biochemistry (BEBC)']],
+]);
+const BUSINESS_OK = restrictionHtml([['Must be enrolled in one of the following Majors:', ['AI/Business Administration (AIBA)', 'Business Administration (BUAD)']]]);
+const SUBJECTS = parseBannerSubjects([
+  { code: 'ARCH', description: 'Architecture' },
+  { code: 'FINA', description: 'Finance &amp; Insurance' },
+  { code: 'DS', description: 'Data Science' },
+  { code: 'CS', description: 'Computer Science' },
+]);
+
+test('Banner popups: prerequisite tables become catalog wording; restrictions are read', () => {
+  assert.equal(parseBannerPrerequisites(ARCH_1120_PREREQS, SUBJECTS), 'ARCH 1110 with a minimum grade of D-');
+  assert.equal(
+    parseBannerPrerequisites(FINA_4460_PREREQS, SUBJECTS),
+    '((FINA 3301 with a minimum grade of D- or FINA 3303 with a minimum grade of D-) and (DS 2000 with a minimum grade of D- or CS 2000 with a minimum grade of D-)) or (FINA 4335 with a minimum grade of D- or FINA 4380 with a minimum grade of D-)',
+  );
+  assert.equal(parseBannerPrerequisites(NO_PREREQS, SUBJECTS), null);
+  assert.equal(parseBannerPrerequisites(prereqHtml([['', '', '', '', 'Underwater Basketry', '1000', 'Undergraduate', 'D-', '']]), SUBJECTS), 'Underwater Basketry 1000 course');
+  assert.deepEqual(parseBannerRestrictions(BIOE_ONLY).map((r) => [r.must, r.kind, r.values.length]), [[true, 'Levels', 1], [true, 'Majors', 2]]);
+
+  const audit = sampleAudit();
+  const records = auditPrereqRecords(audit);
+  const spring = parseTerm('Spring 2027')!.sortKey;
+  const programs = audit.header.majors;
+  const arch = judgeSection({ prerequisites: parseBannerPrerequisites(ARCH_1120_PREREQS, SUBJECTS), restrictions: [] }, records, spring, programs);
+  assert.equal(arch.prerequisites, 'NOT_SATISFIED');
+  assert.deepEqual(arch.missing, ['ARCH 1110']);
+  const fina = judgeSection({ prerequisites: parseBannerPrerequisites(FINA_4460_PREREQS, SUBJECTS), restrictions: [] }, records, spring, programs);
+  assert.equal(fina.prerequisites, 'SATISFIED_PENDING_IN_PROGRESS', 'FINA 4335 is in progress in Fall 2026');
+  assert.match(judgeSection({ prerequisites: null, restrictions: parseBannerRestrictions(BIOE_ONLY) }, records, spring, programs).restricted ?? '', /certain majors/);
+  assert.equal(judgeSection({ prerequisites: null, restrictions: parseBannerRestrictions(BUSINESS_OK) }, records, spring, programs).restricted, null);
+  assert.equal(judgeSection({ prerequisites: null, restrictions: parseBannerRestrictions(UG_ONLY) }, records, spring, programs).prerequisites, 'NONE');
+});
+
+test('Schedule response: courses Banner says the student cannot take are dropped and the options rebuilt', async () => {
+  const live = new Map<string, LiveSection[]>([['STRT 4501', [sec('STRT 4501', [2, 5], '1335', '1515')]]]);
+  const nupath = [
+    sec('ARCH 1120', [2, 5], '0800', '0940', { nupath: ['EI'], credits: 4 }),
+    sec('GAME 3800', [1, 4], '0800', '0940', { nupath: ['EI'] }),
+    sec('PHIL 1145', [1, 4], '1030', '1135', { nupath: ['ER'] }),
+    sec('PHIL 1145', [3], '1800', '2100', { nupath: ['ER'] }),
+  ];
+  const [arch, game, philA, philB] = nupath;
+  const asked: string[] = [];
+  const details = new Map<string, SectionDetails>([
+    [arch.crn, { prerequisites: 'ARCH 1110 with a minimum grade of D-', restrictions: [] }],
+    [game.crn, { prerequisites: null, restrictions: [] }],
+    [philA.crn, { prerequisites: null, restrictions: parseBannerRestrictions(BIOE_ONLY) }],
+    [philB.crn, { prerequisites: null, restrictions: parseBannerRestrictions(UG_ONLY) }],
+  ]);
+  const service: ClassOpeningsService = {
+    terms: async () => [],
+    lookup: async (term, courses) => ({ term, termLabel: 'Spring 2027', source: 'BANNER', checkedAt: '2026-12-07T18:00:00Z', problem: null, courses: courses.map((course) => ({ course, title: null, offered: live.has(course), sections: live.get(course) ?? [] })) }),
+    sectionsWithNupath: async (_t, code) => nupath.filter((s) => s.nupath.includes(code)),
+    addInstructors: async () => undefined,
+    sectionDetails: async (_t, crns) => {
+      asked.push(...crns);
+      return new Map(crns.filter((c) => details.has(c)).map((c) => [c, details.get(c)!]));
+    },
+  };
+  const { audit, context } = sampleCtx();
+  const res = await buildScheduleResponse({ term: '202730', prefs: readPrefs({ targetCredits: 16 }), include: [], exclude: [], fresh: false }, { audit, context, catalog, service });
+  const everyCourse = res.options.flatMap((o) => o.courses);
+  assert.ok(!everyCourse.some((c) => c.course === 'ARCH 1120'), 'needs ARCH 1110, which the student does not have');
+  const archView = res.candidates.find((c) => c.course === 'ARCH 1120')!;
+  assert.equal(archView.outcome, 'NOT_ELIGIBLE');
+  assert.match(archView.detail, /Needs ARCH 1110 first/);
+  assert.ok(!everyCourse.some((c) => c.section.crn === philA.crn), 'a section limited to other majors is not used');
+  const phil = everyCourse.find((c) => c.course === 'PHIL 1145');
+  assert.ok(phil && phil.section.crn === philB.crn, 'the open section of the same course is used instead');
+  const gameView = everyCourse.find((c) => c.course === 'GAME 3800');
+  assert.ok(gameView && !gameView.checkPrerequisites, 'Banner lists no prerequisites, so no "check prerequisites" note');
+  assert.ok(new Set(asked).size === asked.length, 'each section is asked about once');
 });
 
 /* ---------------------------------------------------------------- Husky Plan and time helpers */

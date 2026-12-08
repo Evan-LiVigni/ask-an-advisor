@@ -353,7 +353,7 @@ const BASE_POLICIES: PolicyEntry[] = [
   {
     id: 'declaring-changing-majors',
     title: 'Declaring and changing majors',
-    keywords: ['declare major', 'change major', 'switch major', 'changing majors', 'undeclared', 'transition term'],
+    keywords: ['declare major', 'change major', 'change of major', 'switch major', 'changing majors', 'undeclared', 'transition term', 'what-if audit'],
     summary: 'Declare a major by the end of sophomore year; changing majors requires meeting the receiving major\'s entry or transition criteria.',
     rules: [
       'Students must declare a major no later than the end of the sophomore year.',
@@ -363,6 +363,7 @@ const BASE_POLICIES: PolicyEntry[] = [
     ],
     citation: { source: UG_CATALOG, section: 'Degrees, Majors, and Minors — Declaring and Changing Majors', url: CATALOG_URLS.degreesMajorsMinors },
     basis: 'CATALOG',
+    escalations: ['CHANGE_OF_MAJOR'],
   },
   {
     id: 'nupath-overview',

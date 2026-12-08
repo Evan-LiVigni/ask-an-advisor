@@ -43,8 +43,12 @@ export function citationLabels(audit: ParsedDegreeAudit | null): Map<string, str
   return map;
 }
 
+/** [§R09.3], and the bare [R09.3] the model sometimes writes instead (never a markdown link's text). */
+export const AUDIT_CITE_RE = /\[§\s*([A-Za-z0-9.]+)\]|\[(R\d{2}(?:\.\d+)*)\](?!\()/g;
+
 export function linkCitations(markdown: string, labels: Map<string, string>): string {
-  return markdown.replace(/\[§\s*([A-Za-z0-9.]+)\]/g, (match, id: string) => {
+  return markdown.replace(AUDIT_CITE_RE, (match, marked: string | undefined, bare: string | undefined) => {
+    const id = marked ?? bare ?? '';
     const label = labels.get(id);
     return label ? `[§ ${label.replace(/[[\]\\]/g, '')}](${CITE_PREFIX}${id})` : match;
   });

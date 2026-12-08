@@ -176,7 +176,7 @@ export function ChatPanel({ audit, messages, setMessages, suggestions, onCite, o
         </div>
       )}
 
-      <form onSubmit={onSubmit} className="shrink-0 border-t border-line px-5 pb-3 pt-3 sm:px-8">
+      <form onSubmit={onSubmit} className="relative shrink-0 border-t border-line px-5 pb-3 pt-3 sm:px-8">
         <div className="mx-auto flex max-w-2xl items-end gap-2">
           <label htmlFor={inputId} className="sr-only">
             Ask a question about your degree

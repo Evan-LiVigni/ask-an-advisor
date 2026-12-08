@@ -281,6 +281,25 @@ test('audit impact: duplicates, open requirements, open NUpath, and transfer roo
   }
 });
 
+test('AP Calculus BC: one result, no repeated combinations, and only MATH 1341 is a duplicate', async () => {
+  const box = sandbox();
+  try {
+    const bc = await check({ school: 'AP', courses: [{ course: 'Calculus BC', score: 5 }] }, liveOptions(), sampleAudit());
+    const r = bc.results[0];
+    assert.equal(r.verdict, 'LIKELY_TRANSFERS');
+    assert.deepEqual(r.equivalent?.neu.map((n) => n.course), ['MATH 1341', 'MATH 1342']);
+    assert.equal(r.equivalent?.effective, 'no dates listed');
+    assert.equal(r.alternatives.length, 0, 'combinations that earn the same two courses add nothing');
+    assert.ok(!r.reasons.some((x) => /Taken together/.test(x)), r.reasons.join(' | '));
+    const note = r.impact!.notes[0];
+    assert.match(note, /already have MATH 1341/);
+    assert.match(note, /MATH 1342 would be new credit/);
+    assert.doesNotMatch(note, /second equivalent/);
+  } finally {
+    box.cleanup();
+  }
+});
+
 // ---------- saved copies and the live site ----------
 test('lookup: saves what it reads, answers offline from the saved copy, and refreshes stale copies', async () => {
   const box = sandbox();

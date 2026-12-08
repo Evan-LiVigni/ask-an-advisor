@@ -17,7 +17,9 @@ No account is needed for either. Banner wants a session that has picked a term:
 2. `POST /classSearch/resetDataForm` clears the session's last search.
 3. `GET /searchResults/searchResults?txt_term=202730&txt_subjectcoursecombo=FINA3301,ECON1116&pageMaxSize=500…` returns every section of those courses in one call. `txt_attribute=NCER&txt_campus=BOS&chk_open_only=true` finds open sections by NUpath attribute.
 
-Only course codes, term codes and attribute codes leave the server. Nothing about the student does.
+For a course the catalog data can't check (mostly ones found by NUpath search), the schedule builder also asks Banner for the chosen section's prerequisites (`POST /searchResults/getSectionPrerequisites`) and registration restrictions (`POST /searchResults/getRestrictions`), with `/classSearch/get_subject` to turn subject names into codes. A course whose prerequisites the student hasn't met, or a NUpath-search section limited to other majors, is dropped and the options are rebuilt ("Can't register yet" in the course list). Other programs' capstones (CE) are never suggested, and CE and WI are only filled from the audit's own courses, since NUpath requires both in the major.
+
+Only course codes, CRNs, term codes and attribute codes leave the server. Nothing about the student does; prerequisites are compared on the server.
 
 ## Files
 
@@ -25,6 +27,8 @@ Only course codes, term codes and attribute codes leave the server. Nothing abou
 | --- | --- |
 | `banner/client.ts` | Banner sessions (two per term at most), one request at a time per session, retries a session that lost its term |
 | `banner/parse.ts` | Banner JSON → `LiveSection`; NUpath and campus codes |
+| `banner/section-details.ts` | Banner's prerequisite and restriction popups → catalog-style prerequisite text and restriction lists |
+| `eligibility.ts` | Judges a section against the student's courses and Husky Plan: prerequisites met, and not limited to other majors |
 | `searchneu.ts` | SearchNEU client and parser (Sunday = 0 day numbers) |
 | `service.ts` | Banner first, SearchNEU backup, 3-minute cache, instructor names, `bannerTermCode`, `defaultTerm` |
 | `candidates.ts` | Courses worth scheduling: the audit's open requirements expanded against the catalog (`degree-audit/catalog-comparison.ts`), minus anything taken, in progress or already in the Husky Plan; NUpath gaps filled from Banner's attribute search |

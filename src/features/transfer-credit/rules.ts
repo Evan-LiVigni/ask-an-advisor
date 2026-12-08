@@ -151,7 +151,7 @@ export function viewRow(row: EquivalencyRow, course: string): EquivalentView {
     neu: row.neu.map((n) => ({ course: n.code ?? n.title, title: n.code ? n.title : null, elective: n.elective })),
     nupath: row.nupath,
     nupath_as_printed: row.nupathLabels,
-    effective: row.effective.raw === '.' ? 'not printed' : row.effective.raw,
+    effective: row.effective.raw === '.' ? 'no dates listed' : row.effective.raw,
     current: row.effective.current,
     together_with: row.transferMode === 'ALL' ? row.transferCourses.filter((c) => compactCode(c) !== mine) : [],
   };
@@ -233,9 +233,16 @@ export function evaluateCourse(input: EvaluateInput): CourseVerdict {
   const unmetCombos = covering.filter((r) => !fits(r));
   // Prefer combinations the student completes (they usually earn the specific course), then current rows.
   applicable.sort((a, b) => b.transferCourses.length - a.transferCourses.length || Number(b.effective.current) - Number(a.effective.current));
-  const alternatives = unmetCombos.map((r) => {
+  // The database often repeats one combination in a different order; show each once. A combination
+  // that earns the same courses as this course alone adds nothing, so it's dropped once a row applies.
+  const seenCombos = new Set<string>();
+  const soloResult = applicable.length ? neuKey(applicable[0].neu) : null;
+  const alternatives = unmetCombos.flatMap((r) => {
+    const key = `${[...r.transferCourses].map(compactCode).sort().join('+')}=>${neuKey(r.neu)}`;
+    if (seenCombos.has(key) || neuKey(r.neu) === soloResult) return [];
+    seenCombos.add(key);
     const view = viewRow(r, claim.course);
-    return { ...view, note: `Taken together with ${view.together_with.join(' and ')}, these transfer as ${r.neu.map((n) => n.code ?? n.raw).join(' and ')}.` };
+    return [{ ...view, note: `Taken together with ${view.together_with.join(' and ')}, these transfer as ${r.neu.map((n) => n.code ?? n.raw).join(' and ')}.` }];
   });
 
   if (!applicable.length) {
