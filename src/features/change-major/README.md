@@ -2,9 +2,13 @@
 
 **Status:** built
 
-Compares the student's current degree audit with a **what-if audit** for the program they're considering, and answers three questions: which courses still count, what they'd have left, and whether the switch takes longer.
+Compares the student's current degree audit with a **what-if audit** for the program they're considering, and answers three questions: which courses still count, what they'd have left, and whether the switch takes longer. Without a what-if audit, the student can **type the major's name** and get an estimate built from that major's requirements in Northeastern's online catalog.
 
 ## How a student uses it
+
+**Quick estimate:** type a major in **Type the major you're considering**, pick it from the list (every bachelor's program in the catalog's A–Z index), and the tab shows the same comparison, marked as an estimate from the catalog.
+
+**Exact answer:**
 
 1. In Student Hub, open **My Degree Audit**, choose **Select a Different Program**, pick the college, major, degree and catalog year, and click **Run Different Program**. This doesn't change their declared program (Registrar's degree audit guide).
 2. Save the what-if audit as PDF or HTML and upload it in the **Change of major** tool. With the sample audit open, **Try the sample what-if (Economics, BS)** loads a synthetic one.
@@ -21,9 +25,16 @@ Compares the student's current degree audit with a **what-if audit** for the pro
 | `components/major-api.ts`, `types.ts` | Browser calls to `/api/major` and the shared response type. |
 | `sample-what-if.ts` | Synthetic Economics, BS what-if audit for the sample student. Its requirements are illustrative, not the real catalog. |
 | `what-if-steps.ts` | The myPAWS steps and the catalog policy link, shared by the tab and the tool. |
-| `src/app/api/major/route.ts` | `GET` the comparison, `POST` a what-if audit (file, text, or `sample=1`), `DELETE` it. |
+| `src/app/api/major/route.ts` | `GET` the comparison, `POST` a what-if audit (file, text, or `sample=1`) or `{ program }` for a catalog estimate, `DELETE` it. |
+| `src/app/api/major/programs/route.ts` | `GET ?q=econ`: majors from the catalog's A–Z index whose names match. |
+| `catalog/requirements.ts` | Reads a catalog program page's requirements tab (CourseLeaf course lists) into groups: required courses with their "or" alternatives, and "pick N courses / N SH" lists with codes, ranges and "any PSYC course". Skips universitywide, NUpath, GPA, general-elective and concentration lists; keeps the plain major among program options. |
+| `catalog/programs.ts` | Parses the A–Z index into bachelor's programs and searches it by name (with short names like "cs", "econ"). |
+| `catalog/estimate.ts` | Sorts the student's own courses into those requirements (required courses first, each course used once, the rest general electives) and returns a what-if audit marked `catalogEstimate`, so `comparePrograms` and the tab treat it like an uploaded one and label it an estimate. |
+| `catalog/service.ts` | Fetches and caches (12 hours) the index and program pages from catalog.northeastern.edu. Only paths from the index are fetched. |
 
 ## How the estimate works
+
+A catalog estimate matches courses by number only. Rules the catalog states in words (level limits, minimum grades, "choose from one group") aren't applied and no concentration is picked, so the tab and the chat say it's an estimate and point to the what-if audit for the exact answer.
 
 For each program: `estimated SH to finish = max(SH left on the total, SH the open program requirements need)`, counting 4 SH per course a requirement still needs and OR'd alternatives once. The difference between the two programs is the extra SH. It assumes in-progress courses finish and that open NUpath requirements are covered by courses taken anyway. DARS decides where courses really land; the new major's advisor confirms the plan.
 

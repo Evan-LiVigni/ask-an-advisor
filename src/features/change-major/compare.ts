@@ -20,6 +20,7 @@ import { describePattern } from '@/shared/academic/patterns';
 import { collectOpenItems, type OpenItem } from '@/features/degree-audit/tools/records';
 import { CREDIT_RULES } from '@/shared/policy/nu-curriculum';
 import { prettyTitle } from '@/shared/format';
+import { catalogSourceOf } from '@/features/change-major/catalog/estimate';
 
 /* ------------------------------------------------------------------------------------------------
  * Result shapes
@@ -51,6 +52,8 @@ export interface ProgramSide {
   estimatedShToFinish: number;
   /** NUpath codes still open on this audit. */
   openNupath: string[];
+  /** Set when this side was estimated from the online catalog instead of read from a what-if audit. */
+  fromCatalog: { url: string; edition: string | null } | null;
 }
 
 export type CourseFate = 'STILL_COUNTS' | 'BECOMES_ELECTIVE' | 'NOT_APPLIED';
@@ -204,6 +207,10 @@ function side(audit: ParsedDegreeAudit): ProgramSide {
     openRequirementSh: openSh,
     estimatedShToFinish: round2(Math.max(remaining, openSh)),
     openNupath: audit.nupath.filter((n) => n.status === 'REMAINING').map((n) => n.code),
+    fromCatalog: (() => {
+      const src = catalogSourceOf(audit);
+      return src ? { url: src.url, edition: src.edition } : null;
+    })(),
   };
 }
 
@@ -274,7 +281,13 @@ export function comparePrograms(current: ParsedDegreeAudit, whatIf: ParsedDegree
 
   const denominator = Math.max(currentCounting.length, whatIfCounting.length, 1);
   const recordMatch = { matched, current: currentCounting.length, whatIf: whatIfCounting.length, ratio: round2(matched / denominator) };
-  if (recordMatch.ratio < 0.9) {
+  const fromCatalog = catalogSourceOf(whatIf);
+  if (fromCatalog) {
+    warnings.push(
+      `Estimated from Northeastern's ${fromCatalog.edition ? `${fromCatalog.edition} ` : ''}online catalog, not from a what-if audit: your courses are matched to ${whatIfSide.program}'s listed requirements by course number. ` +
+        'Rules the catalog states in words (level limits, minimum grades, "choose from one group") are not applied, and no concentration is picked. A what-if audit from Student Hub gives the exact answer.',
+    );
+  } else if (recordMatch.ratio < 0.9) {
     warnings.push(
       `Only ${matched} of ${denominator} course attempts appear on both audits. A what-if audit should list the same courses as your current audit; run both from your own Student Hub on the same day.`,
     );
@@ -283,7 +296,7 @@ export function comparePrograms(current: ParsedDegreeAudit, whatIf: ParsedDegree
   for (const [label, s] of [['current', currentSide], ['what-if', whatIfSide]] as const) {
     if (s.confidence !== 'HIGH') warnings.push(`The ${label} audit was read with ${s.confidence.toLowerCase()} confidence; check its figures against the PDF.`);
   }
-  if (current.header.catalogYear && whatIf.header.catalogYear && current.header.catalogYear !== whatIf.header.catalogYear) {
+  if (!fromCatalog && current.header.catalogYear && whatIf.header.catalogYear && current.header.catalogYear !== whatIf.header.catalogYear) {
     warnings.push(`The what-if audit uses catalog year ${whatIf.header.catalogYear}; your current audit uses ${current.header.catalogYear}. Ask the new major's advisor which year you'd follow.`);
   }
 
@@ -341,6 +354,7 @@ export function comparisonToolView(c: ProgramComparison, limit = 14): Record<str
   const list = <T,>(items: T[], fn: (x: T) => unknown) => ({ total: items.length, items: items.slice(0, limit).map(fn), ...(items.length > limit ? { more: items.length - limit } : {}) });
   const sideView = (s: ProgramSide) => ({
     program: s.program,
+    ...(s.fromCatalog ? { source: `Estimated from the online catalog (${s.fromCatalog.url}), not a what-if audit` } : {}),
     program_code: s.programCode,
     college: s.college,
     catalog_year: s.catalogYear,

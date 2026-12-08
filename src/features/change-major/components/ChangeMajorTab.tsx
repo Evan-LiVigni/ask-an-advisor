@@ -2,7 +2,8 @@
 
 /**
  * The Change of major tab (item 4). Top to bottom:
- *  1. Upload a what-if audit (myPAWS "Select a Different Program"), or load the sample one when the
+ *  1. Type a major's name for a quick estimate from the online catalog, or upload a what-if audit
+ *     (myPAWS "Select a Different Program") for the exact answer, or load the sample one when the
  *     sample audit is open.
  *  2. The comparison: how much longer the switch takes, credits side by side, which courses still
  *     count, which drop to general electives, what the new program still needs, and which current
@@ -17,7 +18,7 @@ import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } 
 import { ChatPanel, type ChatUiMessage } from '@/features/chat/components/ChatPanel';
 import type { ParsedDegreeAudit } from '@/shared/types/audit';
 import type { CourseMove, MajorPayload, OpenRequirement, ProgramComparison } from '@/features/change-major/types';
-import { fetchComparison, removeWhatIf, uploadWhatIf } from '@/features/change-major/components/major-api';
+import { estimateFromCatalog, fetchComparison, removeWhatIf, searchCatalogPrograms, uploadWhatIf, type CatalogProgramOption } from '@/features/change-major/components/major-api';
 import { CHANGE_OF_MAJOR_POLICY_URL, WHAT_IF_STEPS } from '@/features/change-major/what-if-steps';
 
 interface Props {
@@ -96,10 +97,13 @@ export function ChangeMajorTab({ audit, onCite, onAuditExpired }: Props) {
         <p className="rounded-lg border border-line p-4 text-sm text-muted">Add your current degree audit first. The what-if audit is compared with it.</p>
       ) : (
         <>
+          {!comparison && <MajorSearch busy={busy} onPick={(p) => void run(() => estimateFromCatalog(p.path))} />}
+
           {!comparison && (
             <section aria-label="Upload a what-if audit" className="space-y-4 rounded-lg border border-line p-4">
               <div>
-                <h3 className="text-sm font-semibold text-ink">1. Run a what-if audit in myPAWS</h3>
+                <p className="text-xs font-semibold uppercase tracking-wide text-muted">Exact answer</p>
+                <h3 className="mt-1 text-sm font-semibold text-ink">1. Run a what-if audit in myPAWS</h3>
                 <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm text-text">
                   {WHAT_IF_STEPS.map((s) => (
                     <li key={s}>{s}</li>
@@ -145,13 +149,87 @@ export function ChangeMajorTab({ audit, onCite, onAuditExpired }: Props) {
           <section aria-label="Ask the advisor about changing majors" className="flex h-[34rem] flex-col overflow-hidden rounded-lg border border-line">
             <div className="shrink-0 border-b border-line px-4 py-2.5">
               <h3 className="text-sm font-semibold text-ink">Ask about this switch</h3>
-              <p className="text-xs text-muted">{comparison ? 'Answers use the comparison above and cite your current audit.' : 'Upload a what-if audit for answers about a specific program.'}</p>
+              <p className="text-xs text-muted">{comparison ? 'Answers use the comparison above and cite your current audit.' : 'Pick a major or upload a what-if audit for answers about a specific program.'}</p>
             </div>
             <ChatPanel audit={audit} messages={messages} setMessages={setMessages} suggestions={suggestions} onCite={onCite} onAuditExpired={onAuditExpired} inputId="ask-major" />
           </section>
         </>
       )}
     </div>
+  );
+}
+
+// ---------- type a major ----------
+
+function MajorSearch({ busy, onPick }: { busy: boolean; onPick: (p: CatalogProgramOption) => void }) {
+  const [q, setQ] = useState('');
+  const [options, setOptions] = useState<CatalogProgramOption[]>([]);
+  const [searching, setSearching] = useState(false);
+  const [problem, setProblem] = useState<string | null>(null);
+
+  useEffect(() => {
+    const term = q.trim();
+    if (term.length < 2) {
+      setOptions([]);
+      setProblem(null);
+      return;
+    }
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => {
+      setSearching(true);
+      searchCatalogPrograms(term, ctrl.signal)
+        .then((list) => {
+          setOptions(list);
+          setProblem(list.length ? null : 'No major in the catalog matches that name.');
+        })
+        .catch((e: unknown) => {
+          if (!ctrl.signal.aborted) setProblem(e instanceof Error ? e.message : "The catalog couldn't be searched.");
+        })
+        .finally(() => !ctrl.signal.aborted && setSearching(false));
+    }, 250);
+    return () => {
+      ctrl.abort();
+      clearTimeout(timer);
+    };
+  }, [q]);
+
+  return (
+    <section aria-label="Type a major" className="space-y-3 rounded-lg border border-line p-4">
+      <div>
+        <p className="text-xs font-semibold uppercase tracking-wide text-muted">Quick estimate</p>
+        <h3 className="mt-1 text-sm font-semibold text-ink">Type the major you&apos;re considering</h3>
+        <p className="mt-1 text-xs text-muted">
+          Matches your courses to that major&apos;s requirements in Northeastern&apos;s online catalog. Good for a first look; a what-if audit (below) is exact.
+        </p>
+      </div>
+      <input
+        type="search"
+        value={q}
+        onChange={(e) => setQ(e.target.value)}
+        placeholder="For example: Economics, Data Science, Psychology"
+        aria-label="Major name"
+        className="w-full rounded-md border border-line bg-panel px-3 py-2 text-sm text-ink placeholder:text-muted focus:border-red focus:outline-none"
+      />
+      {searching && <p className="text-xs text-muted">Searching the catalog…</p>}
+      {problem && !searching && <p className="text-xs text-muted">{problem}</p>}
+      {options.length > 0 && (
+        <ul className="divide-y divide-line rounded-md border border-line">
+          {options.map((p) => (
+            <li key={p.path}>
+              <button
+                type="button"
+                disabled={busy}
+                onClick={() => onPick(p)}
+                className="flex w-full items-center justify-between gap-3 px-3 py-2 text-left text-sm text-ink hover:bg-chip disabled:opacity-50"
+              >
+                <span>{p.name}</span>
+                <span className="shrink-0 text-xs text-muted">{busy ? 'Comparing…' : 'Compare'}</span>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
   );
 }
 
@@ -238,14 +316,14 @@ function ComparisonView({ c, fileName, saved, busy, onCite, onRemove }: { c: Pro
         </details>
       )}
 
-      <Requirements title={`Still needed for ${c.whatIf.program}`} items={c.newProgramOpen} empty="The what-if audit shows nothing open in the program's own requirements." />
+      <Requirements title={`Still needed for ${c.whatIf.program}`} items={c.newProgramOpen} empty="Nothing open in the program's own requirements." />
       <Requirements title="You'd leave behind" items={c.leftBehind} empty="Nothing: every requirement open today is also in the new program." onCite={onCite} />
 
       <aside className="rounded-lg border-l-4 border-red bg-chip p-4 text-sm leading-relaxed text-text">
         <p className="font-semibold text-ink">A change of major needs approval</p>
         <p className="mt-1">
           Talk with an advisor in the major you&apos;d move into. They confirm its change-of-major criteria or set up a transition term, and some majors have deadlines, a GPA minimum,
-          or an audition. This comparison is an estimate from your audits, not a decision.{' '}
+          or an audition. This comparison is an estimate from {c.whatIf.fromCatalog ? 'your audit and the online catalog' : 'your audits'}, not a decision.{' '}
           <a href={CHANGE_OF_MAJOR_POLICY_URL} target="_blank" rel="noreferrer" className="text-red-ink underline">
             Catalog policy
           </a>
@@ -253,7 +331,16 @@ function ComparisonView({ c, fileName, saved, busy, onCite, onRemove }: { c: Pro
       </aside>
 
       <div className="flex flex-wrap items-center gap-3 text-xs text-muted">
-        {fileName && <span>What-if audit: {fileName}</span>}
+        {c.whatIf.fromCatalog ? (
+          <span>
+            Estimated from the {c.whatIf.fromCatalog.edition ? `${c.whatIf.fromCatalog.edition} ` : ''}
+            <a href={c.whatIf.fromCatalog.url} target="_blank" rel="noreferrer" className="text-red-ink underline">
+              catalog page
+            </a>
+          </span>
+        ) : (
+          fileName && <span>What-if audit: {fileName}</span>
+        )}
         <span>{saved ? 'Saved in your account' : 'Kept until the app restarts'}</span>
         <button type="button" disabled={busy} onClick={onRemove} className="rounded-md border border-line px-3 py-1.5 text-sm text-ink hover:border-red disabled:opacity-50">
           Compare a different program

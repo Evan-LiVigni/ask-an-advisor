@@ -2,7 +2,9 @@
  * Change of major (item 4): the what-if audit and its comparison with the current audit.
  *
  * GET    → the comparison for the what-if audit already uploaded this visit, if any.
- * POST   → upload a what-if audit (multipart: file | text | sample=1, or JSON { text | sample }).
+ * POST   → upload a what-if audit (multipart: file | text | sample=1, or JSON { text | sample }),
+ *          or JSON { program } to estimate one from the online catalog for a major picked by name
+ *          (see /api/major/programs and src/features/change-major/catalog/).
  * DELETE → forget the what-if audit.
  *
  * The what-if audit is parsed with the degree-audit parser and kept with the current audit (see
@@ -18,6 +20,7 @@ import { comparePrograms, MIN_RECORD_MATCH } from '@/features/change-major/compa
 import type { MajorPayload } from '@/features/change-major/types';
 import { SAMPLE_WHAT_IF_TEXT } from '@/features/change-major/sample-what-if';
 import { clearWhatIf, getWhatIf, setWhatIf, type WhatIfOwner } from '@/features/change-major/what-if-store';
+import { catalogWhatIf } from '@/features/change-major/catalog/service';
 import type { AccountSession } from '@/features/auth/account-session';
 import type { ParsedDegreeAudit } from '@/shared/types/audit';
 import { getServerConfig } from '@/shared/server/config';
@@ -77,7 +80,14 @@ export async function POST(request: NextRequest) {
       if (!bytes && typeof text === 'string' && text.trim()) bytes = new TextEncoder().encode(text);
       isSample = form.get('sample') === '1';
     } else {
-      const body = (await request.json()) as { text?: unknown; sample?: unknown };
+      const body = (await request.json()) as { text?: unknown; sample?: unknown; program?: unknown };
+      if (typeof body.program === 'string' && body.program.trim()) {
+        const result = await catalogWhatIf(session.audit, body.program.trim().slice(0, 200));
+        if (!result.ok) return jsonError(result.error, result.status);
+        setWhatIf(session.audit, { audit: result.whatIf, fileName: `Catalog: ${result.program.name}`, attachedAt: Date.now() }, ownerOf(state));
+        const res = NextResponse.json(payload(session.audit, ownerOf(state)));
+        return withSessionCookie(res, session.sessionId, config.sessionTtlMinutes * 60);
+      }
       if (typeof body.text === 'string' && body.text.trim()) bytes = new TextEncoder().encode(body.text);
       isSample = body.sample === true;
     }

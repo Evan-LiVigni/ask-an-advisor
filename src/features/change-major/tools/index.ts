@@ -4,6 +4,7 @@ import { prettyTitle } from '@/shared/format';
 import type { AdvisorTool } from '@/shared/tools/types';
 import { comparePrograms, comparisonToolView, MIN_RECORD_MATCH } from '@/features/change-major/compare';
 import { getWhatIf } from '@/features/change-major/what-if-store';
+import { catalogSourceOf } from '@/features/change-major/catalog/estimate';
 import { WHAT_IF_STEPS } from '@/features/change-major/what-if-steps';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -52,7 +53,8 @@ export const changeMajorTools: AdvisorTool[] = [
     definition: {
       name: 'compare_programs',
       description:
-        "Compares the student's current degree audit with the what-if audit they uploaded in the Change of major tool (myPAWS \"Select a Different Program\"). " +
+        "Compares the student's current degree audit with the what-if audit they loaded in the Change of major tool: an uploaded myPAWS what-if audit (\"Select a Different Program\"), " +
+        "or an estimate built from the online catalog after they typed a major's name there. " +
         'Returns which completed and in-progress courses still count toward the new program, which would drop to general electives, what the new program still needs ' +
         '(with course options), which current requirements the student would leave behind, and an estimate of extra semester hours and semesters. ' +
         'Call it for any question about changing or switching majors, a what-if audit, or how courses would transfer between programs. ' +
@@ -71,7 +73,8 @@ export const changeMajorTools: AdvisorTool[] = [
       const entry = ctx.audit ? getWhatIf(ctx.audit) : null;
       if (!entry) return null;
       const program = entry.audit.header.degree ?? entry.audit.header.majors[0] ?? 'another program';
-      return `The student has a what-if audit loaded for ${prettyTitle(program)}. For any question about switching to it, use compare_programs: start from its in_one_line and quote its numbers as given; don't ask them to upload one.`;
+      const kind = catalogSourceOf(entry.audit) ? 'a catalog estimate (not a what-if audit)' : 'a what-if audit';
+      return `The student has ${kind} loaded for ${prettyTitle(program)}. For any question about switching to it, use compare_programs: start from its in_one_line and quote its numbers as given; don't ask them to upload one.`;
     },
     run(_input, ctx) {
       if (!ctx.audit) {
@@ -85,7 +88,7 @@ export const changeMajorTools: AdvisorTool[] = [
           result: {
             what_if_loaded: false,
             message:
-              'No what-if audit is loaded, so programs cannot be compared yet. Tell the student how to run one and to upload it in the Change of major tool (left side of the page). Do not guess the other program\'s requirements.',
+              'No what-if audit is loaded, so programs cannot be compared yet. Tell the student they can type the major\'s name in the Change of major tool (left side of the page) for a quick estimate from the online catalog, or run a what-if audit and upload it there for the exact answer. Do not guess the other program\'s requirements.',
             how_to_get_a_what_if_audit: WHAT_IF_STEPS,
           },
           summary: 'No what-if audit uploaded yet',
