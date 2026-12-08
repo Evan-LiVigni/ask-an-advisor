@@ -10,6 +10,10 @@ A degree-audit-aware advising assistant for Northeastern University undergraduat
 
 Requires Node.js 22.13 or later (saved chats use the SQLite built into Node) and [Ollama](https://ollama.com). No API key or account is needed: the advisor runs on a model on your own computer.
 
+**Easiest way:** double-click **`start-app.command`** (Mac) or **`start-app.cmd`** (Windows) in the project folder. It checks Node.js, gets the latest code, installs packages, creates `.env.local`, starts Ollama and offers to download the model, then starts the app and opens http://localhost:3000. Leave its window open while you use the app; press Ctrl+C there to stop. On a Mac, if macOS says the file can't be opened, right-click it and choose **Open** once. The file also works on its own: put it in an empty folder and it downloads the project next to it.
+
+By hand:
+
 ```bash
 ollama pull qwen3:8b            # one-time download, about 5 GB (keep the Ollama app running)
 cd ask-an-advisor
