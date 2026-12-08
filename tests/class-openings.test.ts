@@ -3,6 +3,8 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { catalog, sampleAudit, sampleCtx } from './helpers';
+import { SAMPLE_AUDIT_TEXT } from '../src/features/degree-audit/sample-audit';
+import { parseAuditText } from '../src/features/degree-audit/parser';
 import { decodeEntities, parseBannerSection, parseBannerTerms } from '../src/features/class-openings/banner/parse';
 import { parseBannerPrerequisites, parseBannerRestrictions, parseBannerSubjects, type SectionDetails } from '../src/features/class-openings/banner/section-details';
 import { judgeSection } from '../src/features/class-openings/eligibility';
@@ -345,6 +347,26 @@ test('Live NUpath search skips other majors\' capstones and never fills CE or WI
   assert.ok(!game!.countsToward.some((r) => ids.has(r.id)), 'WI from another program does not count');
 });
 
+test('Live NUpath search only fills requirements the audit lists by attribute', () => {
+  // WD names its courses (ENGW 3304 or ENGW 3315), so a JRNL course carrying WD must not be added for it.
+  const text = SAMPLE_AUDIT_TEXT.replace(
+    '  IP 10) ADVANCED WRITING IN THE DISCIPLINES (WD)\n           FL26 ENGW3304   4.00 IP   ADV WRITING BUS ADMIN PROFESSIONS',
+    '   - 10) ADVANCED WRITING IN THE DISCIPLINES (WD)\n           NEEDS:  1 COURSE\n           SELECT FROM: ENGW3304 ENGW3315',
+  );
+  assert.notEqual(text, SAMPLE_AUDIT_TEXT);
+  const audit = parseAuditText(text, { isSample: true });
+  const pool = buildCandidates(audit, catalog, { termLabel: 'Spring 2027' });
+  const wd = pool.slots.find((x) => x.nupath === 'WD')!;
+  const ei = pool.slots.find((x) => x.nupath === 'EI')!;
+  assert.equal(wd.byAttribute, false);
+  assert.equal(ei.byAttribute, true);
+  assert.ok(!pool.nupathGaps.some((g) => g.id === wd.id));
+  const added = addNupathCandidates(pool, [sec('JRNL 2301', [1, 4], '1335', '1515', { nupath: ['WD', 'EI'] })], audit, catalog, 'Spring 2027');
+  const jrnl = added.find((c) => c.course === 'JRNL 2301');
+  assert.ok(jrnl, 'still useful for EI');
+  assert.ok(!jrnl!.countsToward.some((r) => r.id === wd.id), 'but not for a WD list that names its courses');
+});
+
 test('Section text: HTML entities, placeholder instructors, and why a course is full', () => {
   assert.equal(decodeEntities('Senior Design Project&mdash;Structural &amp; Lab&#39;s'), 'Senior Design Project\u2014Structural & Lab\'s');
   const raw = structuredClone(fixture('searchneu-fina3301.json')) as { course: unknown; sections: Array<Record<string, unknown>> };
@@ -425,13 +447,13 @@ test('Banner popups: prerequisite tables become catalog wording; restrictions ar
     '((FINA 3301 with a minimum grade of D- or FINA 3303 with a minimum grade of D-) and (DS 2000 with a minimum grade of D- or CS 2000 with a minimum grade of D-)) or (FINA 4335 with a minimum grade of D- or FINA 4380 with a minimum grade of D-)',
   );
   assert.equal(parseBannerPrerequisites(NO_PREREQS, SUBJECTS), null);
-  assert.equal(parseBannerPrerequisites(prereqHtml([['', '', '', '', 'Underwater Basketry', '1000', 'Undergraduate', 'D-', '']]), SUBJECTS), 'Underwater Basketry 1000 course');
+  assert.equal(parseBannerPrerequisites(prereqHtml([['', '', '', '', 'Underwater Basketry', '1000', 'Undergraduate', 'D-', '']]), SUBJECTS), 'a course in underwater basketry');
   assert.deepEqual(parseBannerRestrictions(BIOE_ONLY).map((r) => [r.must, r.kind, r.values.length]), [[true, 'Levels', 1], [true, 'Majors', 2]]);
 
   const audit = sampleAudit();
   const records = auditPrereqRecords(audit);
   const spring = parseTerm('Spring 2027')!.sortKey;
-  const programs = audit.header.majors;
+  const programs = { programs: audit.header.majors, college: audit.header.college, standing: 'JUNIOR' as const };
   const arch = judgeSection({ prerequisites: parseBannerPrerequisites(ARCH_1120_PREREQS, SUBJECTS), restrictions: [] }, records, spring, programs);
   assert.equal(arch.prerequisites, 'NOT_SATISFIED');
   assert.deepEqual(arch.missing, ['ARCH 1110']);
@@ -440,6 +462,46 @@ test('Banner popups: prerequisite tables become catalog wording; restrictions ar
   assert.match(judgeSection({ prerequisites: null, restrictions: parseBannerRestrictions(BIOE_ONLY) }, records, spring, programs).restricted ?? '', /certain majors/);
   assert.equal(judgeSection({ prerequisites: null, restrictions: parseBannerRestrictions(BUSINESS_OK) }, records, spring, programs).restricted, null);
   assert.equal(judgeSection({ prerequisites: null, restrictions: parseBannerRestrictions(UG_ONLY) }, records, spring, programs).prerequisites, 'NONE');
+
+  // ORGB 3201 (CRN 30323): a co-op first AND first-year writing. "Academic Writing - MMC" isn't in this
+  // term's subject list; it must stay one clause inside its "or" group, not split the group.
+  const orgb = parseBannerPrerequisites(
+    prereqHtml([
+      ['', '(', '', '', 'Business Administration', '4945', 'Undergraduate', 'S', ''],
+      ['Or', '', '', '', 'Cooperative Education', '3945', 'Undergraduate', 'S', ')'],
+      ['And', '(', '', '', 'English Writing', '1111', 'Undergraduate', 'C', ''],
+      ['Or', '', '', '', 'Academic Writing - MMC', '201M', 'Undergraduate', 'C', ''],
+      ['Or', '', '', '', 'English Writing', '1113', 'Undergraduate', 'C', ')'],
+    ]),
+    parseBannerSubjects([...['BUSN:Business Administration', 'COOP:Cooperative Education', 'ENGW:English Writing'].map((x) => ({ code: x.split(':')[0], description: x.split(':')[1] }))]),
+  );
+  assert.equal(orgb, '(BUSN 4945 or COOP 3945) and (ENGW 1111 with a minimum grade of C or ENGW 1113 with a minimum grade of C)');
+  // ARTG 2252 (live): ARTG 1270 + 1271, or an "Art - MMC" course. The MMC alternative is left out, so a
+  // student with neither is clearly not eligible instead of "check by hand".
+  const artg = parseBannerPrerequisites(
+    prereqHtml([
+      ['', '(', '', '', 'Art - Design', '1270', 'Undergraduate', 'D-', ''],
+      ['And', '', '', '', 'Art - Design', '1271', 'Undergraduate', 'D-', ')'],
+      ['Or', '', '', '', 'Art - MMC', '119M', 'Undergraduate', 'D-', ''],
+    ]),
+    parseBannerSubjects([{ code: 'ARTG', description: 'Art - Design' }]),
+  );
+  assert.equal(artg, '(ARTG 1270 with a minimum grade of D- and ARTG 1271 with a minimum grade of D-)');
+  assert.equal(judgeSection({ prerequisites: artg, restrictions: [] }, records, spring, programs).prerequisites, 'NOT_SATISFIED');
+  // On its own (no alternative) an unknown subject stays a clause to check by hand.
+  assert.equal(parseBannerPrerequisites(prereqHtml([['', '', '', '', 'Art - MMC', '119M', 'Undergraduate', 'D-', '']]), SUBJECTS), 'a course in art mmc');
+  const sophomore = judgeSection({ prerequisites: orgb, restrictions: [] }, auditPrereqRecords(audit).filter((r) => r.code !== 'COOP 3945'), spring, programs);
+  assert.equal(sophomore.prerequisites, 'NOT_SATISFIED');
+  assert.deepEqual(sophomore.missing, ['One of: BUSN 4945 | COOP 3945'], 'only the co-op is missing; first-year writing is met');
+
+  // GE 1501 is limited to the College of Engineering; ENGW 3304 to juniors and seniors.
+  const engineering = parseBannerRestrictions(restrictionHtml([['Must be enrolled in one of the following Colleges:', ['College of Engineering (EN)']]]));
+  assert.match(judgeSection({ prerequisites: null, restrictions: engineering }, records, spring, programs).restricted ?? '', /College of Engineering/);
+  const business = parseBannerRestrictions(restrictionHtml([['Must be enrolled in one of the following Colleges:', ["D'Amore-McKim School of Business (BA)"]]]));
+  assert.equal(judgeSection({ prerequisites: null, restrictions: business }, records, spring, programs).restricted, null);
+  const upper = parseBannerRestrictions(restrictionHtml([['Must be enrolled in one of the following Classes:', ['Junior (JR)', 'Senior(SR)']]]));
+  assert.equal(judgeSection({ prerequisites: null, restrictions: upper }, records, spring, programs).restricted, null);
+  assert.match(judgeSection({ prerequisites: null, restrictions: upper }, records, spring, { ...programs, standing: 'SOPHOMORE' }).restricted ?? '', /Junior and Senior standing/);
 });
 
 test('Schedule response: courses Banner says the student cannot take are dropped and the options rebuilt', async () => {

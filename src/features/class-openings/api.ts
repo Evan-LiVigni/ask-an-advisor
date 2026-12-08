@@ -8,7 +8,8 @@ import type { ParsedDegreeAudit, StudentContext } from '@/shared/types/audit';
 import type { RequirementFill, Weekday } from '@/shared/types/plan';
 import { auditPrereqRecords } from '@/features/degree-audit/tools/records';
 import { addNupathCandidates, buildCandidates, planRecords, type Candidate, type CandidateSource } from '@/features/class-openings/candidates';
-import type { SectionDetails } from '@/features/class-openings/banner/section-details';
+import type { RestrictionStudent, SectionDetails } from '@/features/class-openings/banner/section-details';
+import { standingForEarnedSh } from '@/shared/policy/nu-curriculum';
 import { judgeSection, missingText } from '@/features/class-openings/eligibility';
 import { BANNER_CAMPUS_CODE } from '@/features/class-openings/banner/parse';
 import { buildSchedules, type CourseOutcome, type SchedulePrefs, type ScheduleStats } from '@/features/class-openings/scheduler';
@@ -203,8 +204,8 @@ type ScheduleInputs = Array<{ candidate: Candidate; sections: LiveSection[] }>;
 
 /**
  * Builds the options, then asks Banner about any chosen course the catalog couldn't check. A course
- * whose prerequisites aren't met, or a section limited to other majors (for courses found by NUpath
- * search), is dropped and the options are rebuilt, up to three times. Courses the student added stay
+ * whose prerequisites aren't met, or a section limited to other majors, another college or a
+ * different class standing, is dropped and the options are rebuilt, up to three times. Courses the student added stay
  * in, with a warning. `blocked` collects the dropped courses and why.
  */
 async function buildCheckedSchedules(
@@ -221,9 +222,14 @@ async function buildCheckedSchedules(
   if (!ask || !deps.audit) return result;
   const records = [...auditPrereqRecords(deps.audit), ...planRecords(deps.context?.huskyPlan, termLabel)];
   const target = parseTerm(termLabel)?.sortKey ?? null;
-  const programs = deps.audit.header.majors.length ? deps.audit.header.majors : [deps.audit.header.degree ?? ''];
+  const student: RestrictionStudent = {
+    programs: deps.audit.header.majors.length ? deps.audit.header.majors : [deps.audit.header.degree ?? ''],
+    college: deps.audit.header.college ?? null,
+    standing: standingForEarnedSh(deps.audit.credits.earned),
+  };
   const seen = new Set<string>();
   const badSections = new Set<string>();
+  const restrictedWhy = new Map<string, string>();
   const extraWarnings: string[] = [];
 
   for (let round = 0; round < 3; round += 1) {
@@ -242,7 +248,7 @@ async function buildCheckedSchedules(
       seen.add(crn);
       const d = details.get(crn);
       if (!d) continue;
-      const verdict = judgeSection(d, records, target, programs);
+      const verdict = judgeSection(d, records, target, student);
       if (verdict.prerequisites === 'NOT_SATISFIED') {
         if (cand.source === 'ADDED') {
           extraWarnings.push(`${cand.course}: ${missingText(verdict.missing)} You added it, so it stays in; check with your advisor.`);
@@ -253,10 +259,15 @@ async function buildCheckedSchedules(
         }
         continue;
       }
-      if (verdict.restricted && cand.source === 'NUPATH_SEARCH') {
-        badSections.add(crn);
-        changed = true;
-        continue;
+      if (verdict.restricted) {
+        if (cand.source === 'ADDED') {
+          extraWarnings.push(`${cand.course} (CRN ${crn}): ${verdict.restricted} You added it, so it stays in; check with your advisor.`);
+        } else {
+          badSections.add(crn);
+          restrictedWhy.set(cand.course, verdict.restricted);
+          changed = true;
+          continue;
+        }
       }
       if (verdict.prerequisites !== 'NEEDS_MANUAL_CHECK' && cand.checkPrerequisites) {
         cand.checkPrerequisites = false;
@@ -268,7 +279,11 @@ async function buildCheckedSchedules(
     working = inputs
       .filter((i) => !blocked.has(i.candidate.course))
       .map((i) => ({ candidate: i.candidate, sections: i.sections.filter((s) => !badSections.has(s.crn)) }));
-    for (const i of working) if (i.candidate.source === 'NUPATH_SEARCH' && i.sections.length === 0 && !blocked.has(i.candidate.course)) blocked.set(i.candidate.course, 'Open only to certain majors.');
+    // A course whose every section is closed to this student by a restriction can't be taken this term.
+    for (const i of working) {
+      const why = restrictedWhy.get(i.candidate.course);
+      if (why && i.sections.length === 0 && !blocked.has(i.candidate.course)) blocked.set(i.candidate.course, why);
+    }
     result = buildSchedules(working.filter((i) => !blocked.has(i.candidate.course)), slots, req.prefs);
   }
   if (extraWarnings.length) result = { ...result, warnings: [...result.warnings, ...extraWarnings] };

@@ -189,6 +189,17 @@ export async function parseDegreeAudit(input: RawAuditInput & { isSample?: boole
 const CONFIDENCE_RANK: Record<ParseReport['confidence'], number> = { LOW: 0, MEDIUM: 1, HIGH: 2 };
 
 /** Orders two readings of the same audit: confidence first, then how many checks passed. */
+/**
+ * False when the file has no requirements and no courses at all (a résumé, a syllabus, a blank page),
+ * so the app can say it can't help instead of showing an empty audit.
+ */
+export function looksLikeDegreeAudit(audit: ParsedDegreeAudit): boolean {
+  return audit.requirements.length > 0 || audit.courses.length > 0;
+}
+
+export const NOT_AN_AUDIT_MESSAGE =
+  "That file doesn't look like a Northeastern degree audit: no requirements or courses were found in it. Run your audit in Student Hub, save it as PDF or HTML, and upload that.";
+
 export function confidenceRank(audit: ParsedDegreeAudit): number {
   const passed = audit.parseReport.checks.filter((c) => c.passed === true).length;
   return CONFIDENCE_RANK[audit.parseReport.confidence] * 100 + passed;

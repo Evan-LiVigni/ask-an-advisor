@@ -6,18 +6,18 @@
  * Pure: no network.
  */
 import { evaluatePrereqs, parsePrereqExpression, statusFromScore, unmetRequirements, type PrereqRecord, type PrereqStatus } from '@/shared/catalog/prereq-expr';
-import { restrictedFromStudent, type SectionDetails } from '@/features/class-openings/banner/section-details';
+import { restrictedFromStudent, type RestrictionStudent, type SectionDetails } from '@/features/class-openings/banner/section-details';
 
 export interface SectionVerdict {
   /** NONE when Banner lists no prerequisites. */
   prerequisites: PrereqStatus | 'NONE';
   /** "ARCH 1110", in plain words, when prerequisites aren't met. */
   missing: string[];
-  /** Why a major restriction keeps the student out, or null. */
+  /** Why a major, college or class-standing restriction keeps the student out, or null. */
   restricted: string | null;
 }
 
-export function judgeSection(details: SectionDetails, records: readonly PrereqRecord[], targetSortKey: number | null, programNames: readonly string[]): SectionVerdict {
+export function judgeSection(details: SectionDetails, records: readonly PrereqRecord[], targetSortKey: number | null, student: RestrictionStudent): SectionVerdict {
   const node = parsePrereqExpression(details.prerequisites);
   let prerequisites: SectionVerdict['prerequisites'] = 'NONE';
   let missing: string[] = [];
@@ -26,7 +26,7 @@ export function judgeSection(details: SectionDetails, records: readonly PrereqRe
     prerequisites = statusFromScore(evaluated.score);
     if (prerequisites === 'NOT_SATISFIED') missing = unmetRequirements(evaluated);
   }
-  return { prerequisites, missing, restricted: restrictedFromStudent(details.restrictions, programNames) };
+  return { prerequisites, missing, restricted: restrictedFromStudent(details.restrictions, student) };
 }
 
 /** "Needs ARCH 1110 first." */

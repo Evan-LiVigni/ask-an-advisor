@@ -133,6 +133,7 @@ test('compare_programs: no what-if yet returns the steps; with one it returns th
   assert.ok(notes.some((n) => /what-if audit loaded for Economics, BS/.test(n) && /compare_programs/.test(n)), notes.join(' | '));
   const prompt = buildSystemPrompt({ mode: 'PERSONALIZED', auditContext: null, studentContext: EMPTY_STUDENT_CONTEXT, catalogEdition: 'test', today: new Date('2026-12-07T12:00:00Z'), flags: [], toolNotes: notes });
   assert.match(prompt.turn, /<available_this_turn>[\s\S]*compare_programs/);
+  assert.match(prompt.stable, /## Scope[\s\S]*can only help with Northeastern academic planning/, 'off-topic questions get a one-line "can\'t help"');
   assert.deepEqual(autoToolCalls('PERSONALIZED', 'When would I graduate if I switched to Economics?', ctx), [{ name: 'compare_programs', input: {} }]);
   assert.deepEqual(autoToolCalls('PERSONALIZED', 'What does econometrics cover? I mean economics in general', ctx).map((c) => c.name), ['compare_programs']);
   assert.deepEqual(autoToolCalls('PERSONALIZED', 'How many credits do I have left?', ctx), [], 'unrelated questions are left to the model');

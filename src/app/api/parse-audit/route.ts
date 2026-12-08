@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from 'next/server';
 import { SAMPLE_AUDIT_TEXT, SAMPLE_STUDENT_CONTEXT } from '@/features/degree-audit/sample-audit';
 import { friendlyError } from '@/features/chat/engine';
-import { buildAuditFromLines, confidenceRank, parseDegreeAudit } from '@/features/degree-audit/parser';
+import { buildAuditFromLines, confidenceRank, looksLikeDegreeAudit, NOT_AN_AUDIT_MESSAGE, parseDegreeAudit } from '@/features/degree-audit/parser';
 import { restructureWithClaude } from '@/features/degree-audit/parser/assist';
 import { getLlmClient } from '@/shared/llm/llm-client';
 import { getServerConfig } from '@/shared/server/config';
@@ -90,6 +90,9 @@ export async function POST(request: NextRequest) {
       }
     }
   }
+
+  // Not an audit at all: say so, and keep whatever audit the session already has.
+  if (!looksLikeDegreeAudit(audit)) return jsonError(NOT_AN_AUDIT_MESSAGE, 422);
 
   const context = carryPlanForward(sanitizeStudentContext(contextInput, audit), audit, { audit: session.audit, context: session.context });
   const reReading = assist ? session.savedAuditId : null;

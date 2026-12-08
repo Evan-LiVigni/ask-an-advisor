@@ -233,7 +233,7 @@ export function createClassOpeningsService(options: ClassOpeningsServiceOptions 
 
 const GLOBAL_KEY = '__askAnAdvisorClassOpenings';
 /** Bump when the service gains methods, so a running dev server swaps in the new one on hot reload. */
-export const SERVICE_VERSION = 2;
+export const SERVICE_VERSION = 4;
 
 /** One shared service per server process (kept across hot reloads in development). */
 export function classOpeningsService(): ClassOpeningsService {

@@ -4,7 +4,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import { createRequire } from 'node:module';
 import path from 'node:path';
 import { SAMPLE_AUDIT_TEXT } from '../src/features/degree-audit/sample-audit';
-import { buildAuditFromLines, parseAuditText, parseDegreeAudit } from '../src/features/degree-audit/parser';
+import { buildAuditFromLines, looksLikeDegreeAudit, NOT_AN_AUDIT_MESSAGE, parseAuditText, parseDegreeAudit } from '../src/features/degree-audit/parser';
 import { htmlToText, normalizeLines, pdfItemsToLines } from '../src/features/degree-audit/parser/extract';
 import { parseCourseLine } from '../src/shared/academic/courses';
 import { parseCoursePatterns, patternMatches } from '../src/shared/academic/patterns';
@@ -146,4 +146,11 @@ test('PDF upload end to end (pdf-parse)', { skip: !hasPdfParse || !existsSync(pd
   assert.equal(audit.parseReport.sourceFormat, 'PDF');
   assert.equal(audit.credits.remainingAfterInProgress, 40);
   assert.equal(audit.parseReport.confidence, 'HIGH');
+});
+
+test('a file that is not a degree audit is recognized, so the app can say it cannot help', () => {
+  const resume = parseAuditText('JANE DOE\njane.doe@example.com\n\nEXPERIENCE\nMarketing Intern, Acme Corp, Summer 2026\n\nSKILLS\nExcel, Python');
+  assert.equal(looksLikeDegreeAudit(resume), false);
+  assert.match(NOT_AN_AUDIT_MESSAGE, /doesn't look like a Northeastern degree audit/);
+  assert.equal(looksLikeDegreeAudit(parseAuditText(SAMPLE_AUDIT_TEXT, { isSample: true })), true);
 });

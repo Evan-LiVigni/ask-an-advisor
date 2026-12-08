@@ -15,7 +15,7 @@ import type { NUpathCode, ParsedDegreeAudit, RequirementCategory } from '@/share
 import type { PlannedTerm, RequirementFill } from '@/shared/types/plan';
 import { compareAuditToCatalog, type CourseOption, type OptionEligibility } from '@/features/degree-audit/catalog-comparison';
 import { evaluateCoursePrerequisites } from '@/features/degree-audit/tools/prerequisites';
-import { auditPrereqRecords } from '@/features/degree-audit/tools/records';
+import { auditPrereqRecords, collectOpenItems } from '@/features/degree-audit/tools/records';
 import type { LiveSection } from '@/features/class-openings/types';
 
 export type CandidateSource = 'AUDIT' | 'NUPATH_SEARCH' | 'ADDED';
@@ -49,6 +49,11 @@ export interface RequirementSlot {
   nupath: NUpathCode | null;
   /** Options the catalog data could list for it. */
   knownOptions: number;
+  /**
+   * The audit lists it as "courses with NUpath attribute X", so any course carrying X counts. When the
+   * audit names the courses instead (WD: ENGW 3304 or ENGW 3315), a live attribute search must not add others.
+   */
+  byAttribute?: boolean;
 }
 
 export interface CandidatePool {
@@ -178,11 +183,20 @@ export function buildCandidates(audit: ParsedDegreeAudit | null, catalog: Course
       if (t.term === options.termLabel) continue;
       for (const s of t.sections) for (const f of s.countsToward) plannedFills.set(f.id, (plannedFills.get(f.id) ?? 0) + 1);
     }
+    const attributeLists = new Set(collectOpenItems(audit.requirements).filter((i) => i.selectFrom.some((p) => p.kind === 'ATTRIBUTE')).map((i) => i.id));
     for (const r of comparison.requirements) {
       const needed = Math.max(1, r.coursesNeeded ?? 1) - (plannedFills.get(r.id) ?? 0);
       if (needed <= 0) continue;
       const label = prettyTitle(r.item) || prettyTitle(r.requirement);
-      slots.set(r.id, { id: r.id, requirement: label, category: r.category, needed, nupath: nupathOfRequirement(`${r.requirement} ${r.item}`, r.category), knownOptions: r.options.length });
+      slots.set(r.id, {
+        id: r.id,
+        requirement: label,
+        category: r.category,
+        needed,
+        nupath: nupathOfRequirement(`${r.requirement} ${r.item}`, r.category),
+        knownOptions: r.options.length,
+        byAttribute: attributeLists.has(r.id),
+      });
     }
     const options_ = [...comparison.mustTake, ...comparison.canTakeNow, ...comparison.canTakeAfterInProgress, ...comparison.needsManualCheck];
     for (const o of options_) {
@@ -235,7 +249,7 @@ export function buildCandidates(audit: ParsedDegreeAudit | null, catalog: Course
 
   const slotList = [...slots.values()];
   const nupathGaps = slotList.filter(
-    (s) => s.nupath && !IN_MAJOR_NUPATH.has(s.nupath) && chosen.filter((c) => c.countsToward.some((r) => r.id === s.id)).length < s.needed * 4,
+    (s) => s.nupath && s.byAttribute !== false && !IN_MAJOR_NUPATH.has(s.nupath) && chosen.filter((c) => c.countsToward.some((r) => r.id === s.id)).length < s.needed * 4,
   );
   return { candidates: chosen, slots: slotList, nupathGaps, notes, excluded: new Set([...excluded, ...exclude]) };
 }
@@ -256,7 +270,8 @@ export function addNupathCandidates(
   maxPerSlot = 8,
 ): Candidate[] {
   const slotsByCode = new Map<NUpathCode, RequirementSlot>();
-  for (const s of pool.slots) if (s.nupath && !slotsByCode.has(s.nupath)) slotsByCode.set(s.nupath, s);
+  // Only requirements the audit lists by attribute; one that names its courses takes only those.
+  for (const s of pool.slots) if (s.nupath && s.byAttribute !== false && !slotsByCode.has(s.nupath)) slotsByCode.set(s.nupath, s);
   const slotMap = new Map(pool.slots.map((s) => [s.id, s]));
   const byCourse = new Map<string, LiveSection[]>();
   for (const s of sections) {
