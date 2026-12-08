@@ -15,7 +15,7 @@ ollama pull qwen3:8b            # one-time download, about 5 GB (keep the Ollama
 cd ask-an-advisor
 npm install
 cp .env.example .env.local      # defaults already point at Ollama and qwen3:8b
-npm test                        # 53 tests: parser, tools, verification, engine, website search, sign-in, saved data
+npm test                        # 166 tests: parser, tools, verification, engine, transfer credit, change of major, class openings, website search, sign-in, saved data
 npm run dev                     # http://localhost:3000
 ```
 
@@ -34,7 +34,7 @@ Optional: Google sign-in and saved chats need three keys in `.env.local` (see `s
 - **Change of major (item 4):** upload a myPAWS what-if audit ("Select a Different Program") and see which courses still count, which drop to general electives, what the new program still needs, what you'd leave behind, and the extra SH; the `compare_programs` chat tool and a change-of-major advisor flag.
 - **Class openings and schedule builder:** live seats and waitlists from Northeastern's class search (Banner), with SearchNEU for instructor names and as a backup. Builds clash-free schedules from the courses the audit still needs (filling NUpath gaps from Banner's live attribute search), shows a few options side by side on a weekly grid, and a `check_class_openings` chat tool.
 - **Husky Plan:** the schedule a student picks is saved with their planning details and shows on the Degree audit tab (semester hours, term ribbon, NUpath tiles and each requirement it fills); the chat sees it too.
-- **Chat:** answers from Ollama (qwen3:8b) cited to the audit (`[§R01]`); every course code, credit figure and citation is checked; 8 situations are flagged for a person.
+- **Chat:** answers from Ollama (qwen3:8b) cited to the audit (`[§R01]`); every course code, credit figure and citation is checked; 9 situations are flagged for a person.
 - **Website search with RAG:** 1,266 scraped Northeastern pages, the `search_university_pages` tool, and `[src]` links with a source list under each answer.
 - **Google sign-in and saved data:** audits and chats saved per email in an encrypted SQLite file; Past chats panel to reopen, continue or delete; the audit comes back on the next visit; Delete all my saved data.
 

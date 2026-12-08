@@ -21,7 +21,7 @@ ask-an-advisor/
 │   │   ├── server/             Settings and HTTP helpers
 │   │   ├── tools/              The contract every advisor tool follows
 │   │   ├── client/             Browser-side calls to the API
-│   │   └── escalations.ts      The 8 situations that need a person
+│   │   └── escalations.ts      The 9 situations that need a person
 │   └── features/
 │       ├── degree-audit/       Built: audit reader, progress view, planning tools, catalog comparison
 │       ├── chat/               Built: advisor chat and answer checker. Planned: hand-off email (item 5)
